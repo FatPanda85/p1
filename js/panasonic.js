@@ -5479,6 +5479,82 @@ smartRawData.push(
     {
         cat: "洗衣機", 
         brand: "國際", 
+        spec: "定頻直立式", 
+        name: "<br>Panasonic NA-80TU-DH定頻直立式洗衣機-8kg<span class='text-red'>(深瓷灰)</span><br><span class='text-blue'>40-100922-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040009-001</span><br>(贈)SP-2706廚房剪/小餐叉*1", 
+       specs: [
+        { label: "機器尺寸", value: "" },
+        { label: "寬", value: "53.8公分" },
+        { label: "高", value: "90.2公分" },
+        { label: "深", value: "55.7公分" },
+        { label: "包裝箱尺寸", value: "" },
+        { label: "寬", value: "57.2公分" },
+        { label: "高", value: "97公分" },
+        { label: "深", value: "59.5公分" },
+        { label: "洗/烘重量", value: "" },
+        { label: "洗衣", value: "8<span style='color: #666;'>公斤</span>" },
+        { label: "運費資訊", value: "<span style='color: red; font-weight: bold;'>$300</span>" }
+        ],
+       desc: `
+        <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="margin: 0; font-weight: bold;">洗衣/脫水8kg</div>
+        <div style="margin: 0; padding: 0;">
+            ● 新瀑布水流、加強行程<br>● 不鏽鋼鋼槽、槽洗淨<br>● 上蓋緩降設計、絲屑過濾網<br>● 預約洗衣、10種行程<br>● 金級省水標章
+        </div>
+    </div>
+`,
+        type: "gift",
+        model: "NA-80TU-DH",
+        barcode: ["4717523354126", "4712755795952", "2449401006026", "2449401002028"], 
+        customLabels: ["📦 商品", "🎁 廚房剪", "🚚 免運$10", "💰 收費$10"], 
+        img: "國際冰箱/NA-80TU.jpg", 
+        giftImg: "國際冰洗贈品/SP-2706.jpg",
+        qrUrl: "",
+        taxUrl: "", 
+        oldUrl: "",
+        catalogUrl: "https://pstw.panasonic.com.tw/catalog/files/1_consumer/WM/WM.html", 
+        productUrl: "https://www.panasonic.com/tw/consumer/washing-machine/vertical-washing-machine/fixed-frequency/na-80tu.html"
+    },
+    {
+        cat: "洗衣機", 
+        brand: "國際", 
+        spec: "定頻直立式", 
+        name: "<br>Panasonic NA-90TU-DH定頻直立式洗衣機-9kg<span class='text-red'>(深瓷灰)</span><br><span class='text-blue'>40-101997-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040009-001</span><br>(贈)SP-2706廚房剪/小餐叉*1", 
+       specs: [
+        { label: "機器尺寸", value: "" },
+        { label: "寬", value: "53.8公分" },
+        { label: "高", value: "90.2公分" },
+        { label: "深", value: "55.7公分" },
+        { label: "包裝箱尺寸", value: "" },
+        { label: "寬", value: "57.2公分" },
+        { label: "高", value: "97公分" },
+        { label: "深", value: "59.5公分" },
+        { label: "洗/烘重量", value: "" },
+        { label: "洗衣", value: "9<span style='color: #666;'>公斤</span>" },
+        { label: "運費資訊", value: "<span style='color: red; font-weight: bold;'>$300</span>" }
+        ],
+       desc: `
+        <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="margin: 0; font-weight: bold;">洗衣/脫水9kg</div>
+        <div style="margin: 0; padding: 0;">
+            ● 新瀑布水流、加強行程<br>● 不鏽鋼鋼槽、槽洗淨<br>● 上蓋緩降設計、絲屑過濾網<br>● 預約洗衣、10種行程<br>● 金級省水標章
+        </div>
+    </div>
+`,
+        type: "gift",
+        model: "NA-90TU-DH",
+        barcode: ["4717523354133", "4712755795952", "2449401006026", "2449401002028"], 
+        customLabels: ["📦 商品", "🎁 廚房剪", "🚚 免運$10", "💰 收費$10"], 
+        img: "國際冰箱/NA-90TU.jpg", 
+        giftImg: "國際冰洗贈品/SP-2706.jpg",
+        qrUrl: "",
+        taxUrl: "", 
+        oldUrl: "",
+        catalogUrl: "https://pstw.panasonic.com.tw/catalog/files/1_consumer/WM/WM.html", 
+        productUrl: "https://www.panasonic.com/tw/consumer/washing-machine/vertical-washing-machine/fixed-frequency/na-90tu.html"
+    },
+    {
+        cat: "洗衣機", 
+        brand: "國際", 
         spec: "變頻直立式", 
         name: "<br>NA-V110LBS-S變頻直立式洗衣機11KG<span class='text-red'>(不鏽鋼)</span><br><span class='text-blue'>40-102028-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-130029-001</span><br>(贈)SP-2705雙耳瀝水套裝二入組*1", 
        specs: [
