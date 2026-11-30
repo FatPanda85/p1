@@ -5480,7 +5480,7 @@ smartRawData.push(
         cat: "洗衣機", 
         brand: "國際", 
         spec: "定頻直立式", 
-        name: "<br>Panasonic NA-80TU-DH定頻直立式洗衣機-8kg<span class='text-red'>(深瓷灰)</span><br><span class='text-blue'>40-100922-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040009-001</span><br>(贈)SP-2706廚房剪/小餐叉*1", 
+        name: "<br>Panasonic NA-80TU-DH定頻直立式洗衣機-8kg<span class='text-red'>(中國製)、(深瓷灰)</span><br><span class='text-blue'>40-100922-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040009-001</span><br>(贈)SP-2706廚房剪/小餐叉*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "53.8公分" },
@@ -5518,7 +5518,7 @@ smartRawData.push(
         cat: "洗衣機", 
         brand: "國際", 
         spec: "定頻直立式", 
-        name: "<br>Panasonic NA-90TU-DH定頻直立式洗衣機-9kg<span class='text-red'>(深瓷灰)</span><br><span class='text-blue'>40-101997-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040009-001</span><br>(贈)SP-2706廚房剪/小餐叉*1", 
+        name: "<br>Panasonic NA-90TU-DH定頻直立式洗衣機-9kg<span class='text-red'>(中國製)、(深瓷灰)</span><br><span class='text-blue'>40-101997-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040009-001</span><br>(贈)SP-2706廚房剪/小餐叉*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "53.8公分" },
