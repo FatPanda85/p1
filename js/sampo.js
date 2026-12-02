@@ -1130,7 +1130,7 @@ smartRawData.push(
         { label: "深", value: "68.5公分" },
         { label: "洗/烘重量", value: "" },
         { label: "洗衣", value: "12.5<span style='color: #666;'>公斤</span>" },
-        { label: "運費資訊", value: "<span style='color: red; font-weight: bold;'>$400</span>" }
+        { label: "運費資訊", value: "<span style='color: red; font-weight: bold;'>$300</span>" }
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">

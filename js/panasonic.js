@@ -6423,7 +6423,7 @@ smartRawData.push(
         { label: "洗/烘重量", value: "" },
         { label: "洗衣", value: "17<span style='color: #666;'>公斤</span>" },
         { label: "烘衣", value: "10<span style='color: #666;'>公斤</span>" },
-        { label: "運費資訊", value: "<span style='color: red; font-weight: bold;'>$700</span>" }
+        { label: "運費資訊", value: "<span style='color: red; font-weight: bold;'>$750</span>" }
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
@@ -6463,7 +6463,7 @@ smartRawData.push(
         { label: "洗/烘重量", value: "" },
         { label: "洗衣", value: "17<span style='color: #666;'>公斤</span>" },
         { label: "烘衣", value: "10<span style='color: #666;'>公斤</span>" },
-        { label: "運費資訊", value: "<span style='color: red; font-weight: bold;'>$700</span>" }
+        { label: "運費資訊", value: "<span style='color: red; font-weight: bold;'>$750</span>" }
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
@@ -6623,7 +6623,7 @@ smartRawData.push(
         { label: "洗/烘重量", value: "" },
         { label: "洗衣", value: "17<span style='color: #666;'>公斤</span>" },
         { label: "烘衣", value: "10<span style='color: #666;'>公斤</span>" },
-        { label: "運費資訊", value: "<span style='color: red; font-weight: bold;'>$700</span>" }
+        { label: "運費資訊", value: "<span style='color: red; font-weight: bold;'>$750</span>" }
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
@@ -6663,7 +6663,7 @@ smartRawData.push(
         { label: "洗/烘重量", value: "" },
         { label: "洗衣", value: "17<span style='color: #666;'>公斤</span>" },
         { label: "烘衣", value: "10<span style='color: #666;'>公斤</span>" },
-        { label: "運費資訊", value: "<span style='color: red; font-weight: bold;'>$700</span>" }
+        { label: "運費資訊", value: "<span style='color: red; font-weight: bold;'>$750</span>" }
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
