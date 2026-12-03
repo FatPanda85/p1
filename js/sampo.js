@@ -1,5 +1,5 @@
 // ==========================================================================
-// ⚡ 聲寶 SAMPO 冰箱／冷凍櫃／洗衣機／乾衣機 智慧查詢 資料庫（共 39 筆，規格依聲寶官網）
+// ⚡ 聲寶 SAMPO 冰箱／冷凍櫃／洗衣機／乾衣機 智慧查詢 資料庫（共 40 筆，規格依聲寶官網）
 // ==========================================================================
 smartRawData.push(
     {
@@ -1113,6 +1113,51 @@ smartRawData.push(
         oldUrl: "",
         catalogUrl: "https://www.sampo-edm.com.tw/index/3", 
         productUrl: "https://www.sampo.com.tw/pdetail.aspx?pd=772"
+    },
+    {
+        cat: "洗衣機", 
+        brand: "聲寶", 
+        spec: "定頻直立式", 
+        name: "<br>聲寶ES-C11F定頻單槽洗衣機-11kg<br><span class='text-red'>(中國製)、(珍珠白)</span><br><span class='text-blue'>40-102044-001</span>", 
+       specs: [
+        { label: "機器尺寸", value: "" },
+        { label: "寬", value: "55公分" },
+        { label: "高", value: "96.5公分" },
+        { label: "深", value: "56.5公分" },
+        { label: "包裝箱尺寸", value: "" },
+        { label: "寬", value: "62.6公分" },
+        { label: "高", value: "103.5公分" },
+        { label: "深", value: "63.5公分" },
+        { label: "洗/烘重量", value: "" },
+        { label: "洗衣", value: "11<span style='color: #666;'>公斤</span>" },
+        { label: "運費資訊", value: "<span style='color: red; font-weight: bold;'>$300</span>" }
+        ],
+       desc: `
+        <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="margin: 0; font-weight: bold;">● 洗衣11kg</div>
+        <div style="margin: 0; padding: 0;">
+            ● 全平面緩降玻璃上蓋<br>
+            ● IMD直覺按鍵式操作<br>
+            ● SUS430不鏽鋼內槽<br>
+            ● 獨立槽洗淨行程<br>
+            ● 兒童安全鎖<br>
+            ● 2~24小時預約洗衣<br>
+            ● 7種行程、4段水位<br>
+            ● 金級省水標章
+        </div>
+    </div>
+`,
+        type: "",
+        model: "ES-C11F",
+        barcode: ["4718060325259","2449401006026","2449401002028"], 
+        customLabels: ["📦 商品","🚚 免運$10","💰 收費$10"], 
+        img: "聲寶冰洗/C11F.jpg", 
+        giftImg: "",
+        qrUrl: "",
+        taxUrl: "", 
+        oldUrl: "",
+        catalogUrl: "https://www.sampo-edm.com.tw/index/3", 
+        productUrl: ""
     },
     {
         cat: "洗衣機", 
