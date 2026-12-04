@@ -668,7 +668,7 @@ function renderCompare() {
                 ? `<img src="${escHtml(x.g.img)}" class="cmp-img" title="點擊放大" onclick="openCompareLightbox('${x.key}')" onerror="cmpImgFail(this)"><div class="cmp-zoomhint">🔍 點圖放大</div>`
                 : `<div class="cmp-noimg">無圖片</div>`}
             <div class="cmp-title">${escHtml(compareTitle(x.g)).replace(/\n/g, "<br>")}</div>
-            <button class="cmp-remove" onclick="removeFromCompare('${x.key}')">✕ 移除</button>
+            <div class="cmp-acts">${buildBuyBox(x.g)}<button class="cmp-remove" onclick="removeFromCompare('${x.key}')">✕ 移除</button></div>
         </th>`;
     });
     html += `</tr></thead><tbody>`;
@@ -692,6 +692,7 @@ function renderCompare() {
     });
     html += `</tbody></table>`;
     body.innerHTML = html;
+    syncBuyBoxes();   // 比較視窗裡的「🛒 購買」也跟購買清單同步
 }
 
 // ---- 初始化：注入 CSS、底部比較列、比較視窗 ----
@@ -754,6 +755,7 @@ function initCompareUI() {
         #lbHint { color:#fff; font-size:.75rem; pointer-events:none; padding:4px 10px; border-radius:8px; background:rgba(20,20,24,.72); }
         #lbFail { color:#fff; display:none; }
         .cmp-title { font-size:.9rem; font-weight:bold; color:#0056b3; margin-bottom:6px; }
+        .cmp-acts { display:flex; justify-content:center; align-items:center; gap:6px; flex-wrap:wrap; }
         .cmp-remove { padding:4px 8px; border:1px solid #ffccd2; background:#ffebe9; color:#ff3b30; border-radius:6px; font-size:.75rem; cursor:pointer; }
     `;
     document.head.appendChild(css);
@@ -1030,7 +1032,7 @@ function renderCart() {
                     <div class="action-btns">${buildLinkButtons(g)}</div>
                 </div>
             </details>
-            <div class="cart-codes">${chips}</div>
+            <div class="cart-codes">${buyFee(g) ? `<span class="cart-fee">🚚 運費 ${escHtml(buyFee(g))}</span>` : ""}${chips}</div>
         </div>`;
     });
     const total = buildSeqList().length;
@@ -1043,10 +1045,15 @@ function buildSeqList() {
     buySelected.forEach(key => {
         const g = buyRegistry[key]; if (!g) return;
         g.barcode.forEach((code, i) => {
-            if (code && !buyOff[key + "|" + i]) list.push({ code, label: getBarcodeLabel(g, i), title: buyTitle(g) });
+            if (code && !buyOff[key + "|" + i]) list.push({ code, label: getBarcodeLabel(g, i), title: buyTitle(g), fee: buyFee(g) });
         });
     });
     return list;
+}
+// 取出商品的「運費資訊」（去掉 HTML），掃條碼時提醒這台運費多少
+function buyFee(g) {
+    const s = (g.specs || []).find(x => x.label === "運費資訊");
+    return s ? String(s.value).replace(/<[^>]*>/g, "").trim() : "";
 }
 function startSeq() {
     seqList = buildSeqList(); seqIdx = 0;
@@ -1065,6 +1072,9 @@ function showSeq() {
     document.getElementById("seqCounter").innerText = `${seqIdx + 1} / ${seqList.length}`;
     document.getElementById("seqTitle").innerText = it.title;
     document.getElementById("seqLabel").innerText = it.label;
+    const fee = document.getElementById("seqFee");
+    fee.innerText = it.fee ? `🚚 這台運費：${it.fee}` : "";
+    fee.style.display = it.fee ? "block" : "none";
     document.getElementById("seqNum").innerText = it.code;
     const opts = { width: 3, height: 100, displayValue: true, fontSize: 24, textMargin: 0, margin: 0 };
     try { JsBarcode("#seqCanvas", it.code, { ...opts, format: "EAN13" }); }
@@ -1077,6 +1087,7 @@ function initCartUI() {
     css.textContent = `
         #barcodeModal, #qrCodeOverlay { z-index:2100; }
         #cartBtn { display:none; position:fixed; right:14px; bottom:18px; z-index:950; align-items:center; gap:6px; padding:12px 16px; border:none; border-radius:30px; background:#ff8a00; color:#fff; font-weight:bold; font-size:1rem; box-shadow:0 4px 14px rgba(0,0,0,.25); cursor:pointer; }
+        .cart-fee { display:inline-flex; align-items:center; padding:4px 8px; background:#ffebe9; color:#d70015; border-radius:8px; font-weight:bold; font-size:.85rem; }
         #cartCount { background:#fff; color:#ff8a00; border-radius:12px; padding:0 8px; }
         .cart-panel { background:#fff; width:96%; max-width:600px; max-height:92vh; border-radius:16px; display:flex; flex-direction:column; overflow:hidden; }
         #cartBody { overflow:auto; padding:10px 12px; }
@@ -1129,6 +1140,7 @@ function initCartUI() {
                     <button onclick="closeModal('seqModal')" style="border:none; background:none; font-size:1.6rem; color:#888; cursor:pointer;">×</button>
                 </div>
                 <div id="seqTitle" style="font-weight:bold; font-size:.95rem; line-height:1.4;"></div>
+                <div id="seqFee" style="display:none; margin-top:6px; padding:4px 10px; background:#ffebe9; color:#d70015; border-radius:8px; font-weight:bold; font-size:1.05rem;"></div>
                 <div id="seqLabel" style="margin:8px 0; font-weight:bold; color:#b35c00; font-size:1.05rem;"></div>
                 <svg id="seqCanvas"></svg>
                 <p id="seqNum" style="margin:6px 0 0;"></p>
