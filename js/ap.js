@@ -199,7 +199,7 @@ function searchModel() {
     const box = document.getElementById("giftContainer");
     const giftHits  = rawData.filter(d => matchTerm(d, term));
     // 第一頁搜尋也一併找第二頁「家電商品」的型號，懶人一個框就能查
-    const smartHits = (typeof smartRawData !== "undefined") ? smartRawData.filter(d => matchTerm(d, term)) : [];
+    const smartHits = (typeof smartRawData !== "undefined") ? sortByCapacity(smartRawData.filter(d => matchTerm(d, term))) : [];
 
     if (giftHits.length === 0 && smartHits.length === 0) { renderGiftCards([], box); return; }
 
@@ -256,7 +256,7 @@ function showSmartGiftsBySelect() {
     const brandVal = document.getElementById("smartBrandSelectSub").value;
     const specVal = document.getElementById("smartSpecSelect").value;
     if (!specVal) return;
-    const results = smartRawData.filter(d => d.cat === catVal && d.brand === brandVal && d.spec === specVal);
+    const results = sortByCapacity(smartRawData.filter(d => d.cat === catVal && d.brand === brandVal && d.spec === specVal));
     renderGiftCards(results, document.getElementById("smartGiftContainer"));
 }
 
@@ -264,7 +264,27 @@ function showSmartGiftsBySelect() {
 function searchSmartModel() {
     const term = document.getElementById("smartSearchInput").value.trim().toUpperCase();
     if (term === "") { alert("請輸入型號關鍵字"); return; }
-    renderGiftCards(smartRawData.filter(d => matchTerm(d, term)), document.getElementById("smartGiftContainer"));
+    renderGiftCards(sortByCapacity(smartRawData.filter(d => matchTerm(d, term))), document.getElementById("smartGiftContainer"));
+}
+// 冰箱 / 冷凍櫃依容量(公升)、洗衣機 / 乾衣機依公斤數由小到大排列
+//   容量取自規格的「有效容積 / 容量 / 洗衣 / 烘衣」，沒有就從名稱抓「331L、15kg」這類數字
+//   同容量（同款不同色）維持原本順序；其他分類不動
+const CAP_SORT_CATS = ["冰箱", "冷凍櫃", "洗衣機"];
+function capacityOf(g) {
+    const strip = v => String(v || "").replace(/<[^>]*>/g, "");
+    const specs = g.specs || [];
+    for (const l of ["有效容積", "總容量", "容量", "洗衣", "烘衣", "乾衣"]) {
+        const sp = specs.find(x => x.label === l && x.value !== "");
+        if (sp) { const v = parseFloat(strip(sp.value)); if (!isNaN(v)) return v; }
+    }
+    const m = strip(g.name).match(/(\d+(?:\.\d+)?)\s*(L|公升|kg|公斤)/i);
+    return m ? parseFloat(m[1]) : Infinity;
+}
+function sortByCapacity(list) {
+    const catOrder = [...new Set(list.map(g => g.cat))];
+    return list.map((g, i) => ({ g, i, c: CAP_SORT_CATS.includes(g.cat) ? capacityOf(g) : 0 }))
+        .sort((a, b) => catOrder.indexOf(a.g.cat) - catOrder.indexOf(b.g.cat) || a.c - b.c || a.i - b.i)
+        .map(x => x.g);
 }
 function handleSmartKeyPress(event) { if (event.key === "Enter") searchSmartModel(); }
 
