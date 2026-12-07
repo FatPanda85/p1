@@ -100,7 +100,7 @@ smartRawData.push(
         cat: "冷凍櫃", 
         brand: "國際", 
         spec: "直立式", 
-        name: "<br>NR-FZ383AV-S變頻冷凍櫃-銀<br><span class='text-blue'>40-030040-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-130030-001</span><br>(贈)SP-2707萬用不沾刀具五件組*1", 
+        name: "<br>NR-FZ383AV-S變頻冷凍櫃380L-銀<br><span class='text-blue'>40-030040-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-130030-001</span><br>(贈)SP-2707萬用不沾刀具五件組*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "71公分" },
@@ -112,8 +112,8 @@ smartRawData.push(
         { label: "深", value: "75.6公分" },
         { label: "年耗電(度)", value: "<span class='text-red'>300</span>" },
         { label: "容量規格", value: "" },
-        { label: "有效容積", value: "242<span style='color: #666;'>L</span>" },
-        { label: "冷凍室", value: "242<span style='color: #666;'>L</span>" },
+        { label: "有效容積", value: "380<span style='color: #666;'>L</span>" },
+        { label: "冷凍室", value: "380<span style='color: #666;'>L</span>" },
         { label: "運費資訊", value: "<span style='color: red; font-weight: bold;'>$450</span>" }
         ],
        desc: `
@@ -3507,7 +3507,7 @@ smartRawData.push(
         { label: "容量規格", value: "" },
         { label: "有效容積", value: "502<span style='color: #666;'>L</span>" },
         { label: "冷凍室", value: "92<span style='color: #666;'>L</span>" },
-        { label: "冷藏室", value: "206<span style='color: #666;'>L</span>" },
+        { label: "冷藏室", value: "260<span style='color: #666;'>L</span>" },
         { label: "製冰室", value: "17<span style='color: #666;'>L</span>" },
         { label: "蔬果室", value: "105<span style='color: #666;'>L</span>" },
         { label: "新鮮急凍結", value: "28<span style='color: #666;'>L</span>" },
@@ -3556,7 +3556,7 @@ smartRawData.push(
         { label: "容量規格", value: "" },
         { label: "有效容積", value: "502<span style='color: #666;'>L</span>" },
         { label: "冷凍室", value: "92<span style='color: #666;'>L</span>" },
-        { label: "冷藏室", value: "206<span style='color: #666;'>L</span>" },
+        { label: "冷藏室", value: "260<span style='color: #666;'>L</span>" },
         { label: "製冰室", value: "17<span style='color: #666;'>L</span>" },
         { label: "蔬果室", value: "105<span style='color: #666;'>L</span>" },
         { label: "新鮮急凍結", value: "28<span style='color: #666;'>L</span>" },

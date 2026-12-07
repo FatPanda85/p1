@@ -527,7 +527,7 @@ smartRawData.push(
         { label: "有效容積", value: "734L" },
         { label: "冷凍室", value: "249L" },
         { label: "冷藏室", value: "485L" },
-        { label: "運費資訊", value: "<span style='color: red; font-weight: bold;'>$1200</span>" }
+        { label: "運費資訊", value: "<span style='color: red; font-weight: bold;'>$1500</span>" }
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">

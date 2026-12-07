@@ -514,7 +514,7 @@ smartRawData.push(
         cat: "洗衣機", 
         brand: "惠而浦", 
         spec: "洗脫烘滾筒", 
-        name: "<br>惠而浦WWEB10701BW洗脫烘滾筒-10kg<br><span class='text-red'>(中國製)</span><br><span class='text-blue'>40-110183-001</span>", 
+        name: "<br>惠而浦WWEB10701BW洗脫烘滾筒-10.5kg<br><span class='text-red'>(中國製)</span><br><span class='text-blue'>40-110183-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "60公分" },

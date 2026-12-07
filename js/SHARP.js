@@ -252,7 +252,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
-        <div style="margin: 0; font-weight: bold;">● 有效容積480L</div>
+        <div style="margin: 0; font-weight: bold;">● 有效容積471L</div>
         <div style="color: red; margin: 0;">※PCI自動除菌離子</div>
         <div style="margin: 0; padding: 0;">
             ● 大容量雙門設計<br>
@@ -325,7 +325,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "夏普", 
         spec: "三門", 
-        name: "<br>SHARP SJ-NP48C-SL三門冰箱-475L<br><span class='text-red'>(台灣製)、鈦晶灰)</span><br><span class='text-blue'>40-010052-001</span>", 
+        name: "<br>SHARP SJ-NP48C-SL三門冰箱-475L<br><span class='text-red'>(台灣製)、(鈦晶灰)</span><br><span class='text-blue'>40-010052-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "67.4公分" },
@@ -339,7 +339,7 @@ smartRawData.push(
         { label: "容量規格", value: "" },
         { label: "有效容積", value: "475<span style='color: #666;'>L</span>" },
         { label: "冷藏室", value: "237<span style='color: #666;'>L</span>" },
-        { label: "冷凍室", value: "170<span style='color: #666;'>L</span>" },
+        { label: "冷凍室", value: "125<span style='color: #666;'>L</span>" },
         { label: "蔬果室", value: "113<span style='color: #666;'>L</span>" },
         { label: "運費資訊", value: "<span style='color: red; font-weight: bold;'>$500</span>" }
         ],
@@ -373,7 +373,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "夏普", 
         spec: "三門", 
-        name: "<br>SAHRP SJ-NP61C-SL三門變頻冰箱-605L<br><span class='text-red'>(台灣製)、(鈦晶灰)</span><br><span class='text-blue'>40-011055-001</span>", 
+        name: "<br>SHARP SJ-NP61C-SL三門變頻冰箱-605L<br><span class='text-red'>(台灣製)、(鈦晶灰)</span><br><span class='text-blue'>40-011055-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "75.4公分" },
@@ -406,7 +406,7 @@ smartRawData.push(
     </div>
 `,
         type: "",
-        model: "SAHRP SJ-NP61C-SL三門變頻冰箱",
+        model: "SHARP SJ-NP61C-SL三門變頻冰箱",
         barcode: ["4550556215428","2449400006027","2449400002029"], 
         customLabels: ["📦 商品", "🚚 免運$10", "💰 收費$10"], 
         img: "夏普冰洗/NP61C.jpg", 
@@ -421,7 +421,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "夏普", 
         spec: "左右開五門", 
-        name: "<br>SHARP SJ-PW46KT-W左右開五門除菌冰箱-<br><span class='text-red'>(泰國裝)、(典雅白)</span><br><span class='text-blue'>40-012062-001</span>", 
+        name: "<br>SHARP SJ-PW46KT-W左右開五門除菌冰箱-457L<br><span class='text-red'>(泰國製)、(典雅白)</span><br><span class='text-blue'>40-012062-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "65公分" },
@@ -443,7 +443,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
-        <div style="margin: 0; font-weight: bold;">● 有效容積605L</div>
+        <div style="margin: 0; font-weight: bold;">● 有效容積457L</div>
         <div style="color: red; margin: 0;">※夏普獨家左右開冰箱技術</div>
         <div style="margin: 0; padding: 0;">
             ● 自動除菌離子，用新鮮的空氣，保持食物鮮度<br>
@@ -478,7 +478,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "夏普", 
         spec: "左右開五門", 
-        name: "<br>SHARP SJ-PW46KT-H左右開五門除菌冰箱-<br><span class='text-red'>(泰國裝)、(尊爵灰)</span><br><span class='text-blue'>40-012063-001</span>", 
+        name: "<br>SHARP SJ-PW46KT-H左右開五門除菌冰箱-457L<br><span class='text-red'>(泰國製)、(尊爵灰)</span><br><span class='text-blue'>40-012063-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "65公分" },
@@ -500,7 +500,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
-        <div style="margin: 0; font-weight: bold;">● 有效容積605L</div>
+        <div style="margin: 0; font-weight: bold;">● 有效容積457L</div>
         <div style="color: red; margin: 0;">※夏普獨家左右開冰箱技術</div>
         <div style="margin: 0; padding: 0;">
             ● 自動除菌離子，用新鮮的空氣，保持食物鮮度<br>
@@ -520,7 +520,7 @@ smartRawData.push(
     </div>
 `,
         type: "",
-        model: "SHARP SJ-PW46KT-W左右開五門除菌冰箱",
+        model: "SHARP SJ-PW46KT-H左右開五門除菌冰箱",
         barcode: ["4550556172165","2449400006027","2449400002029"], 
         customLabels: ["📦 商品", "🚚 免運$10", "💰 收費$10"], 
         img: "夏普冰洗/PW46KT.jpg", 
@@ -554,7 +554,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
-        <div style="margin: 0; font-weight: bold;">● 有效容積5750L</div>
+        <div style="margin: 0; font-weight: bold;">● 有效容積575L</div>
         <div style="color: red; margin: 0;">※對開四門大容量</div>
         <div style="margin: 0; padding: 0;">
             ● PCI自動除菌離子，抑菌除味同時保鮮<br>
@@ -604,7 +604,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
-        <div style="margin: 0; font-weight: bold;">● 有效容積5750L</div>
+        <div style="margin: 0; font-weight: bold;">● 有效容積575L</div>
         <div style="color: red; margin: 0;">※對開四門大容量</div>
         <div style="margin: 0; padding: 0;">
             ● PCI自動除菌離子，抑菌除味同時保鮮<br>
@@ -654,7 +654,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
-        <div style="margin: 0; font-weight: bold;">● 有效容積5750L</div>
+        <div style="margin: 0; font-weight: bold;">● 有效容積575L</div>
         <div style="color: red; margin: 0;">※對開四門大容量</div>
         <div style="margin: 0; padding: 0;">
             ● PCI自動除菌離子，抑菌除味同時保鮮<br>

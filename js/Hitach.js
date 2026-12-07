@@ -6,7 +6,7 @@ smartRawData.push(
         cat: "冷凍櫃", 
         brand: "日立", 
         spec: "直立式", 
-        name: "<br>日立R115ETWCNX單門右開直立式無雙冷凍櫃<br><span class='text-red'>(泰國製)</span><br><span class='text-blue'>40-030042-001</span>", 
+        name: "<br>日立R115ETWCNX單門右開直立式無雙冷凍櫃-113L<br><span class='text-red'>(泰國製)</span><br><span class='text-blue'>40-030042-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "46公分" },
