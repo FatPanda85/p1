@@ -825,67 +825,65 @@ rawData.push(
             },
              {
                 cat: "日立藝思生活節", brand: "日立", 
-                name: "<br>買指定機型冰箱送<br><span class='text-blue'>40-004136-001</span><br>(贈)康寧餐具輕瓷保溫/冰吸管杯SN-BZ850DP", 
-                desc: "2026/4/1 ~ 2026/7/31 \n(申請截止日2026/8/31) \n 兩門變頻冰箱  \n <span class='text-blue'>HRTN5275MF、HRTN5255MF\nRVX429、RV469</span>\n這四款可贈送", 
-                type: "gift", 
-                img: "air.jpg", 
-                 barcode: ["8888236196603"], 
-                img: "日立冰洗/ZX14.jpg", // 請確保 GitHub 上檔案名為 ka10r.jpg (小寫)
-                qrUrl: "", 
+                name: "<br>藝思即享券$6000<br>(需線上申請)", 
+                desc: "2026/10/01 ~ 2027/02/10\n(線上申請截止2027/02/28)\n買日本製旗艦冰箱\n<span class='text-blue'>RZXC740KJ</span>\n<span class='text-red'>審核通過(約4-6週)後以簡訊發送至申請人手機</span>", 
+                barcode: "", 
+                img: "日立冰洗/藝思2026秋冬.jpg", 
+                qrUrl: "https://event.hitachi-homeappliances.com.tw/reg.aspx?id=2102", 
                 taxUrl: "https://www.etax.nat.gov.tw/etwmain/etw210w/cases/services/OLFCDT01/0", 
                 oldUrl: "https://save3000.moeaea.gov.tw/subsidy02/index/index.aspx" 
             },
             {
                 cat: "日立藝思生活節", brand: "日立", 
-                name: "<br>藝思即享卷-居家款或享樂款$6000<br>(需線上申請)", 
-                desc: "2026/4/1 ~ 2026/7/31 \n(申請截止日2026/8/31) \n 日本製旗艦冰箱  \n <span class='text-blue'>RZXC740KJ、RGG670TJ</span>", 
+                name: "<br>藝思即享券$5000<br>(需線上申請)", 
+                desc: "2026/10/01 ~ 2027/02/10\n(線上申請截止2027/02/28)\n日本製旗艦冰箱\n<span class='text-blue'>RGG670TJ、RGG670YJ</span>\n十字對開琉璃冰箱\n<span class='text-blue'>HR4N9713DFSVA、HR4N9638ESVAD</span>\n蒸氣熱泵式乾衣機\n<span class='text-blue'>TD120XFVEM</span>\n<span class='text-red'>審核通過(約4-6週)後以簡訊發送至申請人手機</span>", 
                 barcode: "", 
-                img: "日立冰洗/CQQ.jpg", // 請確保 GitHub 上檔案名為 ka10r.jpg (小寫)
-                qrUrl: "https://event.hitachi-homeappliances.com.tw/reg.aspx?id=2097", 
+                img: "日立冰洗/藝思2026秋冬.jpg", 
+                qrUrl: "https://event.hitachi-homeappliances.com.tw/reg.aspx?id=2102", 
                 taxUrl: "https://www.etax.nat.gov.tw/etwmain/etw210w/cases/services/OLFCDT01/0", 
                 oldUrl: "https://save3000.moeaea.gov.tw/subsidy02/index/index.aspx" 
             },
             {
                 cat: "日立藝思生活節", brand: "日立", 
-                name: "<br>藝思即享卷-居家款或享樂款$5000<br>(需線上申請)", 
-                desc: "2026/4/1 ~ 2026/7/31\n (申請截止日2026/8/31) \n 十字對開琉璃冰箱 \n<span class='text-blue'> HR4N9713DFSVA、HR4N9638ESVAD</span>", 
+                name: "<br>藝思即享券$3000<br>(需線上申請)", 
+                desc: "2026/10/01 ~ 2027/02/10\n(線上申請截止2027/02/28)\n日本製琉璃冰箱\n<span class='text-blue'>RHW540RJ、RHW540YJ\nRHW620RJ、RHW620YJ</span>\n日本製鋼板冰箱\n<span class='text-blue'>RHSF53NJ、RHSF54YJ\nRTSF62WJ、RTSF62YJ</span>\n日本製滾筒洗脫烘\n<span class='text-blue'>BDSX150JJ、BDSX150JJR\nBDSZ150KJ、BDSZ150KJR\nBDSV130JJ、BDSV130JJR</span>\n過熱水蒸氣烘烤微波爐\n<span class='text-blue'>MROS800AT</span>\n<span class='text-red'>審核通過(約4-6週)後以簡訊發送至申請人手機</span>", 
                 barcode: "", 
-                img: "日立冰洗/CQQ.jpg", // 請確保 GitHub 上檔案名為 ka10r.jpg (小寫)
-                qrUrl: "https://event.hitachi-homeappliances.com.tw/reg.aspx?id=2097", 
+                img: "日立冰洗/藝思2026秋冬.jpg", 
+                qrUrl: "https://event.hitachi-homeappliances.com.tw/reg.aspx?id=2102", 
                 taxUrl: "https://www.etax.nat.gov.tw/etwmain/etw210w/cases/services/OLFCDT01/0", 
                 oldUrl: "https://save3000.moeaea.gov.tw/subsidy02/index/index.aspx" 
             },
             {
                 cat: "日立藝思生活節", brand: "日立", 
-                name: "<br>藝思即享卷-居家款或享樂款$3000<br>(需線上申請)", 
-                desc: "2026/4/1 ~ 2026/7/31 \n(申請截止日2026/8/31)\n 買日本製琉璃冰箱 \n <span class='text-blue'> RHW540RJ、RHW620RH</span> \n日本製鋼板冰箱\n<span class='text-blue'>RTSF62WJ、RHSF53NJ</span>\n日本製滾筒洗脫烘\n<span class='text-blue'>BDSX150JJ、BDSX150JJR \nBDSZ150KJ、BDSZ150KJR\nBDSG120JJ、BDSX120HJ\nBDSX120HJR、BDSX115FJ\nBDSX115FJR</span>\n 過熱水蒸氣烘烤微波爐 \n<span class='text-blue'> MROBK5000AT</span>", 
+                name: "<br>藝思即享券$2000<br>(需線上申請)", 
+                desc: "2026/10/01 ~ 2027/02/10\n(線上申請截止2027/02/28)\n日本製鋼板冰箱\n<span class='text-blue'>RHS49NJ、RHS54TJ</span>\n日本製滾筒洗脫烘\n<span class='text-blue'>BDSG120JJ</span>\n兩門下冷凍冰箱\n<span class='text-blue'>HRBN5366DF、HRBN5366DFL\nHRBN5366DF1、HRBN5366DFL1</span>\n<span class='text-red'>11/1~12/31買HRBN5366DF1、HRBN5366DFL1\n再加贈藝思即享券$3000</span>\n日本製過熱水蒸氣烘烤微波爐\n<span class='text-blue'>MROBK5000AT</span>\n<span class='text-red'>審核通過(約4-6週)後以簡訊發送至申請人手機</span>", 
                 barcode: "", 
-                img: "日立冰洗/CQQ.jpg", // 請確保 GitHub 上檔案名為 ka10r.jpg (小寫)
-                qrUrl: "https://event.hitachi-homeappliances.com.tw/reg.aspx?id=2097", 
+                img: "日立冰洗/藝思2026秋冬.jpg", 
+                qrUrl: "https://event.hitachi-homeappliances.com.tw/reg.aspx?id=2102", 
                 taxUrl: "https://www.etax.nat.gov.tw/etwmain/etw210w/cases/services/OLFCDT01/0", 
                 oldUrl: "https://save3000.moeaea.gov.tw/subsidy02/index/index.aspx" 
             },
             {
                 cat: "日立藝思生活節", brand: "日立", 
-                name: "<br>藝思即享卷-居家款或享樂款$2000<br>(需線上申請)", 
-                desc: "2026/4/1 ~ 2026/7/31 \n(申請截止日2026/8/31)\n買日本製鋼板冰箱 \n<span class='text-blue'> RHS54TJ、RHS49NJ </span>\n 兩門下冷凍冰箱 \n <span class='text-blue'>HRBN7415DD</span> \n 過熱水蒸氣烘烤微波爐 \n <span class='text-blue'>NROS800AT</span> ", 
+                name: "<br>藝思即享券$1000<br>(需線上申請)", 
+                desc: "2026/10/01 ~ 2027/02/10\n(線上申請截止2027/02/28)\n兩門變頻鋼板冰箱\n<span class='text-blue'>HRTN5255MF1、HRTN5275MF1\nHRTN6443S、HRTN6408S</span>\n直立變頻洗衣機\n<span class='text-blue'>LTLH3MVW0T、LTL15MVW0T\nSF200ZHV、SF170ZHV</span>\n<span class='text-red'>審核通過(約4-6週)後以簡訊發送至申請人手機</span>", 
                 barcode: "", 
-                img: "日立冰洗/CQQ.jpg", // 請確保 GitHub 上檔案名為 ka10r.jpg (小寫)
-                qrUrl: "https://event.hitachi-homeappliances.com.tw/reg.aspx?id=2097", 
+                img: "日立冰洗/藝思2026秋冬.jpg", 
+                qrUrl: "https://event.hitachi-homeappliances.com.tw/reg.aspx?id=2102", 
                 taxUrl: "https://www.etax.nat.gov.tw/etwmain/etw210w/cases/services/OLFCDT01/0", 
                 oldUrl: "https://save3000.moeaea.gov.tw/subsidy02/index/index.aspx" 
             },
-                        {
+            {
                 cat: "日立藝思生活節", brand: "日立", 
-                name: "<br>藝思即享卷-居家款或享樂款$1000<br>(需線上申請)", 
-                desc: "2026/4/1 ~ 2026/7/31 \n(申請截止日2026/8/31)\n買兩門變頻鋼板冰箱 \n<span class='text-blue'> HRTN6443S、HRTN6408S</span> \n 直立式變頻洗衣機 \n <span class='text-blue'>LTL12MVW0T、LTLH3MVW0T \nLTL15MVW0T、SF200ZHV\nSF170ZHV</span>\n 熱泵式乾衣機 \n <span class='text-blue'>TD120XFVEM </span>\n獨立式洗碗機\n<span class='text-blue'>HDFF168CV</span>\n過熱水蒸氣烘烤微波爐\n<span class='text-blue'>MROW1000YT</span>", 
+                name: "<br>IRIS OHYAMA LED感應燈<br>(需線上申請)", 
+                desc: "2026/10/01 ~ 2027/02/10\n(線上申請截止2027/02/28)\n進口滾筒洗脫/洗脫烘\n<span class='text-blue'>BDD1054HVO、BD1054HVO</span>\n變頻氣炸微波烤箱\n<span class='text-blue'>HMRDA2713、HMRDS3213</span>\n全能洗地吸塵器\n<span class='text-blue'>PVXH4P、PVXHW4P\nPVXH4Q、PVXHW4Q</span>\n<span class='text-red'>審核通過(約4-6週)後由廠商宅配至申請人指定地址\n收件姓名/電話/郵遞區號/地址務必填完整</span>", 
                 barcode: "", 
-                img: "日立冰洗/CQQ.jpg", // 請確保 GitHub 上檔案名為 ka10r.jpg (小寫)
-                qrUrl: "https://event.hitachi-homeappliances.com.tw/reg.aspx?id=2097", 
+                img: "日立冰洗/藝思2026秋冬.jpg", 
+                qrUrl: "https://event.hitachi-homeappliances.com.tw/reg.aspx?id=2102", 
                 taxUrl: "https://www.etax.nat.gov.tw/etwmain/etw210w/cases/services/OLFCDT01/0", 
                 oldUrl: "https://save3000.moeaea.gov.tw/subsidy02/index/index.aspx" 
             },
-                        { 
+            { 
                 cat: "日立藝思生活節", brand: "日立", 
                 name: "49-400006-001\n冰箱免費運費$10", 
                 desc: "100公升以下$200\n101-199公升$250\n200-299公升$300\n300-399公升$450\n400-499公升$500\n500-599公升$700\n600公升以上$900\n對開冰箱$1200\nLG敲敲看冰箱$1500\n電子衣櫥$600\n1.拆大門/室內門/過窗$200\n2.拆冰箱門$1500/門\n3.冰箱過扶手$300\n4.對開冰箱過扶手$500", 

@@ -106,7 +106,7 @@ smartRawData.push(
         cat: "洗衣機", 
         brand: "日立", 
         spec: "變頻直立式", 
-        name: "<br>日立LTLH3MVW0TGG變頻直立式洗衣機13.5kg<br><span class='text-red'>(泰國製)、(靜墨灰)</span><br><span class='text-blue'>40-103989-001</span>", 
+        name: "<br>日立LTLH3MVW0TGG變頻直立式洗衣機13.5kg<br><span class='text-red'>(泰國製)、(靜墨灰)</span><br><span class='text-blue'>40-103989-001</span><br>日立藝思生活節<br><span class='text-red'>2026/10/01 ~ 2027/02/10</span><br>線上申請送:<br>藝思即享券$1000元*1<br><span class='text-red'>審核通過後以簡訊發送至申請人手機<br>需於2027/02/28前上網申請</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "59公分" },
@@ -131,12 +131,12 @@ smartRawData.push(
         </div>
     </div>
 `,  
-        type: "",
+        type: "gift",
         model: "LTLH3MVW0TGG變頻直立式洗衣機",
         barcode: ["8850207920067","2449401007023","2449401003025"], 
         customLabels: ["📦 商品","🚚 免運$100", "💰 收費$100"], // <--- 在這裡定義
         img: "日立冰洗/LTLH3.jpg", 
-        qrUrl: "",
+        qrUrl: "https://event.hitachi-homeappliances.com.tw/reg.aspx?id=2102",
         taxUrl: "", 
         oldUrl: "",
         catalogUrl: "https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/catalog/2026fullprodcutcatalog(AW).pdf", 
@@ -237,7 +237,7 @@ smartRawData.push(
         cat: "洗衣機", 
         brand: "日立", 
         spec: "變頻直立式", 
-        name: "<br>日立LTL15MVW0TGG變頻直立式洗衣機15kg<br><span class='text-red'>(泰國製)、(靜墨灰)</span><br><span class='text-blue'>40-103001-001</span>", 
+        name: "<br>日立LTL15MVW0TGG變頻直立式洗衣機15kg<br><span class='text-red'>(泰國製)、(靜墨灰)</span><br><span class='text-blue'>40-103001-001</span><br>日立藝思生活節<br><span class='text-red'>2026/10/01 ~ 2027/02/10</span><br>線上申請送:<br>藝思即享券$1000元*1<br><span class='text-red'>審核通過後以簡訊發送至申請人手機<br>需於2027/02/28前上網申請</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "59公分" },
@@ -267,13 +267,13 @@ smartRawData.push(
         </div>
     </div>
 `,
-        type: "",
+        type: "gift",
         model: "LTL15MVW0TGG",
         barcode: ["8850207921590","2449401007023","2449401003025"], 
         customLabels: ["📦 商品", "🚚 免運$100", "💰 收費$100"], 
         img: "日立冰洗/LTL15.jpg", 
-        giftImg: "",
-        qrUrl: "",
+        giftImg: "日立冰洗/藝思2026秋冬.jpg",
+        qrUrl: "https://event.hitachi-homeappliances.com.tw/reg.aspx?id=2102",
         taxUrl: "", 
         oldUrl: "",
         catalogUrl: "https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/catalog/2026fullprodcutcatalog(AW).pdf", 
@@ -283,7 +283,7 @@ smartRawData.push(
         cat: "洗衣機", 
         brand: "日立", 
         spec: "變頻直立式", 
-        name: "<br>日立SF170ZHVGG變頻溫水直立式洗衣機17kg<br><span class='text-red'>(泰國製)、(靜墨灰)</span><br><span class='text-blue'>40-104984-001</span>", 
+        name: "<br>日立SF170ZHVGG變頻溫水直立式洗衣機17kg<br><span class='text-red'>(泰國製)、(靜墨灰)</span><br><span class='text-blue'>40-104984-001</span><br>日立藝思生活節<br><span class='text-red'>2026/10/01 ~ 2027/02/10</span><br>線上申請送:<br>藝思即享券$1000元*1<br><span class='text-red'>審核通過後以簡訊發送至申請人手機<br>需於2027/02/28前上網申請</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "64公分" },
@@ -314,13 +314,13 @@ smartRawData.push(
         </div>
     </div>
 `,  
-        type: "",
+        type: "gift",
         model: "SF170ZHVGG",
         barcode: ["8850207919962","2449401007023","2449401003025"], 
         customLabels: ["📦 商品","🚚 免運$100", "💰 收費$100"], // <--- 在這裡定義
         img: "日立冰洗/SF170ZHV.jpg", 
-        giftImg: "",
-        qrUrl: "",
+        giftImg: "日立冰洗/藝思2026秋冬.jpg",
+        qrUrl: "https://event.hitachi-homeappliances.com.tw/reg.aspx?id=2102",
         taxUrl: "", 
         oldUrl: "",
         catalogUrl: "https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/catalog/2026fullprodcutcatalog(AW).pdf", 
@@ -330,7 +330,7 @@ smartRawData.push(
         cat: "洗衣機", 
         brand: "日立", 
         spec: "變頻直立式", 
-        name: "<br>日立SF200ZHVGG變頻溫水直立式洗衣機20kg<br><span class='text-red'>(泰國製)、(靜墨灰)</span><br><span class='text-blue'>40-105952-001</span>", 
+        name: "<br>日立SF200ZHVGG變頻溫水直立式洗衣機20kg<br><span class='text-red'>(泰國製)、(靜墨灰)</span><br><span class='text-blue'>40-105952-001</span><br>日立藝思生活節<br><span class='text-red'>2026/10/01 ~ 2027/02/10</span><br>線上申請送:<br>藝思即享券$1000元*1<br><span class='text-red'>審核通過後以簡訊發送至申請人手機<br>需於2027/02/28前上網申請</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "64公分" },
@@ -361,13 +361,13 @@ smartRawData.push(
         </div>
     </div>
 `,  
-        type: "",
+        type: "gift",
         model: "SF200ZHVGG",
         barcode: ["8850207919979","2449401007023","2449401003025"], 
         customLabels: ["📦 商品","🚚 免運$100", "💰 收費$100"], // <--- 在這裡定義
         img: "日立冰洗/SF200ZHV.jpg", 
-        giftImg: "",
-        qrUrl: "",
+        giftImg: "日立冰洗/藝思2026秋冬.jpg",
+        qrUrl: "https://event.hitachi-homeappliances.com.tw/reg.aspx?id=2102",
         taxUrl: "", 
         oldUrl: "",
         catalogUrl: "https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/catalog/2026fullprodcutcatalog(AW).pdf", 
@@ -378,7 +378,7 @@ smartRawData.push(
         cat: "洗衣機", 
         brand: "日立", 
         spec: "洗脫烘滾筒", 
-        name: "<br>日立BDSG120JJW變頻洗脫烘滾筒左開12kg<br><span class='text-red'>(日本製)、(雪霧白)</span><br><span class='text-blue'>40-110250-001</span>", 
+        name: "<br>日立BDSG120JJW變頻洗脫烘滾筒左開12kg<br><span class='text-red'>(日本製)、(雪霧白)</span><br><span class='text-blue'>40-110250-001</span><br>日立藝思生活節<br><span class='text-red'>2026/10/01 ~ 2027/02/10</span><br>線上申請送:<br>藝思即享券$2000元*1<br><span class='text-red'>審核通過後以簡訊發送至申請人手機<br>需於2027/02/28前上網申請</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "63公分(含排水管)" },
@@ -408,13 +408,13 @@ smartRawData.push(
         </div>
     </div>
 `, 
-        type: "",
+        type: "gift",
         model: "BDSG120JJW",
         barcode: ["4549873197258","2449401007023","2449401003025"], 
         customLabels: ["📦 商品","🚚 免運$100", "💰 收費$100"], // <--- 在這裡定義
         img: "日立冰洗/BDSG120JJ.jpg", 
-        giftImg: "",
-        qrUrl: "",
+        giftImg: "日立冰洗/藝思2026秋冬.jpg",
+        qrUrl: "https://event.hitachi-homeappliances.com.tw/reg.aspx?id=2102",
         taxUrl: "", 
         oldUrl: "",
         catalogUrl: "https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/catalog/2026fullprodcutcatalog(AW).pdf", 
@@ -424,7 +424,7 @@ smartRawData.push(
         cat: "洗衣機", 
         brand: "日立", 
         spec: "熱泵洗脫烘滾筒", 
-        name: "<br>日立BDSX150JJRW變頻熱泵洗脫烘滾筒右開15kg<br><span class='text-red'>(日本製)、(雪霧白)</span><br><span class='text-blue'>40-110252-001</span><br>", 
+        name: "<br>日立BDSX150JJRW變頻熱泵洗脫烘滾筒右開15kg<br><span class='text-red'>(日本製)、(雪霧白)</span><br><span class='text-blue'>40-110252-001</span><br><br>日立藝思生活節<br><span class='text-red'>2026/10/01 ~ 2027/02/10</span><br>線上申請送:<br>藝思即享券$3000元*1<br><span class='text-red'>審核通過後以簡訊發送至申請人手機<br>需於2027/02/28前上網申請</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "63公分(含排水管)" },
@@ -459,13 +459,13 @@ smartRawData.push(
         </div>
     </div>
 `, 
-        type: "",
+        type: "gift",
         model: "BDSX150JJRW",
         barcode: ["4549873198798","2449401007023","2449401003025"], 
         customLabels: ["📦 商品","🚚 免運$100", "💰 收費$100"], // <--- 在這裡定義
         img: "日立冰洗/BDSX150JJRW.jpg", 
-        giftImg: "",
-        qrUrl: "",
+        giftImg: "日立冰洗/藝思2026秋冬.jpg",
+        qrUrl: "https://event.hitachi-homeappliances.com.tw/reg.aspx?id=2102",
         taxUrl: "", 
         oldUrl: "",
         catalogUrl: "https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/catalog/2026fullprodcutcatalog(AW).pdf", 
@@ -475,7 +475,7 @@ smartRawData.push(
         cat: "洗衣機", 
         brand: "日立", 
         spec: "熱泵洗脫烘滾筒", 
-        name: "<br>日立BDSX150JJW變頻熱泵洗脫烘滾筒左開15kg<br><span class='text-red'>(日本製)、(雪霧白)</span><br><span class='text-blue'>40-110253-001</span><br>", 
+        name: "<br>日立BDSX150JJW變頻熱泵洗脫烘滾筒左開15kg<br><span class='text-red'>(日本製)、(雪霧白)</span><br><span class='text-blue'>40-110253-001</span><br><br>日立藝思生活節<br><span class='text-red'>2026/10/01 ~ 2027/02/10</span><br>線上申請送:<br>藝思即享券$3000元*1<br><span class='text-red'>審核通過後以簡訊發送至申請人手機<br>需於2027/02/28前上網申請</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "63公分(含排水管)" },
@@ -510,13 +510,13 @@ smartRawData.push(
         </div>
     </div>
 `, 
-        type: "",
+        type: "gift",
         model: "BDSX150JJW",
         barcode: ["4549873196381","2449401007023","2449401003025"], 
         customLabels: ["📦 商品","🚚 免運$100", "💰 收費$100"], // <--- 在這裡定義
         img: "日立冰洗/BDSX150JJW.jpg", 
-        giftImg: "",
-        qrUrl: "",
+        giftImg: "日立冰洗/藝思2026秋冬.jpg",
+        qrUrl: "https://event.hitachi-homeappliances.com.tw/reg.aspx?id=2102",
         taxUrl: "", 
         oldUrl: "",
         catalogUrl: "https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/catalog/2026fullprodcutcatalog(AW).pdf", 
@@ -526,7 +526,7 @@ smartRawData.push(
         cat: "洗衣機", 
         brand: "日立", 
         spec: "洗脫烘滾筒", 
-        name: "<br>日立BDSV130JJW變頻洗脫烘滾筒左開13kg<br><span class='text-red'>(日本製)、(雪霧白)</span><br><span class='text-blue'>40-110268-001</span>", 
+        name: "<br>日立BDSV130JJW變頻洗脫烘滾筒左開13kg<br><span class='text-red'>(日本製)、(雪霧白)</span><br><span class='text-blue'>40-110268-001</span><br>日立藝思生活節<br><span class='text-red'>2026/10/01 ~ 2027/02/10</span><br>線上申請送:<br>藝思即享券$3000元*1<br><span class='text-red'>審核通過後以簡訊發送至申請人手機<br>需於2027/02/28前上網申請</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "62公分" },
@@ -558,13 +558,13 @@ smartRawData.push(
         </div>
     </div>
 `,
-        type: "",
+        type: "gift",
         model: "BDSV130JJW",
         barcode: ["4549873197234","2449401007023","2449401003025"], 
         customLabels: ["📦 商品", "🚚 免運$100", "💰 收費$100"], 
         img: "日立冰洗/BDSV130JJ.jpg", 
-        giftImg: "",
-        qrUrl: "",
+        giftImg: "日立冰洗/藝思2026秋冬.jpg",
+        qrUrl: "https://event.hitachi-homeappliances.com.tw/reg.aspx?id=2102",
         taxUrl: "", 
         oldUrl: "",
         catalogUrl: "https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/catalog/2026fullprodcutcatalog(AW).pdf", 
@@ -574,7 +574,7 @@ smartRawData.push(
         cat: "洗衣機", 
         brand: "日立", 
         spec: "洗脫烘滾筒", 
-        name: "<br>日立BDSV130JJRW變頻洗脫烘滾筒右開13kg<br><span class='text-red'>(日本製)、(雪霧白)</span><br><span class='text-blue'>40-110269-001</span>", 
+        name: "<br>日立BDSV130JJRW變頻洗脫烘滾筒右開13kg<br><span class='text-red'>(日本製)、(雪霧白)</span><br><span class='text-blue'>40-110269-001</span><br>日立藝思生活節<br><span class='text-red'>2026/10/01 ~ 2027/02/10</span><br>線上申請送:<br>藝思即享券$3000元*1<br><span class='text-red'>審核通過後以簡訊發送至申請人手機<br>需於2027/02/28前上網申請</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "62公分" },
@@ -606,13 +606,13 @@ smartRawData.push(
         </div>
     </div>
 `,
-        type: "",
+        type: "gift",
         model: "BDSV130JJRW",
         barcode: ["4549873197241","2449401007023","2449401003025"], 
         customLabels: ["📦 商品", "🚚 免運$100", "💰 收費$100"], 
         img: "日立冰洗/BDSV130JJ.jpg", 
-        giftImg: "",
-        qrUrl: "",
+        giftImg: "日立冰洗/藝思2026秋冬.jpg",
+        qrUrl: "https://event.hitachi-homeappliances.com.tw/reg.aspx?id=2102",
         taxUrl: "", 
         oldUrl: "",
         catalogUrl: "https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/catalog/2026fullprodcutcatalog(AW).pdf", 
@@ -622,7 +622,7 @@ smartRawData.push(
         cat: "洗衣機", 
         brand: "日立", 
         spec: "熱泵洗脫烘滾筒", 
-        name: "<br>日立BDSZ150KJH變頻熱泵洗脫烘滾筒左開15kg<br><span class='text-red'>(日本製)、(曜墨灰)</span><br><span class='text-blue'>40-110270-001</span>", 
+        name: "<br>日立BDSZ150KJH變頻熱泵洗脫烘滾筒左開15kg<br><span class='text-red'>(日本製)、(曜墨灰)</span><br><span class='text-blue'>40-110270-001</span><br>日立藝思生活節<br><span class='text-red'>2026/10/01 ~ 2027/02/10</span><br>線上申請送:<br>藝思即享券$3000元*1<br><span class='text-red'>審核通過後以簡訊發送至申請人手機<br>需於2027/02/28前上網申請</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "63公分" },
@@ -653,13 +653,13 @@ smartRawData.push(
         </div>
     </div>
 `,
-        type: "",
+        type: "gift",
         model: "BDSZ150KJH",
         barcode: ["4549873215556","2449401007023","2449401003025"], 
         customLabels: ["📦 商品", "🚚 免運$100", "💰 收費$100"], 
         img: "日立冰洗/BDSZ150KJ.jpg", 
-        giftImg: "",
-        qrUrl: "",
+        giftImg: "日立冰洗/藝思2026秋冬.jpg",
+        qrUrl: "https://event.hitachi-homeappliances.com.tw/reg.aspx?id=2102",
         taxUrl: "", 
         oldUrl: "",
         catalogUrl: "https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/catalog/2026fullprodcutcatalog(AW).pdf", 
@@ -669,7 +669,7 @@ smartRawData.push(
         cat: "洗衣機", 
         brand: "日立", 
         spec: "熱泵洗脫烘滾筒", 
-        name: "<br>日立BDSZ150KJRH變頻熱泵洗脫烘滾筒右開15kg<br><span class='text-red'>(日本製)、(曜墨灰)</span><br><span class='text-blue'>40-110271-001</span>", 
+        name: "<br>日立BDSZ150KJRH變頻熱泵洗脫烘滾筒右開15kg<br><span class='text-red'>(日本製)、(曜墨灰)</span><br><span class='text-blue'>40-110271-001</span><br>日立藝思生活節<br><span class='text-red'>2026/10/01 ~ 2027/02/10</span><br>線上申請送:<br>藝思即享券$3000元*1<br><span class='text-red'>審核通過後以簡訊發送至申請人手機<br>需於2027/02/28前上網申請</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "63公分" },
@@ -700,13 +700,13 @@ smartRawData.push(
         </div>
     </div>
 `,
-        type: "",
+        type: "gift",
         model: "BDSZ150KJRH",
         barcode: ["4549873215563","2449401007023","2449401003025"], 
         customLabels: ["📦 商品", "🚚 免運$100", "💰 收費$100"], 
         img: "日立冰洗/BDSZ150KJ.jpg", 
-        giftImg: "",
-        qrUrl: "",
+        giftImg: "日立冰洗/藝思2026秋冬.jpg",
+        qrUrl: "https://event.hitachi-homeappliances.com.tw/reg.aspx?id=2102",
         taxUrl: "", 
         oldUrl: "",
         catalogUrl: "https://www.hitachi-homeappliances.com.tw/image/hsct/service/download/catalog/2026fullprodcutcatalog(AW).pdf", 
