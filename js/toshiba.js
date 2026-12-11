@@ -357,7 +357,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "東芝", 
         spec: "六門", 
-        name: "<br>東芝 GR-ZP550TFW(UW)六門變頻冰箱-551L<br><span class='text-red'>(鏡面白)</span><br><span class='text-blue'>40-013975-001</span>", 
+        name: "<br>東芝 GR-ZP550TFW(UW)六門變頻冰箱-551L<br><span class='text-red'>(玻璃白)</span><br><span class='text-blue'>40-013975-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "68.5公分" },
@@ -390,7 +390,7 @@ smartRawData.push(
         model: "GR-ZP550TFW(UW)",
         barcode: ["8858730387623", "2449400007024", "2449400003026"], 
         customLabels: ["📦 商品", "🚚 免運$100", "💰 收費$100"], 
-        img: "", 
+        img: "東芝冰洗/GR-ZP550TFW-UW.jpg", 
         giftImg: "",
         qrUrl: "",
         taxUrl: "", 
