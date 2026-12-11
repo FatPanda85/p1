@@ -826,7 +826,7 @@ rawData.push(
              {
                 cat: "日立藝思生活節", brand: "日立", 
                 name: "<br>藝思即享券$6000<br>(需線上申請)", 
-                desc: "2026/10/01 ~ 2027/02/10\n(線上申請截止2027/02/28)\n買日本製旗艦冰箱\n<span class='text-blue'>RZXC740KJ</span>\n<span class='text-red'>審核通過(約4-6週)後以簡訊發送至申請人手機</span>\n可選36家以上品牌：星巴克、85度C、CoCo、全家、統一超商商品卡、家樂福、大全聯、MUJI、寶雅、康是美、迪卡儂、foodpanda、SOGO、台北101…\n<span class='text-red'>點活動辦法圖看完整品牌，簡訊送出後無法更改票券種類</span>", 
+                desc: "2026/10/01 ~ 2027/02/10\n(線上申請截止2027/02/28)\n買日本製旗艦冰箱\n<span class='text-blue'>RZXC740KJ</span>\n<span class='text-red'>審核通過(約4-6週)後以簡訊發送至申請人手機</span>\n可選36家以上品牌：星巴克、85度C、CoCo、全家、統一超商商品卡、家樂福、大全聯、MUJI、寶雅、康是美、迪卡儂、foodpanda、SOGO、台北101…\n<span class='text-red'>廠商以簡訊寄送連結，客人點開後自選品牌，確認品牌後就不可更改<br>點活動辦法圖看完整品牌</span>", 
                 barcode: "", 
                 img: "日立冰洗/藝思2026秋冬.jpg", 
                 giftImg: "日立冰洗/藝思2026秋冬辦法.jpg", 
@@ -837,7 +837,7 @@ rawData.push(
             {
                 cat: "日立藝思生活節", brand: "日立", 
                 name: "<br>藝思即享券$5000<br>(需線上申請)", 
-                desc: "2026/10/01 ~ 2027/02/10\n(線上申請截止2027/02/28)\n日本製旗艦冰箱\n<span class='text-blue'>RGG670TJ、RGG670YJ</span>\n十字對開琉璃冰箱\n<span class='text-blue'>HR4N9713DFSVA、HR4N9638ESVAD</span>\n蒸氣熱泵式乾衣機\n<span class='text-blue'>TD120XFVEM</span>\n<span class='text-red'>審核通過(約4-6週)後以簡訊發送至申請人手機</span>\n可選36家以上品牌：星巴克、85度C、CoCo、全家、統一超商商品卡、家樂福、大全聯、MUJI、寶雅、康是美、迪卡儂、foodpanda、SOGO、台北101…\n<span class='text-red'>點活動辦法圖看完整品牌，簡訊送出後無法更改票券種類</span>", 
+                desc: "2026/10/01 ~ 2027/02/10\n(線上申請截止2027/02/28)\n日本製旗艦冰箱\n<span class='text-blue'>RGG670TJ、RGG670YJ</span>\n十字對開琉璃冰箱\n<span class='text-blue'>HR4N9713DFSVA、HR4N9638ESVAD</span>\n蒸氣熱泵式乾衣機\n<span class='text-blue'>TD120XFVEM</span>\n<span class='text-red'>審核通過(約4-6週)後以簡訊發送至申請人手機</span>\n可選36家以上品牌：星巴克、85度C、CoCo、全家、統一超商商品卡、家樂福、大全聯、MUJI、寶雅、康是美、迪卡儂、foodpanda、SOGO、台北101…\n<span class='text-red'>廠商以簡訊寄送連結，客人點開後自選品牌，確認品牌後就不可更改<br>點活動辦法圖看完整品牌</span>", 
                 barcode: "", 
                 img: "日立冰洗/藝思2026秋冬.jpg", 
                 giftImg: "日立冰洗/藝思2026秋冬辦法.jpg", 
@@ -848,7 +848,7 @@ rawData.push(
             {
                 cat: "日立藝思生活節", brand: "日立", 
                 name: "<br>藝思即享券$3000<br>(需線上申請)", 
-                desc: "2026/10/01 ~ 2027/02/10\n(線上申請截止2027/02/28)\n日本製琉璃冰箱\n<span class='text-blue'>RHW540RJ、RHW540YJ\nRHW620RJ、RHW620YJ</span>\n日本製鋼板冰箱\n<span class='text-blue'>RHSF53NJ、RHSF54YJ\nRTSF62WJ、RTSF62YJ</span>\n日本製滾筒洗脫烘\n<span class='text-blue'>BDSX150JJ、BDSX150JJR\nBDSZ150KJ、BDSZ150KJR\nBDSV130JJ、BDSV130JJR</span>\n過熱水蒸氣烘烤微波爐\n<span class='text-blue'>MROS800AT</span>\n<span class='text-red'>審核通過(約4-6週)後以簡訊發送至申請人手機</span>\n可選36家以上品牌：星巴克、85度C、CoCo、全家、統一超商商品卡、家樂福、大全聯、MUJI、寶雅、康是美、迪卡儂、foodpanda、SOGO、台北101…\n<span class='text-red'>點活動辦法圖看完整品牌，簡訊送出後無法更改票券種類</span>", 
+                desc: "2026/10/01 ~ 2027/02/10\n(線上申請截止2027/02/28)\n日本製琉璃冰箱\n<span class='text-blue'>RHW540RJ、RHW540YJ\nRHW620RJ、RHW620YJ</span>\n日本製鋼板冰箱\n<span class='text-blue'>RHSF53NJ、RHSF54YJ\nRTSF62WJ、RTSF62YJ</span>\n日本製滾筒洗脫烘\n<span class='text-blue'>BDSX150JJ、BDSX150JJR\nBDSZ150KJ、BDSZ150KJR\nBDSV130JJ、BDSV130JJR</span>\n過熱水蒸氣烘烤微波爐\n<span class='text-blue'>MROS800AT</span>\n<span class='text-red'>審核通過(約4-6週)後以簡訊發送至申請人手機</span>\n可選36家以上品牌：星巴克、85度C、CoCo、全家、統一超商商品卡、家樂福、大全聯、MUJI、寶雅、康是美、迪卡儂、foodpanda、SOGO、台北101…\n<span class='text-red'>廠商以簡訊寄送連結，客人點開後自選品牌，確認品牌後就不可更改<br>點活動辦法圖看完整品牌</span>", 
                 barcode: "", 
                 img: "日立冰洗/藝思2026秋冬.jpg", 
                 giftImg: "日立冰洗/藝思2026秋冬辦法.jpg", 
@@ -859,7 +859,7 @@ rawData.push(
             {
                 cat: "日立藝思生活節", brand: "日立", 
                 name: "<br>藝思即享券$2000<br>(需線上申請)", 
-                desc: "2026/10/01 ~ 2027/02/10\n(線上申請截止2027/02/28)\n日本製鋼板冰箱\n<span class='text-blue'>RHS49NJ、RHS54TJ</span>\n日本製滾筒洗脫烘\n<span class='text-blue'>BDSG120JJ</span>\n兩門下冷凍冰箱\n<span class='text-blue'>HRBN5366DF、HRBN5366DFL\nHRBN5366DF1、HRBN5366DFL1</span>\n<span class='text-red'>11/1~12/31買HRBN5366DF1、HRBN5366DFL1\n再加贈藝思即享券$3000</span>\n日本製過熱水蒸氣烘烤微波爐\n<span class='text-blue'>MROBK5000AT</span>\n<span class='text-red'>審核通過(約4-6週)後以簡訊發送至申請人手機</span>\n可選36家以上品牌：星巴克、85度C、CoCo、全家、統一超商商品卡、家樂福、大全聯、MUJI、寶雅、康是美、迪卡儂、foodpanda、SOGO、台北101…\n<span class='text-red'>點活動辦法圖看完整品牌，簡訊送出後無法更改票券種類</span>", 
+                desc: "2026/10/01 ~ 2027/02/10\n(線上申請截止2027/02/28)\n日本製鋼板冰箱\n<span class='text-blue'>RHS49NJ、RHS54TJ</span>\n日本製滾筒洗脫烘\n<span class='text-blue'>BDSG120JJ</span>\n兩門下冷凍冰箱\n<span class='text-blue'>HRBN5366DF、HRBN5366DFL\nHRBN5366DF1、HRBN5366DFL1</span>\n<span class='text-red'>11/1~12/31買HRBN5366DF1、HRBN5366DFL1\n再加贈藝思即享券$3000</span>\n日本製過熱水蒸氣烘烤微波爐\n<span class='text-blue'>MROBK5000AT</span>\n<span class='text-red'>審核通過(約4-6週)後以簡訊發送至申請人手機</span>\n可選36家以上品牌：星巴克、85度C、CoCo、全家、統一超商商品卡、家樂福、大全聯、MUJI、寶雅、康是美、迪卡儂、foodpanda、SOGO、台北101…\n<span class='text-red'>廠商以簡訊寄送連結，客人點開後自選品牌，確認品牌後就不可更改<br>點活動辦法圖看完整品牌</span>", 
                 barcode: "", 
                 img: "日立冰洗/藝思2026秋冬.jpg", 
                 giftImg: "日立冰洗/藝思2026秋冬辦法.jpg", 
@@ -870,7 +870,7 @@ rawData.push(
             {
                 cat: "日立藝思生活節", brand: "日立", 
                 name: "<br>藝思即享券$1000<br>(需線上申請)", 
-                desc: "2026/10/01 ~ 2027/02/10\n(線上申請截止2027/02/28)\n兩門變頻鋼板冰箱\n<span class='text-blue'>HRTN5255MF1、HRTN5275MF1\nHRTN6443S、HRTN6408S</span>\n直立變頻洗衣機\n<span class='text-blue'>LTLH3MVW0T、LTL15MVW0T\nSF200ZHV、SF170ZHV</span>\n<span class='text-red'>審核通過(約4-6週)後以簡訊發送至申請人手機</span>\n可選36家以上品牌：星巴克、85度C、CoCo、全家、統一超商商品卡、家樂福、大全聯、MUJI、寶雅、康是美、迪卡儂、foodpanda、SOGO、台北101…\n<span class='text-red'>點活動辦法圖看完整品牌，簡訊送出後無法更改票券種類</span>", 
+                desc: "2026/10/01 ~ 2027/02/10\n(線上申請截止2027/02/28)\n兩門變頻鋼板冰箱\n<span class='text-blue'>HRTN5255MF1、HRTN5275MF1\nHRTN6443S、HRTN6408S</span>\n直立變頻洗衣機\n<span class='text-blue'>LTLH3MVW0T、LTL15MVW0T\nSF200ZHV、SF170ZHV</span>\n<span class='text-red'>審核通過(約4-6週)後以簡訊發送至申請人手機</span>\n可選36家以上品牌：星巴克、85度C、CoCo、全家、統一超商商品卡、家樂福、大全聯、MUJI、寶雅、康是美、迪卡儂、foodpanda、SOGO、台北101…\n<span class='text-red'>廠商以簡訊寄送連結，客人點開後自選品牌，確認品牌後就不可更改<br>點活動辦法圖看完整品牌</span>", 
                 barcode: "", 
                 img: "日立冰洗/藝思2026秋冬.jpg", 
                 giftImg: "日立冰洗/藝思2026秋冬辦法.jpg", 
