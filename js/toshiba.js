@@ -1,5 +1,5 @@
 // ==========================================================================
-// ⚡ 家電智慧查詢 資料庫 (東芝 冰箱與洗衣機系列) 共 21 筆
+// ⚡ 家電智慧查詢 資料庫 (東芝 冰箱與洗衣機系列) 共 18 筆
 // ==========================================================================
 smartRawData.push(
     {
@@ -211,8 +211,8 @@ smartRawData.push(
 `,
         type: "",
         model: "GR-RT666WI-PGT",
-        barcode: ["2449400007024", "2449400003026"], 
-        customLabels: ["🚚 免運$100", "💰 收費$100"], 
+        barcode: ["8858730391521", "2449400007024", "2449400003026"], 
+        customLabels: ["📦 商品", "🚚 免運$100", "💰 收費$100"], 
         img: "東芝冰洗/GR-RT666WI-GG.jpg", 
         giftImg: "",
         qrUrl: "",
@@ -363,6 +363,7 @@ smartRawData.push(
         { label: "寬", value: "68.5公分" },
         { label: "高", value: "183.3公分" },
         { label: "深", value: "69.9公分" },
+        { label: "年耗電(度)", value: "<span class='text-red'>300</span>" },
         { label: "容量規格", value: "" },
         { label: "有效容積", value: "551<span style='color: #666;'>L</span>" },
         { label: "冷藏室", value: "281<span style='color: #666;'>L</span>" },
@@ -375,6 +376,7 @@ smartRawData.push(
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
         <div style="margin: 0; font-weight: bold;">● 有效容積551L</div>
         <div style="margin: 0; padding: 0;">
+            ● 能源效率第一級<br>
             ● 雙電動觸控門<br>
             ● 中置蔬果室設計<br>
             ● 抗菌鮮凍保鮮室<br>
@@ -439,49 +441,6 @@ smartRawData.push(
         oldUrl: "",
         catalogUrl: "", 
         productUrl: "https://www.toshiba-lifestyle.com/tw/laundries/non-direct-drive-washer/aw-m1150pta-ww"
-    },
-    {
-        cat: "洗衣機", 
-        brand: "東芝", 
-        spec: "變頻直立式", 
-        name: "<br>東芝 AW-DUJ13GG超微奈米泡泡直立式洗衣機-13kg<br><span class='text-red'>(黑耀金)</span><br><span class='text-blue'>40-103940-001</span>", 
-       specs: [
-        { label: "機器尺寸", value: "" },
-        { label: "寬", value: "60.5公分" },
-        { label: "高", value: "103公分" },
-        { label: "深", value: "62.5公分" },
-        { label: "包裝箱尺寸", value: "" },
-        { label: "寬", value: "64.5公分" },
-        { label: "高", value: "108.4公分" },
-        { label: "深", value: "69.5公分" },
-        { label: "洗/烘重量", value: "" },
-        { label: "洗衣", value: "13<span style='color: #666;'>公斤</span>" },
-        { label: "運費資訊", value: "<span style='color: red; font-weight: bold;'>$400</span>" }
-        ],
-       desc: `
-        <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
-        <div style="margin: 0; font-weight: bold;">● 洗衣13kg</div>
-        <div style="margin: 0; padding: 0;">
-            ● 金級省水標章<br>
-            ● 超微奈米泡泡<br>
-            ● 東芝超勁洗淨、勁流渦輪<br>
-            ● 3D六爪蜂巢迴轉盤<br>
-            ● DD超變頻馬達<br>
-            ● 變頻馬達保固10年
-        </div>
-    </div>
-`,
-        type: "",
-        model: "AW-DUJ13GG",
-        barcode: ["8858730310959", "2449401007023", "2449401003025"], 
-        customLabels: ["📦 商品", "🚚 免運$100", "💰 收費$100"], 
-        img: "", 
-        giftImg: "",
-        qrUrl: "",
-        taxUrl: "", 
-        oldUrl: "",
-        catalogUrl: "", 
-        productUrl: "https://www.toshiba-lifestyle.com/tw/laundries/top-load-washer/aw-duj13gg"
     },
     {
         cat: "洗衣機", 
@@ -569,94 +528,6 @@ smartRawData.push(
         oldUrl: "",
         catalogUrl: "", 
         productUrl: "https://www.toshiba-lifestyle.com/tw/laundries/top-load-washer/aw-t26d1600xta-mg"
-    },
-    {
-        cat: "洗衣機", 
-        brand: "東芝", 
-        spec: "變頻直立式", 
-        name: "<br>東芝 AW-DMUH17WAG超微奈米泡泡直立式洗衣機-17kg<br><span class='text-red'>(髮絲銀)</span><br><span class='text-blue'>40-104937-001</span>", 
-       specs: [
-        { label: "機器尺寸", value: "" },
-        { label: "寬", value: "64公分" },
-        { label: "高", value: "106.1公分" },
-        { label: "深", value: "64公分" },
-        { label: "包裝箱尺寸", value: "" },
-        { label: "寬", value: "69.5公分" },
-        { label: "高", value: "115公分" },
-        { label: "深", value: "74公分" },
-        { label: "洗/烘重量", value: "" },
-        { label: "洗衣", value: "17<span style='color: #666;'>公斤</span>" },
-        { label: "運費資訊", value: "<span style='color: red; font-weight: bold;'>$400</span>" }
-        ],
-       desc: `
-        <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
-        <div style="margin: 0; font-weight: bold;">● 洗衣17kg</div>
-        <div style="margin: 0; padding: 0;">
-            ● 金級省水標章<br>
-            ● 超微奈米泡泡<br>
-            ● 晶鑽鍍膜洗衣槽<br>
-            ● 東芝勁流渦輪<br>
-            ● SDD超變頻直驅馬達<br>
-            ● 安全式緩降玻璃上蓋<br>
-            ● 變頻馬達保固10年
-        </div>
-    </div>
-`,
-        type: "",
-        model: "AW-DMUH17WAG",
-        barcode: ["8858730311031", "2449401007023", "2449401003025"], 
-        customLabels: ["📦 商品", "🚚 免運$100", "💰 收費$100"], 
-        img: "東芝冰洗/AW-DMUH17WAG.jpg", 
-        giftImg: "",
-        qrUrl: "",
-        taxUrl: "", 
-        oldUrl: "",
-        catalogUrl: "", 
-        productUrl: "https://www.toshiba-lifestyle.com/tw/laundries/top-load-washer/aw-dmuh17wag"
-    },
-    {
-        cat: "洗衣機", 
-        brand: "東芝", 
-        spec: "變頻直立式", 
-        name: "<br>東芝AW-DMUH17WATA(SS)直立式洗衣機-17kg<br><span class='text-red'>(髮絲銀)</span><br><span class='text-blue'>40-104976-001</span>", 
-       specs: [
-        { label: "機器尺寸", value: "" },
-        { label: "寬", value: "64公分" },
-        { label: "高", value: "106.1公分" },
-        { label: "深", value: "64公分" },
-        { label: "包裝箱尺寸", value: "" },
-        { label: "寬", value: "69.5公分" },
-        { label: "高", value: "115公分" },
-        { label: "深", value: "74公分" },
-        { label: "洗/烘重量", value: "" },
-        { label: "洗衣", value: "17<span style='color: #666;'>公斤</span>" },
-        { label: "運費資訊", value: "<span style='color: red; font-weight: bold;'>$400</span>" }
-        ],
-       desc: `
-        <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
-        <div style="margin: 0; font-weight: bold;">● 洗衣17kg</div>
-        <div style="margin: 0; padding: 0;">
-            ● 金級省水標章<br>
-            ● 超微奈米泡泡<br>
-            ● Ag+銀離子抗菌<br>
-            ● 晶鑽鍍膜洗衣槽<br>
-            ● 東芝勁流渦輪<br>
-            ● SDD超變頻直驅馬達<br>
-            ● 變頻馬達保固10年
-        </div>
-    </div>
-`,
-        type: "",
-        model: "AW-DMUH17WATA(SS)",
-        barcode: ["8858730312250", "2449401007023", "2449401003025"], 
-        customLabels: ["📦 商品", "🚚 免運$100", "💰 收費$100"], 
-        img: "東芝冰洗/AW-DMUH17WATA.jpg", 
-        giftImg: "",
-        qrUrl: "",
-        taxUrl: "", 
-        oldUrl: "",
-        catalogUrl: "", 
-        productUrl: "https://www.toshiba-lifestyle.com/tw/laundries/top-load-washer/aw-dmuh17wata-ss"
     },
     {
         cat: "洗衣機", 
@@ -834,24 +705,33 @@ smartRawData.push(
         cat: "洗衣機", 
         brand: "東芝", 
         spec: "洗脫烘滾筒", 
-        name: "<br>東芝TWD-T36BP160MWTA(MG)洗脫烘洗衣機-15kg<br><span class='text-blue'>40-110263-001</span>", 
+        name: "<br>東芝TWD-T35BP160MWTA(MG)原色洗洗脫烘洗衣機-15kg<br><span class='text-red'>(莫蘭迪灰)</span><br><span class='text-blue'>40-110263-001</span>", 
        specs: [
+        { label: "機器尺寸", value: "" },
+        { label: "寬", value: "59.5公分" },
+        { label: "高", value: "85公分" },
+        { label: "深", value: "71.5公分" },
         { label: "洗/烘重量", value: "" },
         { label: "洗衣", value: "15<span style='color: #666;'>公斤</span>" },
+        { label: "烘衣", value: "9<span style='color: #666;'>公斤</span>" },
         { label: "運費資訊", value: "<span style='color: red; font-weight: bold;'>$700</span>" }
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
-        <div style="margin: 0; font-weight: bold;">● 洗衣15kg</div>
+        <div style="margin: 0; font-weight: bold;">● 洗衣15kg / 烘衣9kg</div>
         <div style="margin: 0; padding: 0;">
-            ● 沖浪洗淨2.0<br>
-            ● 洗脫烘一機完成<br>
-            ● BLDC變頻馬達
+            ● 金級省水標章<br>
+            ● 原色洗 護色洗淨技術<br>
+            ● 沖浪洗淨2.0、旋風速溶科技<br>
+            ● AROMA+ 衣物留香<br>
+            ● Ag+抗菌銀離子、桶槽全方位淨化<br>
+            ● 智慧精準烘乾、APP遠端操控<br>
+            ● ORIGIN INVERTER 變頻馬達保固10年
         </div>
     </div>
 `,
         type: "",
-        model: "TWD-T36BP160MWTA(MG)",
+        model: "TWD-T35BP160MWTA(MG)",
         barcode: ["6978486821959", "2449401007023", "2449401003025"], 
         customLabels: ["📦 商品", "🚚 免運$100", "💰 收費$100"], 
         img: "東芝冰洗/TWD-T35BP160.jpg", 
@@ -860,7 +740,7 @@ smartRawData.push(
         taxUrl: "", 
         oldUrl: "",
         catalogUrl: "", 
-        productUrl: ""
+        productUrl: "https://www.toshiba-lifestyle.com/tw/washing-machine/laundry/front-loading/toshiba-15kg-original-color-iot-inverter-front-load-washing-machine-twd-t35bp160mwta-mg"
     },
     {
         cat: "洗衣機", 

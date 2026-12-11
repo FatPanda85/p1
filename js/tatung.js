@@ -131,8 +131,12 @@ smartRawData.push(
         cat: "洗衣機", 
         brand: "大同", 
         spec: "定頻直立式", 
-        name: "<br>大同TAW-A150GW定頻洗衣機-15kg<br><span class='text-blue'>40-103997-001</span>", 
+        name: "<br>大同TAW-A150GW定頻洗衣機-15kg<br><span class='text-red'>(典雅白)</span><br><span class='text-blue'>40-103997-001</span>", 
        specs: [
+        { label: "機器尺寸", value: "" },
+        { label: "寬", value: "66.5公分" },
+        { label: "高", value: "106.2公分" },
+        { label: "深", value: "67.8公分" },
         { label: "洗/烘重量", value: "" },
         { label: "洗衣", value: "15<span style='color: #666;'>公斤</span>" },
         { label: "運費資訊", value: "<span style='color: red; font-weight: bold;'>$400</span>" }
@@ -142,9 +146,12 @@ smartRawData.push(
         <div style="margin: 0; font-weight: bold;">● 洗衣15kg</div>
         <div style="margin: 0; padding: 0;">
             ● Smart Fuzzy智慧控制<br>
-            ● 自動斷電安全設計<br>
-            ● 緩降式強化玻璃上蓋<br>
-            ● 不鏽鋼抗菌內槽
+            ● 抗菌迴轉盤、隱藏式過濾盒<br>
+            ● 3D立體水流、8種洗程/10段水量<br>
+            ● 24小時預約洗衣<br>
+            ● 冷風乾燥、槽洗淨<br>
+            ● 不鏽鋼內槽、緩降式強化玻璃上蓋<br>
+            ● 自動斷電安全設計、靜音防鼠底板
         </div>
     </div>
 `,
