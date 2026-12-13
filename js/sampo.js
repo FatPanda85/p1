@@ -431,7 +431,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "聲寶", 
         spec: "雙門", 
-        name: "<br>聲寶SR-B46D(R6)變頻負離子雙門冰箱-460L<br><span class='text-red'>(台灣製)、(紫燦銀)、(鋼板)</span><br><span class='text-blue'>40-004134-001</span><br>聲寶好禮暖星送<br><span class='text-red'>2026/11/07 ~ 2027/02/21</span><br>贈品:<br><span class='text-blue'>40-040008-001</span><br>(贈)德國卡爾雙層保溫盒(R6NC1)*1", 
+        name: "<br>聲寶SR-B46D(R6)變頻負離子雙門冰箱-460L<br><span class='text-red'>(台灣製)、(璀璨銀)、(鋼板)</span><br><span class='text-blue'>40-004134-001</span><br>聲寶好禮暖星送<br><span class='text-red'>2026/11/07 ~ 2027/02/21</span><br>贈品:<br><span class='text-blue'>40-040008-001</span><br>(贈)德國卡爾雙層保溫盒(R6NC1)*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "67.4公分" },
