@@ -924,6 +924,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與琉璃款RHW540YJ(同537L)差異：冰溫室為特鮮冰溫室（<b>沒有</b>真空、白金觸媒）、蔬果室為水潤蔬果保鮮（<b>沒有</b>白金睡眠保鮮）、急凍為<b>手動</b>瞬冷急凍；門板為髮絲紋鋼板</div>
         <div style="margin: 0; font-weight: bold;">● 日本原裝進口，獨立雙循環冷卻系統</div>
         <div style="color: red; margin: 0;">● 約 -1°C 特鮮冰溫室</div>
         <div style="margin: 0; padding: 0;">
@@ -971,6 +972,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與琉璃款RHW540YJ(同537L)差異：冰溫室為特鮮冰溫室（<b>沒有</b>真空、白金觸媒）、蔬果室為水潤蔬果保鮮（<b>沒有</b>白金睡眠保鮮）、急凍為<b>手動</b>瞬冷急凍；門板為髮絲紋鋼板</div>
         <div style="margin: 0; font-weight: bold;">● 日本原裝進口，獨立雙循環冷卻系統</div>
         <div style="color: red; margin: 0;">● 約 -1°C 特鮮冰溫室</div>
         <div style="margin: 0; padding: 0;">
@@ -1018,6 +1020,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與鋼板款RHSF54YJ(同537L)差異：<b>多</b>真空冰溫室+Ru白金奈米觸媒（RHSF為特鮮冰溫室，無真空）、<b>多</b>白金蔬果睡眠保鮮室（RHSF為水潤蔬果室）、<b>自動</b>即鮮冷凍（RHSF為手動瞬冷急凍）；門板為琉璃玻璃，觸控面板在門上</div>
         <div style="margin: 0; font-weight: bold;">● 日本原裝進口，質感琉璃門扉、觸控式面板</div>
         <div style="color: red; margin: 0;">● 真空冰溫室（約 -1°C），Ru 低溫白金奈米觸媒</div>
         <div style="margin: 0; padding: 0;">
@@ -1065,6 +1068,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與鋼板款RHSF54YJ(同537L)差異：<b>多</b>真空冰溫室+Ru白金奈米觸媒（RHSF為特鮮冰溫室，無真空）、<b>多</b>白金蔬果睡眠保鮮室（RHSF為水潤蔬果室）、<b>自動</b>即鮮冷凍（RHSF為手動瞬冷急凍）；門板為琉璃玻璃，觸控面板在門上</div>
         <div style="margin: 0; font-weight: bold;">● 日本原裝進口，質感琉璃門扉、觸控式面板</div>
         <div style="color: red; margin: 0;">● 真空冰溫室（約 -1°C），Ru 低溫白金奈米觸媒</div>
         <div style="margin: 0; padding: 0;">
@@ -1112,6 +1116,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與鋼板款RHSF54YJ(同537L)差異：<b>多</b>真空冰溫室+Ru白金奈米觸媒（RHSF為特鮮冰溫室，無真空）、<b>多</b>白金蔬果睡眠保鮮室（RHSF為水潤蔬果室）、<b>自動</b>即鮮冷凍（RHSF為手動瞬冷急凍）；門板為琉璃玻璃，觸控面板在門上</div>
         <div style="margin: 0; font-weight: bold;">● 日本原裝進口，質感琉璃門扉、觸控式面板</div>
         <div style="color: red; margin: 0;">● 真空冰溫室（約 -1°C），Ru 低溫白金奈米觸媒</div>
         <div style="margin: 0; padding: 0;">

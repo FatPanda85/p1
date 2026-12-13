@@ -82,7 +82,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "聲寶", 
         spec: "單門", 
-        name: "<br>聲寶SR-C07單門冰箱-71L<br><span class='text-red'>(髮絲銀)</span><br><span class='text-blue'>40-000063-001</span>", 
+        name: "<br>聲寶SR-C07單門冰箱-71L<br><span class='text-red'>(泰國製)、(髮絲銀)、(鋼板)</span><br><span class='text-blue'>40-000063-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "44.5公分" },
@@ -209,7 +209,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "聲寶", 
         spec: "雙門", 
-        name: "<br>聲寶SR-M25D變頻雙門冰箱-250L<br><span class='text-red'>(不鏽鋼色)、(鋼板)</span><br><span class='text-blue'>40-002078-001</span><br>聲寶好禮暖星送<br><span class='text-red'>2026/11/07 ~ 2027/02/21</span><br>贈品:<br><span class='text-blue'>40-040007-001</span><br>(贈)kangol鈦鑽杯保溫瓶(W6NC1)*1", 
+        name: "<br>聲寶SR-M25D變頻雙門冰箱-250L<br><span class='text-red'>(台灣製)、(不鏽鋼色)、(鋼板)</span><br><span class='text-blue'>40-002078-001</span><br>聲寶好禮暖星送<br><span class='text-red'>2026/11/07 ~ 2027/02/21</span><br>贈品:<br><span class='text-blue'>40-040007-001</span><br>(贈)kangol鈦鑽杯保溫瓶(W6NC1)*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "54.5公分" },
@@ -296,7 +296,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "聲寶", 
         spec: "雙門", 
-        name: "<br>聲寶SR-C35GD變頻雙門玻璃冰箱(下冷凍)-350L<br><span class='text-red'>(原裝進口)、(琉璃白)、(玻璃)</span><br><span class='text-blue'>40-003057-001</span><br>聲寶好禮暖星送<br><span class='text-red'>2026/11/07 ~ 2027/02/21</span><br>贈品:<br><span class='text-blue'>40-040007-001</span><br>(贈)kangol鈦鑽杯保溫瓶(W6NC1)*1", 
+        name: "<br>聲寶SR-C35GD變頻雙門玻璃冰箱(下冷凍)-350L<br><span class='text-red'>(泰國製)、(琉璃白)、(玻璃)</span><br><span class='text-blue'>40-003057-001</span><br>聲寶好禮暖星送<br><span class='text-red'>2026/11/07 ~ 2027/02/21</span><br>贈品:<br><span class='text-blue'>40-040007-001</span><br>(贈)kangol鈦鑽杯保溫瓶(W6NC1)*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "59.5公分" },
@@ -385,7 +385,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "聲寶", 
         spec: "三門", 
-        name: "<br>聲寶SR-C48GDV(P2)變頻玻璃三門冰箱-475L<br><span class='text-red'>(琉璃粉)、(玻璃)</span><br><span class='text-blue'>40-004121-001</span><br>聲寶好禮暖星送<br><span class='text-red'>2026/11/07 ~ 2027/02/21</span><br>贈品:<br><span class='text-blue'>40-040008-001</span><br>(贈)德國卡爾雙層保溫盒(R6NC1)*1", 
+        name: "<br>聲寶SR-C48GDV(P2)變頻玻璃三門冰箱-475L<br><span class='text-red'>(台灣製)、(琉璃粉)、(玻璃)</span><br><span class='text-blue'>40-004121-001</span><br>聲寶好禮暖星送<br><span class='text-red'>2026/11/07 ~ 2027/02/21</span><br>贈品:<br><span class='text-blue'>40-040008-001</span><br>(贈)德國卡爾雙層保溫盒(R6NC1)*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "67.2公分" },

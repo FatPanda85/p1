@@ -483,7 +483,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "雙門", 
-        name: "<br>Panasonic NR-B301VG-X1變頻雙門冰箱-300L<br><span class='text-red'>(鑽石黑)、(鏡面玻璃)</span><br><span class='text-blue'>40-002074-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040009-001</span><br>(贈)SP-2706廚房剪/小餐叉*1", 
+        name: "<br>Panasonic NR-B301VG-X1變頻雙門冰箱-300L<br><span class='text-red'>(越南製)、(鑽石黑)、(鏡面玻璃)</span><br><span class='text-blue'>40-002074-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040009-001</span><br>(贈)SP-2706廚房剪/小餐叉*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "60.1公分" },
@@ -528,7 +528,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "雙門", 
-        name: "<br>Panasonic NR-B331VG-X1變頻雙門冰箱-325L<br><span class='text-red'>(鑽石黑)、(鏡面玻璃)</span><br><span class='text-blue'>40-003043-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040009-001</span><br>(贈)SP-2706廚房剪/小餐叉*1", 
+        name: "<br>Panasonic NR-B331VG-X1變頻雙門冰箱-325L<br><span class='text-red'>(越南製)、(鑽石黑)、(鏡面玻璃)</span><br><span class='text-blue'>40-003043-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040009-001</span><br>(贈)SP-2706廚房剪/小餐叉*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "60.1公分" },
@@ -2322,7 +2322,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "三門", 
-        name: "<br>Panasonic NR-C501PG變頻三門玻璃冰箱-495L<br><span class='text-red'>(台灣製)、(霧面玻璃)</span><br><span class='text-blue'>40-010050-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1<br>登錄送$1500元節能回饋金<br><span class='text-red'>※登陸最晚時間:2027.03.31前</span>", 
+        name: "<br>Panasonic NR-C501PG變頻三門玻璃冰箱-495L<br><span class='text-red'>(台灣製)、(極緻灰)、(霧面玻璃)</span><br><span class='text-blue'>40-010050-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1<br>登錄送$1500元節能回饋金<br><span class='text-red'>※登陸最晚時間:2027.03.31前</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "75.1公分" },

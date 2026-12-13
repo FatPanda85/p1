@@ -6,7 +6,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "東芝", 
         spec: "雙門", 
-        name: "<br>TOSHIBA GR-A28TS(S)雙門變頻冰箱-231L<br><span class='text-red'>(典雅銀)、(鋼板)</span><br><span class='text-blue'>40-002047-001</span>", 
+        name: "<br>TOSHIBA GR-A28TS(S)雙門變頻冰箱-231L<br><span class='text-red'>(泰國製)、(典雅銀)、(鋼板)</span><br><span class='text-blue'>40-002047-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "54.5公分" },
@@ -186,7 +186,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "東芝", 
         spec: "雙門", 
-        name: "<br>東芝 GR-RT666WI-PGT(GG)精品雙門冰箱-519L<br><span class='text-red'>(漸層藍)、(玻璃)</span><br><span class='text-blue'>40-005920-001</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>贈品:<br><span class='text-blue'>40-040014-001</span><br>(贈)瑞士LUCUKU 29cm鈦電漿健康不沾鍋*1<br><span class='text-red'>限量贈品，送完為止</span>", 
+        name: "<br>東芝 GR-RT666WI-PGT(GG)精品雙門冰箱-519L<br><span class='text-red'>(泰國製)、(漸層藍)、(玻璃)</span><br><span class='text-blue'>40-005920-001</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>贈品:<br><span class='text-blue'>40-040014-001</span><br>(贈)瑞士LUCUKU 29cm鈦電漿健康不沾鍋*1<br><span class='text-red'>限量贈品，送完為止</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "75.1公分" },
@@ -230,7 +230,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "東芝", 
         spec: "雙門", 
-        name: "<br>東芝 GR-RT666WI-PGT(B5)精品雙門冰箱-519L<br><span class='text-red'>(白色)、(玻璃)</span><br><span class='text-blue'>40-005920-002</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>贈品:<br><span class='text-blue'>40-040014-001</span><br>(贈)瑞士LUCUKU 29cm鈦電漿健康不沾鍋*1<br><span class='text-red'>限量贈品，送完為止</span>", 
+        name: "<br>東芝 GR-RT666WI-PGT(B5)精品雙門冰箱-519L<br><span class='text-red'>(泰國製)、(白色)、(玻璃)</span><br><span class='text-blue'>40-005920-002</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>贈品:<br><span class='text-blue'>40-040014-001</span><br>(贈)瑞士LUCUKU 29cm鈦電漿健康不沾鍋*1<br><span class='text-red'>限量贈品，送完為止</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "75.1公分" },
@@ -274,7 +274,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "東芝", 
         spec: "三門", 
-        name: "<br>東芝 GR-RB469WE-PGT(21)中置蔬果室三門冰箱-366L<br><span class='text-red'>(鏡面白)、(玻璃)</span><br><span class='text-blue'>40-010047-001</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>贈品:<br><span class='text-blue'>40-040014-001</span><br>(贈)瑞士LUCUKU 29cm鈦電漿健康不沾鍋*1<br><span class='text-red'>限量贈品，送完為止</span>", 
+        name: "<br>東芝 GR-RB469WE-PGT(21)中置蔬果室三門冰箱-366L<br><span class='text-red'>(泰國製)、(鏡面白)、(玻璃)</span><br><span class='text-blue'>40-010047-001</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>贈品:<br><span class='text-blue'>40-040014-001</span><br>(贈)瑞士LUCUKU 29cm鈦電漿健康不沾鍋*1<br><span class='text-red'>限量贈品，送完為止</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "60公分" },
@@ -319,7 +319,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "東芝", 
         spec: "六門", 
-        name: "<br>東芝 GR-ZP600TFW(X)六門變頻冰箱-601L<br><span class='text-red'>(極光鏡面)、(玻璃)</span><br><span class='text-blue'>40-013973-001</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>上網登錄送:<br>TOSHIBA 25L微電腦轉盤式微波爐(MW3-EM25PT(BK))*1<br><span class='text-red'>需於2027/02/15前上網登錄<br>限量贈品，送完為止</span>", 
+        name: "<br>東芝 GR-ZP600TFW(X)六門變頻冰箱-601L<br><span class='text-red'>(泰國製)、(極光鏡面)、(玻璃)</span><br><span class='text-blue'>40-013973-001</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>上網登錄送:<br>TOSHIBA 25L微電腦轉盤式微波爐(MW3-EM25PT(BK))*1<br><span class='text-red'>需於2027/02/15前上網登錄<br>限量贈品，送完為止</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "68.5公分" },
@@ -365,7 +365,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "東芝", 
         spec: "六門", 
-        name: "<br>東芝 GR-ZP550TFW(UW)六門變頻冰箱-551L<br><span class='text-red'>(玻璃白)、(玻璃)</span><br><span class='text-blue'>40-013975-001</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>上網登錄送:<br>TOSHIBA 25L微電腦轉盤式微波爐(MW3-EM25PT(BK))*1<br><span class='text-red'>需於2027/02/15前上網登錄<br>限量贈品，送完為止</span>", 
+        name: "<br>東芝 GR-ZP550TFW(UW)六門變頻冰箱-551L<br><span class='text-red'>(泰國製)、(玻璃白)、(玻璃)</span><br><span class='text-blue'>40-013975-001</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>上網登錄送:<br>TOSHIBA 25L微電腦轉盤式微波爐(MW3-EM25PT(BK))*1<br><span class='text-red'>需於2027/02/15前上網登錄<br>限量贈品，送完為止</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "68.5公分" },

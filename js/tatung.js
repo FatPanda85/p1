@@ -6,7 +6,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "大同", 
         spec: "雙門", 
-        name: "<br>大同TR-B1198VWH變頻雙門冰箱-198L<br><span class='text-red'>(白色)、(鋼板)</span><br><span class='text-blue'>40-002088-001</span>", 
+        name: "<br>大同TR-B1198VWH變頻雙門冰箱-198L<br><span class='text-red'>(越南製)、(白色)、(鋼板)</span><br><span class='text-blue'>40-002088-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "54.5公分" },

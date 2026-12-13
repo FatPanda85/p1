@@ -96,7 +96,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "夏普", 
         spec: "雙門", 
-        name: "<br>SHARP SJ-PX36大冷凍雙門除菌冰箱-360L<br><span class='text-red'>(泰國製)、(冰雪白)</span><br><span class='text-blue'>40-003056-002</span>", 
+        name: "<br>SHARP SJ-PX36大冷凍雙門除菌冰箱-360L<br><span class='text-red'>(泰國製)、(冰雪白)、(鋼板)</span><br><span class='text-blue'>40-003056-002</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "64.5公分" },
@@ -142,7 +142,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "夏普", 
         spec: "雙門", 
-        name: "<br>SHARP SJ-PX36大冷凍雙門除菌冰箱-360L<br><span class='text-red'>(泰國製)、(曜岩灰)</span><br><span class='text-blue'>40-003056-001</span>", 
+        name: "<br>SHARP SJ-PX36大冷凍雙門除菌冰箱-360L<br><span class='text-red'>(泰國製)、(曜岩灰)、(鋼板)</span><br><span class='text-blue'>40-003056-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "64.5公分" },
@@ -188,7 +188,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "夏普", 
         spec: "雙門", 
-        name: "<br>SHARP SJ-PX43-SS大冷凍雙門除菌冰箱-430L<br><span class='text-red'>(泰國製)、(柔霧銀)</span><br><span class='text-blue'>40-004138-001</span>", 
+        name: "<br>SHARP SJ-PX43-SS大冷凍雙門除菌冰箱-430L<br><span class='text-red'>(泰國製)、(柔霧銀)、(鋼板)</span><br><span class='text-blue'>40-004138-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "70公分" },
@@ -233,7 +233,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "夏普", 
         spec: "雙門", 
-        name: "<br>SHARP SJ-PX48-WH大冷凍雙門除菌冰箱-471L<br><span class='text-red'>(泰國製)、(冰雪白)</span><br><span class='text-blue'>40-004139-001</span>", 
+        name: "<br>SHARP SJ-PX48-WH大冷凍雙門除菌冰箱-471L<br><span class='text-red'>(泰國製)、(冰雪白)、(鋼板)</span><br><span class='text-blue'>40-004139-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "70公分" },
@@ -421,7 +421,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "夏普", 
         spec: "左右開五門", 
-        name: "<br>SHARP SJ-PW46KT-W左右開五門除菌冰箱-457L<br><span class='text-red'>(泰國製)、(典雅白)</span><br><span class='text-blue'>40-012062-001</span>", 
+        name: "<br>SHARP SJ-PW46KT-W左右開五門除菌冰箱-457L<br><span class='text-red'>(泰國製)、(典雅白)、(金屬磨砂鋼板)</span><br><span class='text-blue'>40-012062-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "65公分" },
@@ -478,7 +478,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "夏普", 
         spec: "左右開五門", 
-        name: "<br>SHARP SJ-PW46KT-H左右開五門除菌冰箱-457L<br><span class='text-red'>(泰國製)、(尊爵灰)</span><br><span class='text-blue'>40-012063-001</span>", 
+        name: "<br>SHARP SJ-PW46KT-H左右開五門除菌冰箱-457L<br><span class='text-red'>(泰國製)、(尊爵灰)、(金屬磨砂鋼板)</span><br><span class='text-blue'>40-012063-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "65公分" },
