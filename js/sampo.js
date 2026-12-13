@@ -6,7 +6,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "聲寶", 
         spec: "單門", 
-        name: "<br>聲寶SR-C10歐風時尚單門冰箱-99L<br><span class='text-red'>(台灣製)、(粉彩紅)</span><br><span class='text-blue'>40-000027-001</span>", 
+        name: "<br>聲寶SR-C10歐風時尚單門冰箱-99L<br><span class='text-red'>(台灣製)、(粉彩紅)、(鋼板)</span><br><span class='text-blue'>40-000027-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "48公分" },
@@ -44,7 +44,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "聲寶", 
         spec: "單門", 
-        name: "<br>聲寶SR-C10歐風時尚單門冰箱-99L<br><span class='text-red'>(台灣製)、(香氛綠)</span><br><span class='text-blue'>40-000027-002</span>", 
+        name: "<br>聲寶SR-C10歐風時尚單門冰箱-99L<br><span class='text-red'>(台灣製)、(香氛綠)、(鋼板)</span><br><span class='text-blue'>40-000027-002</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "48公分" },
@@ -124,7 +124,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "聲寶", 
         spec: "雙門", 
-        name: "<br>聲寶SR-C12G雙門冰箱-118L<br><span class='text-red'>(台灣製)、(髮絲銀)</span><br><span class='text-blue'>40-001999-001</span>", 
+        name: "<br>聲寶SR-C12G雙門冰箱-118L<br><span class='text-red'>(台灣製)、(髮絲銀)、(鋼板)</span><br><span class='text-blue'>40-001999-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "47公分" },
@@ -166,7 +166,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "聲寶", 
         spec: "雙門", 
-        name: "<br>聲寶SR-C21D(R)變頻雙門冰箱-210L<br><span class='text-red'>(台灣製)、(緋麗紅)</span><br><span class='text-blue'>40-002048-001</span>", 
+        name: "<br>聲寶SR-C21D(R)變頻雙門冰箱-210L<br><span class='text-red'>(台灣製)、(緋麗紅)、(鋼板)</span><br><span class='text-blue'>40-002048-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "54.5公分" },
@@ -251,7 +251,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "聲寶", 
         spec: "雙門", 
-        name: "<br>聲寶SR-C37D(K5)變頻雙門冰箱-370L<br><span class='text-red'>(鈦金黑)</span><br><span class='text-blue'>40-003041-001</span><br>聲寶好禮暖星送<br><span class='text-red'>2026/11/07 ~ 2027/02/21</span><br>贈品:<br><span class='text-blue'>40-040007-001</span><br>(贈)kangol鈦鑽杯保溫瓶(W6NC1)*1", 
+        name: "<br>聲寶SR-C37D(K5)變頻雙門冰箱-370L<br><span class='text-red'>(台灣製)、(鈦金黑)、(鋼板)</span><br><span class='text-blue'>40-003041-001</span><br>聲寶好禮暖星送<br><span class='text-red'>2026/11/07 ~ 2027/02/21</span><br>贈品:<br><span class='text-blue'>40-040007-001</span><br>(贈)kangol鈦鑽杯保溫瓶(W6NC1)*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "67.4公分" },
@@ -340,7 +340,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "聲寶", 
         spec: "雙門", 
-        name: "<br>聲寶SR-C48D(S1)變頻AIE雙門冰箱-480L<br><span class='text-red'>(髮絲銀)</span><br><span class='text-blue'>40-004103-001</span><br>聲寶好禮暖星送<br><span class='text-red'>2026/11/07 ~ 2027/02/21</span><br>贈品:<br><span class='text-blue'>40-040008-001</span><br>(贈)德國卡爾雙層保溫盒(R6NC1)*1", 
+        name: "<br>聲寶SR-C48D(S1)變頻AIE雙門冰箱-480L<br><span class='text-red'>(台灣製)、(髮絲銀)、(鋼板)</span><br><span class='text-blue'>40-004103-001</span><br>聲寶好禮暖星送<br><span class='text-red'>2026/11/07 ~ 2027/02/21</span><br>贈品:<br><span class='text-blue'>40-040008-001</span><br>(贈)德國卡爾雙層保溫盒(R6NC1)*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "67.4公分" },
@@ -431,7 +431,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "聲寶", 
         spec: "雙門", 
-        name: "<br>聲寶SR-B46D(R6)變頻負離子雙門冰箱-460L<br><span class='text-red'>(紫燦銀)</span><br><span class='text-blue'>40-004134-001</span><br>聲寶好禮暖星送<br><span class='text-red'>2026/11/07 ~ 2027/02/21</span><br>贈品:<br><span class='text-blue'>40-040008-001</span><br>(贈)德國卡爾雙層保溫盒(R6NC1)*1", 
+        name: "<br>聲寶SR-B46D(R6)變頻負離子雙門冰箱-460L<br><span class='text-red'>(台灣製)、(紫燦銀)、(鋼板)</span><br><span class='text-blue'>40-004134-001</span><br>聲寶好禮暖星送<br><span class='text-red'>2026/11/07 ~ 2027/02/21</span><br>贈品:<br><span class='text-blue'>40-040008-001</span><br>(贈)德國卡爾雙層保溫盒(R6NC1)*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "67.4公分" },
@@ -476,7 +476,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "聲寶", 
         spec: "雙門", 
-        name: "<br>聲寶SR-F61D(S2)變頻Nano-Ti雙門冰箱-610L<br><span class='text-red'>(炫彩銀)</span><br><span class='text-blue'>40-005919-001</span><br>聲寶好禮暖星送<br><span class='text-red'>2026/11/07 ~ 2027/02/21</span><br>贈品:<br><span class='text-blue'>40-040011-001</span><br>(贈)Balzano隨行無線磨豆機(R6NE1)*1", 
+        name: "<br>聲寶SR-F61D(S2)變頻Nano-Ti雙門冰箱-610L<br><span class='text-red'>(台灣製)、(炫彩銀)、(鋼板)</span><br><span class='text-blue'>40-005919-001</span><br>聲寶好禮暖星送<br><span class='text-red'>2026/11/07 ~ 2027/02/21</span><br>贈品:<br><span class='text-blue'>40-040011-001</span><br>(贈)Balzano隨行無線磨豆機(R6NE1)*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "75.4公分" },
@@ -564,7 +564,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "聲寶", 
         spec: "三門", 
-        name: "<br>聲寶SR-B53DV變頻三門冰箱-530L<br><span class='text-red'>(香檳銀)</span><br><span class='text-blue'>40-011033-001</span><br>聲寶好禮暖星送<br><span class='text-red'>2026/11/07 ~ 2027/02/21</span><br>贈品:<br><span class='text-blue'>40-040008-001</span><br>(贈)德國卡爾雙層保溫盒(R6NC1)*1", 
+        name: "<br>聲寶SR-B53DV變頻三門冰箱-530L<br><span class='text-red'>(台灣製)、(香檳銀)、(鋼板)</span><br><span class='text-blue'>40-011033-001</span><br>聲寶好禮暖星送<br><span class='text-red'>2026/11/07 ~ 2027/02/21</span><br>贈品:<br><span class='text-blue'>40-040008-001</span><br>(贈)德國卡爾雙層保溫盒(R6NC1)*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "75.4公分" },
@@ -610,7 +610,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "聲寶", 
         spec: "三門", 
-        name: "<br>聲寶SR-F61DV(Y7)變頻Nano-Ti三門冰箱-605L<br><span class='text-red'>(炫麥金)</span><br><span class='text-blue'>40-011052-001</span><br>聲寶好禮暖星送<br><span class='text-red'>2026/11/07 ~ 2027/02/21</span><br>贈品:<br><span class='text-blue'>40-040011-001</span><br>(贈)Balzano隨行無線磨豆機(R6NE1)*1", 
+        name: "<br>聲寶SR-F61DV(Y7)變頻Nano-Ti三門冰箱-605L<br><span class='text-red'>(台灣製)、(炫麥金)、(鋼板)</span><br><span class='text-blue'>40-011052-001</span><br>聲寶好禮暖星送<br><span class='text-red'>2026/11/07 ~ 2027/02/21</span><br>贈品:<br><span class='text-blue'>40-040011-001</span><br>(贈)Balzano隨行無線磨豆機(R6NE1)*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "75.4公分" },
