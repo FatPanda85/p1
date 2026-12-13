@@ -6,7 +6,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "大同", 
         spec: "雙門", 
-        name: "<br>大同TR-B1198VWH變頻雙門冰箱-198L<br><span class='text-red'>(白色)</span><br><span class='text-blue'>40-002088-001</span>", 
+        name: "<br>大同TR-B1198VWH變頻雙門冰箱-198L<br><span class='text-red'>(白色)、(鋼板)</span><br><span class='text-blue'>40-002088-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "54.5公分" },
@@ -20,6 +20,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        
         <div style="margin: 0; font-weight: bold;">● 有效容積198L</div>
         <div style="margin: 0; padding: 0;">
             ● 能源效率第一級<br>
@@ -63,6 +64,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        
         <div style="margin: 0; font-weight: bold;">● 有效容積330L</div>
         <div style="margin: 0; padding: 0;">
             ● 能源效率第一級<br>
@@ -103,6 +105,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        
         <div style="margin: 0; font-weight: bold;">● 洗衣11kg</div>
         <div style="margin: 0; padding: 0;">
             ● 金級省水標章<br>
@@ -143,6 +146,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        
         <div style="margin: 0; font-weight: bold;">● 洗衣15kg</div>
         <div style="margin: 0; padding: 0;">
             ● Smart Fuzzy智慧控制<br>
@@ -183,6 +187,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        
         <div style="margin: 0; font-weight: bold;">● 洗衣15kg</div>
         <div style="margin: 0; padding: 0;">
             ● 金級省水標章<br>
@@ -223,6 +228,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        
         <div style="margin: 0; font-weight: bold;">● 洗衣17kg</div>
         <div style="margin: 0; padding: 0;">
             ● 金級省水標章<br>

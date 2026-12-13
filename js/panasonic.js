@@ -483,7 +483,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "雙門", 
-        name: "<br>NR-B301VG-X1變頻雙門冰箱300L-鑽石黑<span class='text-red'>(鏡面)</span><span class='text-blue'><br>40-002074-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040009-001</span><br>(贈)SP-2706廚房剪/小餐叉*1", 
+        name: "<br>Panasonic NR-B301VG-X1變頻雙門冰箱-300L<br><span class='text-red'>(鑽石黑)、(鏡面玻璃)</span><br><span class='text-blue'>40-002074-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040009-001</span><br>(贈)SP-2706廚房剪/小餐叉*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "60.1公分" },
@@ -528,7 +528,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "雙門", 
-        name: "<br>NR-B331VG-X1變頻雙門冰箱325L-鑽石黑<span class='text-red'>(鏡面)</span><span class='text-blue'><br>40-003043-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040009-001</span><br>(贈)SP-2706廚房剪/小餐叉*1", 
+        name: "<br>Panasonic NR-B331VG-X1變頻雙門冰箱-325L<br><span class='text-red'>(鑽石黑)、(鏡面玻璃)</span><br><span class='text-blue'>40-003043-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040009-001</span><br>(贈)SP-2706廚房剪/小餐叉*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "60.1公分" },
@@ -573,7 +573,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "雙門", 
-        name: "<br>NR-B371TV-S1變頻雙門冰箱366L-晶鈦銀<span class='text-red'>(鋼板)</span><span class='text-blue'><br>40-003035-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040009-001</span><br>(贈)SP-2706廚房剪/小餐叉*1", 
+        name: "<br>Panasonic NR-B371TV-S1變頻雙門冰箱-366L<br><span class='text-red'>(台灣製)、(晶鈦銀)、(鋼板)</span><br><span class='text-blue'>40-003035-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040009-001</span><br>(贈)SP-2706廚房剪/小餐叉*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "65公分" },
@@ -616,7 +616,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "雙門", 
-        name: "<br>NR-B426TV變頻雙門冰箱422L-星礦銀<span class='text-red'>(鋼板)</span><span class='text-blue'><br>40-004133-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
+        name: "<br>Panasonic NR-B426TV變頻雙門冰箱-422L<br><span class='text-red'>(台灣製)、(星礦銀)、(鋼板)</span><br><span class='text-blue'>40-004133-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "69.5公分" },
@@ -661,7 +661,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "雙門", 
-        name: "<br>NR-B426TV變頻雙門冰箱422L-燦雪白<span class='text-red'>(鋼板)</span><span class='text-blue'><br>40-004133-002</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
+        name: "<br>Panasonic NR-B426TV變頻雙門冰箱-422L<br><span class='text-red'>(台灣製)、(燦雪白)、(鋼板)</span><br><span class='text-blue'>40-004133-002</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "69.5公分" },
@@ -706,7 +706,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "雙門", 
-        name: "<br>NR-B496TV變頻雙門冰箱498L-星礦銀<span class='text-red'>(鋼板)</span><span class='text-blue'><br>40-004132-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
+        name: "<br>Panasonic NR-B496TV變頻雙門冰箱-498L<br><span class='text-red'>(台灣製)、(星礦銀)、(鋼板)</span><br><span class='text-blue'>40-004132-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "69.5公分" },
@@ -751,7 +751,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "雙門", 
-        name: "<br>NR-B496TV變頻雙門冰箱498L-燦雪白<span class='text-red'>(鋼板)</span><span class='text-blue'><br>40-004132-002</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
+        name: "<br>Panasonic NR-B496TV變頻雙門冰箱-498L<br><span class='text-red'>(台灣製)、(燦雪白)、(鋼板)</span><br><span class='text-blue'>40-004132-002</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "69.5公分" },
@@ -796,7 +796,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "雙門", 
-        name: "<br>NR-B586TV變頻雙門冰箱580L-星礦銀<span class='text-red'>(鋼板)</span><span class='text-blue'><br>40-005923-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
+        name: "<br>Panasonic NR-B586TV變頻雙門冰箱-580L<br><span class='text-red'>(台灣製)、(星礦銀)、(鋼板)</span><br><span class='text-blue'>40-005923-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "77.5公分" },
@@ -841,7 +841,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "雙門", 
-        name: "<br>NR-B586TV變頻雙門冰箱580L-燦雪白<span class='text-red'>(鋼板)</span><span class='text-blue'><br>40-005923-002</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
+        name: "<br>Panasonic NR-B586TV變頻雙門冰箱-580L<br><span class='text-red'>(台灣製)、(燦雪白)、(鋼板)</span><br><span class='text-blue'>40-005923-002</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "77.5公分" },
@@ -886,7 +886,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "雙門", 
-        name: "<br>NR-B656TV變頻雙門冰箱650L-星礦銀<span class='text-red'>(鋼板)</span><span class='text-blue'><br>40-005922-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
+        name: "<br>Panasonic NR-B656TV變頻雙門冰箱-650L<br><span class='text-red'>(台灣製)、(星礦銀)、(鋼板)</span><br><span class='text-blue'>40-005922-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "80.1公分" },
@@ -931,7 +931,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "雙門", 
-        name: "<br>NR-B656TV變頻雙門冰箱650L-燦雪白<span class='text-red'>(鋼板)</span><span class='text-blue'><br>40-005922-002</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
+        name: "<br>Panasonic NR-B656TV變頻雙門冰箱-650L<br><span class='text-red'>(台灣製)、(燦雪白)、(鋼板)</span><br><span class='text-blue'>40-005922-002</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "80.1公分" },
@@ -1083,6 +1083,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與NR-C457HGS功能相同，只差門板材質與顏色（本款霧面鋼板，HGS為霧面玻璃）</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積450L</div>
         <div style="color: red; margin: 0;">● AI ECONAVI 智慧節能科技，新1級能源效率</div>
         <div style="margin: 0; padding: 0;">
@@ -1127,6 +1128,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與NR-C457HGS功能相同，只差門板材質與顏色（本款霧面鋼板，HGS為霧面玻璃）</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積450L</div>
         <div style="color: red; margin: 0;">● AI ECONAVI 智慧節能科技，新1級能源效率</div>
         <div style="margin: 0; padding: 0;">
@@ -1171,6 +1173,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與NR-C457HVS功能相同，只差門板材質與顏色（本款霧面玻璃，HVS為霧面鋼板）</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積450L</div>
         <div style="color: red; margin: 0;">● AI ECONAVI 智慧節能科技，新1級能源效率</div>
         <div style="margin: 0; padding: 0;">
@@ -1215,6 +1218,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與NR-C457HVS功能相同，只差門板材質與顏色（本款霧面玻璃，HVS為霧面鋼板）</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積450L</div>
         <div style="color: red; margin: 0;">● AI ECONAVI 智慧節能科技，新1級能源效率</div>
         <div style="margin: 0; padding: 0;">
@@ -1261,6 +1265,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與玻璃款NR-C507XGS差異：<b>沒有</b> nanoe™ X 除臭（改用Ag銀抑菌）、<b>沒有</b> IoT WiFi(APP)、<b>沒有</b>環境氣氛燈；門板為霧面鋼板</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積500L</div>
         <div style="color: red; margin: 0;">● 業界省電No.1，AI ECONAVI 智慧節能</div>
         <div style="margin: 0; padding: 0;">
@@ -1307,6 +1312,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與玻璃款NR-C507XGS差異：<b>沒有</b> nanoe™ X 除臭（改用Ag銀抑菌）、<b>沒有</b> IoT WiFi(APP)、<b>沒有</b>環境氣氛燈；門板為霧面鋼板</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積500L</div>
         <div style="color: red; margin: 0;">● 業界省電No.1，AI ECONAVI 智慧節能</div>
         <div style="margin: 0; padding: 0;">
@@ -1353,6 +1359,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與鋼板款NR-C507XVS差異：<b>多</b> nanoe™ X 除臭抑菌、<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>環境氣氛燈；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積500L</div>
         <div style="color: red; margin: 0;">● 業界省電No.1，AI ECONAVI 智慧節能</div>
         <div style="margin: 0; padding: 0;">
@@ -1399,6 +1406,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與鋼板款NR-C507XVS差異：<b>多</b> nanoe™ X 除臭抑菌、<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>環境氣氛燈；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積500L</div>
         <div style="color: red; margin: 0;">● 業界省電No.1，AI ECONAVI 智慧節能</div>
         <div style="margin: 0; padding: 0;">
@@ -1445,6 +1453,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與玻璃款NR-C617XGS差異：<b>沒有</b> nanoe™ X 除臭（改用Ag銀抑菌）、<b>沒有</b> IoT WiFi(APP)、<b>沒有</b>環境氣氛燈；門板為霧面鋼板</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積610L</div>
         <div style="color: red; margin: 0;">● 業界省電No.1，AI ECONAVI 智慧節能</div>
         <div style="margin: 0; padding: 0;">
@@ -1491,6 +1500,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與玻璃款NR-C617XGS差異：<b>沒有</b> nanoe™ X 除臭（改用Ag銀抑菌）、<b>沒有</b> IoT WiFi(APP)、<b>沒有</b>環境氣氛燈；門板為霧面鋼板</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積610L</div>
         <div style="color: red; margin: 0;">● 業界省電No.1，AI ECONAVI 智慧節能</div>
         <div style="margin: 0; padding: 0;">
@@ -1537,6 +1547,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與鋼板款NR-C617XVS差異：<b>多</b> nanoe™ X 除臭抑菌、<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>環境氣氛燈；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積610L</div>
         <div style="color: red; margin: 0;">● 業界省電No.1，AI ECONAVI 智慧節能</div>
         <div style="margin: 0; padding: 0;">
@@ -1583,6 +1594,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與鋼板款NR-C617XVS差異：<b>多</b> nanoe™ X 除臭抑菌、<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>環境氣氛燈；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積610L</div>
         <div style="color: red; margin: 0;">● 業界省電No.1，AI ECONAVI 智慧節能</div>
         <div style="margin: 0; padding: 0;">
@@ -1606,7 +1618,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "三門", 
-        name: "<br>NR-C384HV變頻三門冰箱385L-香檳金<span class='text-red'>(鋼板)</span><span class='text-blue'><br>40-010048-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040009-001</span><br>(贈)SP-2706廚房剪/小餐叉*1", 
+        name: "<br>Panasonic NR-C384HV變頻三門鋼板冰箱-385L<br><span class='text-red'>(台灣製)、(香檳金)、(無邊框鋼板)</span><br><span class='text-blue'>40-010048-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040009-001</span><br>(贈)SP-2706廚房剪/小餐叉*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "60公分" },
@@ -1652,7 +1664,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "三門", 
-        name: "<br>NR-C384HV變頻三門冰箱385L-晶鑽白<span class='text-red'>(鋼板)</span><span class='text-blue'><br>40-010048-002</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040009-001</span><br>(贈)SP-2706廚房剪/小餐叉*1", 
+        name: "<br>Panasonic NR-C384HV變頻三門鋼板冰箱-385L<br><span class='text-red'>(台灣製)、(晶鑽白)、(無邊框鋼板)</span><br><span class='text-blue'>40-010048-002</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040009-001</span><br>(贈)SP-2706廚房剪/小餐叉*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "60公分" },
@@ -1698,7 +1710,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "三門", 
-        name: "<br>NR-C454HV變頻三門冰箱450L-晶鑽白<span class='text-red'>(鋼板)</span><span class='text-blue'><br>40-010051-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
+        name: "<br>Panasonic NR-C454HV變頻三門鋼板冰箱-450L<br><span class='text-red'>(台灣製)、(晶鑽白)、(無邊框鋼板)</span><br><span class='text-blue'>40-010051-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "67.5公分" },
@@ -1719,6 +1731,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與NR-C454HG功能相同，只差門板材質與顏色（本款鋼板，HG為玻璃）</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積450L</div>
         <div style="color: red; margin: 0;">● 新1級能源效率</div>
         <div style="margin: 0; padding: 0;">
@@ -1746,7 +1759,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "三門", 
-        name: "<br>NR-C454HV變頻三門冰箱450L-香檳金<span class='text-red'>(鋼板)</span><span class='text-blue'><br>40-010051-002</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
+        name: "<br>Panasonic NR-C454HV變頻三門鋼板冰箱-450L<br><span class='text-red'>(台灣製)、(香檳金)、(無邊框鋼板)</span><br><span class='text-blue'>40-010051-002</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "67.5公分" },
@@ -1767,6 +1780,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與NR-C454HG功能相同，只差門板材質與顏色（本款鋼板，HG為玻璃）</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積450L</div>
         <div style="color: red; margin: 0;">● 新1級能源效率</div>
         <div style="margin: 0; padding: 0;">
@@ -1794,7 +1808,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "三門", 
-        name: "<br>NR-C454HG變頻三門冰箱450L-翡翠白<span class='text-red'>(玻璃)</span><span class='text-blue'><br>40-010049-001</span>", 
+        name: "<br>Panasonic NR-C454HG變頻三門玻璃冰箱-450L<br><span class='text-red'>(台灣製)、(翡翠白)、(無邊框玻璃)</span><br><span class='text-blue'>40-010049-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "67.1公分" },
@@ -1815,6 +1829,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與NR-C454HV功能相同，只差門板材質與顏色（本款玻璃，HV為鋼板）</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積450L</div>
         <div style="color: red; margin: 0;">● 新1級能源效率</div>
         <div style="margin: 0; padding: 0;">
@@ -1842,7 +1857,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "三門", 
-        name: "<br>NR-C454HG變頻三門冰箱450L-翡翠金<span class='text-red'>(玻璃)</span><span class='text-blue'><br>40-010049-002</span>", 
+        name: "<br>Panasonic NR-C454HG變頻三門玻璃冰箱-450L<br><span class='text-red'>(台灣製)、(翡翠金)、(無邊框玻璃)</span><br><span class='text-blue'>40-010049-002</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "67.1公分" },
@@ -1863,6 +1878,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與NR-C454HV功能相同，只差門板材質與顏色（本款玻璃，HV為鋼板）</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積450L</div>
         <div style="color: red; margin: 0;">● 新1級能源效率</div>
         <div style="margin: 0; padding: 0;">
@@ -1890,7 +1906,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "三門", 
-        name: "<br>NR-C505XV變頻三門冰箱500L-雪霧白<span class='text-red'>(絲絨鋼板)</span><span class='text-blue'><br>40-011049-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
+        name: "<br>Panasonic NR-C505XV變頻三門鋼板冰箱-500L<br><span class='text-red'>(台灣製)、(雪霧白)、(無邊框絲絨鋼板)</span><br><span class='text-blue'>40-011049-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "72.5公分" },
@@ -1913,6 +1929,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與玻璃款NR-C505XG差異：<b>沒有</b> nanoe™ X 除臭（改用Ag銀抑菌）、<b>沒有</b> IoT WiFi(APP)、<b>沒有</b>環境氣氛燈；門板為霧面鋼板</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積500L</div>
         <div style="color: red; margin: 0;">※● 業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -1940,7 +1957,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "三門", 
-        name: "<br>NR-C505XV變頻三門冰箱500L-星礦銀<span class='text-red'>(霧面鋼板)</span><span class='text-blue'><br>40-011049-003</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
+        name: "<br>Panasonic NR-C505XV變頻三門鋼板冰箱-500L<br><span class='text-red'>(台灣製)、(星礦銀)、(無邊框霧面鋼板)</span><br><span class='text-blue'>40-011049-003</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "72.5公分" },
@@ -1963,6 +1980,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與玻璃款NR-C505XG差異：<b>沒有</b> nanoe™ X 除臭（改用Ag銀抑菌）、<b>沒有</b> IoT WiFi(APP)、<b>沒有</b>環境氣氛燈；門板為霧面鋼板</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積500L</div>
         <div style="color: red; margin: 0;">※● 業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -1990,7 +2008,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "三門", 
-        name: "<br>NR-C505XG變頻三門冰箱500L-雲岩白<span class='text-red'>(岩板玻璃)</span><span class='text-blue'><br>40-011050-001</span>", 
+        name: "<br>Panasonic NR-C505XG變頻三門玻璃冰箱-500L<br><span class='text-red'>(台灣製)、(雲岩白)、(無邊框岩板玻璃)</span><br><span class='text-blue'>40-011050-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "72.1公分" },
@@ -2013,6 +2031,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與鋼板款NR-C505XV差異：<b>多</b> nanoe™ X 除臭抑菌、<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>環境氣氛燈；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積500L</div>
         <div style="color: red; margin: 0;">※● 業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -2042,7 +2061,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "三門", 
-        name: "<br>NR-C505XG變頻三門冰箱500L-墨岩黑<span class='text-red'>(岩板玻璃)</span><span class='text-blue'><br>40-011050-002</span>", 
+        name: "<br>Panasonic NR-C505XG變頻三門玻璃冰箱-500L<br><span class='text-red'>(台灣製)、(墨岩黑)、(無邊框岩板玻璃)</span><br><span class='text-blue'>40-011050-002</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "72.1公分" },
@@ -2065,6 +2084,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與鋼板款NR-C505XV差異：<b>多</b> nanoe™ X 除臭抑菌、<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>環境氣氛燈；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積500L</div>
         <div style="color: red; margin: 0;">※● 業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -2094,7 +2114,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "三門", 
-        name: "<br>NR-C615XV變頻三門冰箱610L-雪霧白<span class='text-red'>(絲絨鋼板)</span><span class='text-blue'><br>40-011051-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
+        name: "<br>Panasonic NR-C615XV變頻三門鋼板冰箱-610L<br><span class='text-red'>(台灣製)、(雪霧白)、(無邊框絲絨鋼板)</span><br><span class='text-blue'>40-011051-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "77.5公分" },
@@ -2117,6 +2137,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與玻璃款NR-C615XG差異：<b>沒有</b> nanoe™ X 除臭（改用Ag銀抑菌）、<b>沒有</b> IoT WiFi(APP)、<b>沒有</b>環境氣氛燈；門板為霧面鋼板</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積610L</div>
         <div style="color: red; margin: 0;">※● 業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -2144,7 +2165,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "三門", 
-        name: "<br>NR-C615XV變頻三門冰箱610L-星礦銀<span class='text-red'>(霧面鋼板)</span><span class='text-blue'><br>40-011051-003</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
+        name: "<br>Panasonic NR-C615XV變頻三門鋼板冰箱-610L<br><span class='text-red'>(台灣製)、(星礦銀)、(無邊框霧面鋼板)</span><br><span class='text-blue'>40-011051-003</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "77.5公分" },
@@ -2167,6 +2188,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與玻璃款NR-C615XG差異：<b>沒有</b> nanoe™ X 除臭（改用Ag銀抑菌）、<b>沒有</b> IoT WiFi(APP)、<b>沒有</b>環境氣氛燈；門板為霧面鋼板</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積610L</div>
         <div style="color: red; margin: 0;">※● 業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -2194,7 +2216,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "三門", 
-        name: "<br>NR-C615XG變頻三門冰箱610L-雲岩白<span class='text-red'>(岩板玻璃)</span><span class='text-blue'><br>40-011048-001</span>", 
+        name: "<br>Panasonic NR-C615XG變頻三門玻璃冰箱-610L<br><span class='text-red'>(台灣製)、(雲岩白)、(無邊框岩板玻璃)</span><br><span class='text-blue'>40-011048-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "77.1公分" },
@@ -2217,6 +2239,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與鋼板款NR-C615XV差異：<b>多</b> nanoe™ X 除臭抑菌、<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>環境氣氛燈；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積610L</div>
         <div style="color: red; margin: 0;">※● 業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -2246,7 +2269,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "三門", 
-        name: "<br>NR-C615XG變頻三門冰箱610L-墨岩黑<span class='text-red'>(岩板玻璃)</span><span class='text-blue'><br>40-011048-002</span>", 
+        name: "<br>Panasonic NR-C615XG變頻三門玻璃冰箱-610L<br><span class='text-red'>(台灣製)、(墨岩黑)、(無邊框岩板玻璃)</span><br><span class='text-blue'>40-011048-002</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "77.1公分" },
@@ -2269,6 +2292,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與鋼板款NR-C615XV差異：<b>多</b> nanoe™ X 除臭抑菌、<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>環境氣氛燈；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積610L</div>
         <div style="color: red; margin: 0;">※● 業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -2298,7 +2322,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "三門", 
-        name: "<br>NR-C501PG變頻三門冰箱495L<span class='text-red'>(霧面玻璃)</span><span class='text-blue'><br>40-010050-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1<br>登錄送$1500元節能回饋金<br><span class='text-red'>※登陸最晚時間:2027.03.31前</span>", 
+        name: "<br>Panasonic NR-C501PG變頻三門玻璃冰箱-495L<br><span class='text-red'>(台灣製)、(霧面玻璃)</span><br><span class='text-blue'>40-010050-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1<br>登錄送$1500元節能回饋金<br><span class='text-red'>※登陸最晚時間:2027.03.31前</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "75.1公分" },
@@ -2368,6 +2392,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與玻璃款NR-D507XGS差異：<b>沒有</b> nanoe™ X 除臭（改用Ag銀抑菌）、<b>沒有</b> IoT WiFi(APP)、<b>沒有</b>環境氣氛燈；門板為霧面鋼板</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積500L</div>
         <div style="color: red; margin: 0;">● 四門設計，業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -2414,6 +2439,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與玻璃款NR-D507XGS差異：<b>沒有</b> nanoe™ X 除臭（改用Ag銀抑菌）、<b>沒有</b> IoT WiFi(APP)、<b>沒有</b>環境氣氛燈；門板為霧面鋼板</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積500L</div>
         <div style="color: red; margin: 0;">● 四門設計，業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -2460,6 +2486,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與鋼板款NR-D507XVS差異：<b>多</b> nanoe™ X 除臭抑菌、<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>環境氣氛燈；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積500L</div>
         <div style="color: red; margin: 0;">● 四門設計，業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -2506,6 +2533,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與鋼板款NR-D507XVS差異：<b>多</b> nanoe™ X 除臭抑菌、<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>環境氣氛燈；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積500L</div>
         <div style="color: red; margin: 0;">● 四門設計，業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -2552,6 +2580,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與玻璃款NR-D617XGS差異：<b>沒有</b> nanoe™ X 除臭（改用Ag銀抑菌）、<b>沒有</b> IoT WiFi(APP)、<b>沒有</b>環境氣氛燈；門板為霧面鋼板</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積610L</div>
         <div style="color: red; margin: 0;">● 四門設計，業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -2598,6 +2627,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與玻璃款NR-D617XGS差異：<b>沒有</b> nanoe™ X 除臭（改用Ag銀抑菌）、<b>沒有</b> IoT WiFi(APP)、<b>沒有</b>環境氣氛燈；門板為霧面鋼板</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積610L</div>
         <div style="color: red; margin: 0;">● 四門設計，業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -2644,6 +2674,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與鋼板款NR-D617XVS差異：<b>多</b> nanoe™ X 除臭抑菌、<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>環境氣氛燈；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積610L</div>
         <div style="color: red; margin: 0;">● 四門設計，業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -2690,6 +2721,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與鋼板款NR-D617XVS差異：<b>多</b> nanoe™ X 除臭抑菌、<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>環境氣氛燈；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積610L</div>
         <div style="color: red; margin: 0;">● 四門設計，業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -2713,7 +2745,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "四門", 
-        name: "<br>NR-D505XV變頻四門冰箱500L-雪霧白<span class='text-red'>(絲絨鋼板)</span><span class='text-blue'><br>40-013990-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
+        name: "<br>Panasonic NR-D505XV變頻四門鋼板冰箱-500L<br><span class='text-red'>(台灣製)、(雪霧白)、(無邊框絲絨鋼板)</span><br><span class='text-blue'>40-013990-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "72.5公分" },
@@ -2736,6 +2768,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與玻璃款NR-D505XG差異：<b>沒有</b> nanoe™ X 除臭（改用Ag銀抑菌）、<b>沒有</b> IoT WiFi(APP)、<b>沒有</b>環境氣氛燈；門板為霧面鋼板</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積500L</div>
         <div style="color: red; margin: 0;">※● 業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -2763,7 +2796,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "四門", 
-        name: "<br>NR-D505XV變頻四門冰箱500L-星礦銀<span class='text-red'>(霧面鋼板)</span><span class='text-blue'><br>40-013990-003</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
+        name: "<br>Panasonic NR-D505XV變頻四門鋼板冰箱-500L<br><span class='text-red'>(台灣製)、(星礦銀)、(無邊框霧面鋼板)</span><br><span class='text-blue'>40-013990-003</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "72.5公分" },
@@ -2786,6 +2819,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與玻璃款NR-D505XG差異：<b>沒有</b> nanoe™ X 除臭（改用Ag銀抑菌）、<b>沒有</b> IoT WiFi(APP)、<b>沒有</b>環境氣氛燈；門板為霧面鋼板</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積500L</div>
         <div style="color: red; margin: 0;">※● 業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -2813,7 +2847,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "四門", 
-        name: "<br>NR-D505XG變頻四門冰箱500L-雲岩白<span class='text-red'>(岩板玻璃)</span><span class='text-blue'><br>40-013989-001</span>", 
+        name: "<br>Panasonic NR-D505XG變頻四門玻璃冰箱-500L<br><span class='text-red'>(台灣製)、(雲岩白)、(無邊框岩板玻璃)</span><br><span class='text-blue'>40-013989-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "72.1公分" },
@@ -2836,6 +2870,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與鋼板款NR-D505XV差異：<b>多</b> nanoe™ X 除臭抑菌、<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>環境氣氛燈；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積500L</div>
         <div style="color: red; margin: 0;">※● 業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -2865,7 +2900,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "四門", 
-        name: "<br>NR-D505XG變頻四門冰箱500L-墨岩黑<span class='text-red'>(岩板玻璃)</span><span class='text-blue'><br>40-013989-002</span>", 
+        name: "<br>Panasonic NR-D505XG變頻四門玻璃冰箱-500L<br><span class='text-red'>(台灣製)、(墨岩黑)、(無邊框岩板玻璃)</span><br><span class='text-blue'>40-013989-002</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "72.1公分" },
@@ -2888,6 +2923,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與鋼板款NR-D505XV差異：<b>多</b> nanoe™ X 除臭抑菌、<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>環境氣氛燈；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積500L</div>
         <div style="color: red; margin: 0;">※● 業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -2917,7 +2953,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "四門", 
-        name: "<br>NR-D615XV變頻四門冰箱610L-雪霧白<span class='text-red'>(絲絨鋼板)</span><span class='text-blue'><br>40-013987-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
+        name: "<br>Panasonic NR-D615XV變頻四門鋼板冰箱-610L<br><span class='text-red'>(台灣製)、(雪霧白)、(無邊框絲絨鋼板)</span><br><span class='text-blue'>40-013987-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "77.5公分" },
@@ -2940,6 +2976,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與玻璃款NR-D615XG差異：<b>沒有</b> nanoe™ X 除臭（改用Ag銀抑菌）、<b>沒有</b> IoT WiFi(APP)、<b>沒有</b>環境氣氛燈；門板為霧面鋼板</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積610L</div>
         <div style="color: red; margin: 0;">※● 業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -2967,7 +3004,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "四門", 
-        name: "<br>NR-D615XV變頻四門冰箱610L-星礦銀<span class='text-red'>(霧面鋼板)</span><span class='text-blue'><br>40-013987-003</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
+        name: "<br>Panasonic NR-D615XV變頻四門鋼板冰箱-610L<br><span class='text-red'>(台灣製)、(星礦銀)、(無邊框霧面鋼板)</span><br><span class='text-blue'>40-013987-003</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040002-001</span><br>(贈)SP-2703可瀝水不鏽鋼湯鍋*1", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "77.5公分" },
@@ -2990,6 +3027,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與玻璃款NR-D615XG差異：<b>沒有</b> nanoe™ X 除臭（改用Ag銀抑菌）、<b>沒有</b> IoT WiFi(APP)、<b>沒有</b>環境氣氛燈；門板為霧面鋼板</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積610L</div>
         <div style="color: red; margin: 0;">※● 業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -3017,7 +3055,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "四門", 
-        name: "<br>NR-D615XG變頻四門冰箱610L-雲岩白<span class='text-red'>(岩板玻璃)</span><span class='text-blue'><br>40-013988-001</span>", 
+        name: "<br>Panasonic NR-D615XG變頻四門玻璃冰箱-610L<br><span class='text-red'>(台灣製)、(雲岩白)、(無邊框岩板玻璃)</span><br><span class='text-blue'>40-013988-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "77.1公分" },
@@ -3040,6 +3078,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與鋼板款NR-D615XV差異：<b>多</b> nanoe™ X 除臭抑菌、<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>環境氣氛燈；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積610L</div>
         <div style="color: red; margin: 0;">※● 業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -3069,7 +3108,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "四門", 
-        name: "<br>NR-D615XG變頻四門冰箱610L-墨岩黑<span class='text-red'>(岩板玻璃)</span><span class='text-blue'><br>40-013988-002</span>", 
+        name: "<br>Panasonic NR-D615XG變頻四門玻璃冰箱-610L<br><span class='text-red'>(台灣製)、(墨岩黑)、(無邊框岩板玻璃)</span><br><span class='text-blue'>40-013988-002</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "77.1公分" },
@@ -3092,6 +3131,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與鋼板款NR-D615XV差異：<b>多</b> nanoe™ X 除臭抑菌、<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>環境氣氛燈；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積610L</div>
         <div style="color: red; margin: 0;">※● 業界省電No.1</div>
         <div style="margin: 0; padding: 0;">
@@ -3397,7 +3437,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "日製五門", 
-        name: "<br>NR-E417XT五門變頻冰箱406L-香檳金<span class='text-red'>(鋼板)</span><span class='text-blue'><br>40-012054-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040001-001</span><br>(贈)SP-2701可微波不鏽鋼保鮮盒四入組*1<br>登錄送$2000元節能回饋金<br><span class='text-red'>※登陸最晚時間:2027.03.31前</span>", 
+        name: "<br>Panasonic NR-E417XT日製變頻五門鋼板冰箱-406L<br><span class='text-red'>(日本製)、(香檳金)、(鋼板)</span><br><span class='text-blue'>40-012054-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040001-001</span><br>(贈)SP-2701可微波不鏽鋼保鮮盒四入組*1<br>登錄送$2000元節能回饋金<br><span class='text-red'>※登陸最晚時間:2027.03.31前</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "60公分" },
@@ -3445,7 +3485,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "日製五門", 
-        name: "<br>NR-E417XT五門變頻冰箱406L-晶鑽白<span class='text-red'>(鋼板)</span><span class='text-blue'><br>40-012054-002</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040001-001</span><br>(贈)SP-2701可微波不鏽鋼保鮮盒四入組*1<br>登錄送$2000元節能回饋金<br><span class='text-red'>※登陸最晚時間:2027.03.31前</span>", 
+        name: "<br>Panasonic NR-E417XT日製變頻五門鋼板冰箱-406L<br><span class='text-red'>(日本製)、(晶鑽白)、(鋼板)</span><br><span class='text-blue'>40-012054-002</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040001-001</span><br>(贈)SP-2701可微波不鏽鋼保鮮盒四入組*1<br>登錄送$2000元節能回饋金<br><span class='text-red'>※登陸最晚時間:2027.03.31前</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "60公分" },
@@ -3493,7 +3533,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "日製五門", 
-        name: "<br>NR-E507XT五門變頻冰箱502L-晶鑽白<span class='text-red'>(鋼板)</span><span class='text-blue'><br>40-013002-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040001-001</span><br>(贈)SP-2701可微波不鏽鋼保鮮盒四入組*1<br>登錄送$2000元節能回饋金<br><span class='text-red'>※登陸最晚時間:2027.03.31前</span>", 
+        name: "<br>Panasonic NR-E507XT日製變頻五門鋼板冰箱-502L<br><span class='text-red'>(日本製)、(晶鑽白)、(鋼板)</span><br><span class='text-blue'>40-013002-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040001-001</span><br>(贈)SP-2701可微波不鏽鋼保鮮盒四入組*1<br>登錄送$2000元節能回饋金<br><span class='text-red'>※登陸最晚時間:2027.03.31前</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "65公分" },
@@ -3542,7 +3582,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "日製五門", 
-        name: "<br>NR-E507XT五門變頻冰箱502L-香檳金<span class='text-red'>(鋼板)</span><span class='text-blue'><br>40-013002-002</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040001-001</span><br>(贈)SP-2701可微波不鏽鋼保鮮盒四入組*1<br>登錄送$2000元節能回饋金<br><span class='text-red'>※登陸最晚時間:2027.03.31前</span>", 
+        name: "<br>Panasonic NR-E507XT日製變頻五門鋼板冰箱-502L<br><span class='text-red'>(日本製)、(香檳金)、(鋼板)</span><br><span class='text-blue'>40-013002-002</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040001-001</span><br>(贈)SP-2701可微波不鏽鋼保鮮盒四入組*1<br>登錄送$2000元節能回饋金<br><span class='text-red'>※登陸最晚時間:2027.03.31前</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "65公分" },
@@ -3614,6 +3654,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與日製玻璃款(NR-F523HX/F553WX/F603WX/F653WX)差異：<b>沒有</b> IoT WiFi(APP)、<b>沒有</b>抑霜鮮凍；門板為霧面鋼板（nanoe™ X、自動製冰、-3°C微凍結都有）</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積495L</div>
         <div style="color: red; margin: 0;">● 日本原裝進口，六門頂級設計</div>
         <div style="margin: 0; padding: 0;">
@@ -3660,6 +3701,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與日製玻璃款(NR-F523HX/F553WX/F603WX/F653WX)差異：<b>沒有</b> IoT WiFi(APP)、<b>沒有</b>抑霜鮮凍；門板為霧面鋼板（nanoe™ X、自動製冰、-3°C微凍結都有）</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積495L</div>
         <div style="color: red; margin: 0;">● 日本原裝進口，六門頂級設計</div>
         <div style="margin: 0; padding: 0;">
@@ -3706,6 +3748,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與日製玻璃款(NR-F523HX/F553WX/F603WX/F653WX)差異：<b>沒有</b> IoT WiFi(APP)、<b>沒有</b>抑霜鮮凍；門板為霧面鋼板（nanoe™ X、自動製冰、-3°C微凍結都有）</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積495L</div>
         <div style="color: red; margin: 0;">● 日本原裝進口，六門頂級設計</div>
         <div style="margin: 0; padding: 0;">
@@ -3752,6 +3795,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與日製玻璃款(NR-F523HX/F553WX/F603WX/F653WX)差異：<b>沒有</b> IoT WiFi(APP)、<b>沒有</b>抑霜鮮凍；門板為霧面鋼板（nanoe™ X、自動製冰、-3°C微凍結都有）</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積545L</div>
         <div style="color: red; margin: 0;">● 日本原裝進口，六門頂級設計</div>
         <div style="margin: 0; padding: 0;">
@@ -3798,6 +3842,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與日製玻璃款(NR-F523HX/F553WX/F603WX/F653WX)差異：<b>沒有</b> IoT WiFi(APP)、<b>沒有</b>抑霜鮮凍；門板為霧面鋼板（nanoe™ X、自動製冰、-3°C微凍結都有）</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積545L</div>
         <div style="color: red; margin: 0;">● 日本原裝進口，六門頂級設計</div>
         <div style="margin: 0; padding: 0;">
@@ -3844,6 +3889,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與日製玻璃款(NR-F523HX/F553WX/F603WX/F653WX)差異：<b>沒有</b> IoT WiFi(APP)、<b>沒有</b>抑霜鮮凍；門板為霧面鋼板（nanoe™ X、自動製冰、-3°C微凍結都有）</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積545L</div>
         <div style="color: red; margin: 0;">● 日本原裝進口，六門頂級設計</div>
         <div style="margin: 0; padding: 0;">
@@ -3890,6 +3936,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與日製鋼板款(NR-F502YT/F552YT)差異：<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>抑霜鮮凍；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積520L</div>
         <div style="color: red; margin: 0;">● 日本原裝進口，超越2027年新1級能效</div>
         <div style="margin: 0; padding: 0;">
@@ -3936,6 +3983,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與日製鋼板款(NR-F502YT/F552YT)差異：<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>抑霜鮮凍；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積520L</div>
         <div style="color: red; margin: 0;">● 日本原裝進口，超越2027年新1級能效</div>
         <div style="margin: 0; padding: 0;">
@@ -3982,6 +4030,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與日製鋼板款(NR-F502YT/F552YT)差異：<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>抑霜鮮凍；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積520L</div>
         <div style="color: red; margin: 0;">● 日本原裝進口，超越2027年新1級能效</div>
         <div style="margin: 0; padding: 0;">
@@ -4028,6 +4077,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與日製鋼板款(NR-F502YT/F552YT)差異：<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>抑霜鮮凍；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積650L</div>
         <div style="color: red; margin: 0;">● 日本原裝進口，超越2027年新1級能效</div>
         <div style="margin: 0; padding: 0;">
@@ -4074,6 +4124,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與日製鋼板款(NR-F502YT/F552YT)差異：<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>抑霜鮮凍；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積650L</div>
         <div style="color: red; margin: 0;">● 日本原裝進口，超越2027年新1級能效</div>
         <div style="margin: 0; padding: 0;">
@@ -4120,6 +4171,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與日製鋼板款(NR-F502YT/F552YT)差異：<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>抑霜鮮凍；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積650L</div>
         <div style="color: red; margin: 0;">● 日本原裝進口，超越2027年新1級能效</div>
         <div style="margin: 0; padding: 0;">
@@ -4166,6 +4218,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與日製鋼板款(NR-F502YT/F552YT)差異：<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>抑霜鮮凍；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積600L</div>
         <div style="color: red; margin: 0;">● 日本原裝進口，超越2027年新1級能效</div>
         <div style="margin: 0; padding: 0;">
@@ -4212,6 +4265,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與日製鋼板款(NR-F502YT/F552YT)差異：<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>抑霜鮮凍；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積600L</div>
         <div style="color: red; margin: 0;">● 日本原裝進口，超越2027年新1級能效</div>
         <div style="margin: 0; padding: 0;">
@@ -4258,6 +4312,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與日製鋼板款(NR-F502YT/F552YT)差異：<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>抑霜鮮凍；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積600L</div>
         <div style="color: red; margin: 0;">● 日本原裝進口，超越2027年新1級能效</div>
         <div style="margin: 0; padding: 0;">
@@ -4304,6 +4359,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與日製鋼板款(NR-F502YT/F552YT)差異：<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>抑霜鮮凍；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積550L</div>
         <div style="color: red; margin: 0;">● 日本原裝進口，超越2027年新1級能效</div>
         <div style="margin: 0; padding: 0;">
@@ -4350,6 +4406,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與日製鋼板款(NR-F502YT/F552YT)差異：<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>抑霜鮮凍；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積550L</div>
         <div style="color: red; margin: 0;">● 日本原裝進口，超越2027年新1級能效</div>
         <div style="margin: 0; padding: 0;">
@@ -4396,6 +4453,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與日製鋼板款(NR-F502YT/F552YT)差異：<b>多</b> IoT WiFi(APP遠端操控)、<b>多</b>抑霜鮮凍；門板為玻璃</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積550L</div>
         <div style="color: red; margin: 0;">● 日本原裝進口，超越2027年新1級能效</div>
         <div style="margin: 0; padding: 0;">
@@ -4419,7 +4477,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "日製六門", 
-        name: "<br>NR-F601XT日製變頻六門冰箱601L-晶鑽白<span class='text-red'>(鋼板)</span><span class='text-blue'><br>40-013994-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040001-001</span><br>(贈)SP-2701可微波不鏽鋼保鮮盒四入組*1<br>登錄送$2000元節能回饋金<br><span class='text-red'>※登陸最晚時間:2027.03.31前</span>", 
+        name: "<br>Panasonic NR-F601XT日製變頻六門鋼板冰箱-601L<br><span class='text-red'>(日本製)、(晶鑽白)、(鋼板)</span><br><span class='text-blue'>40-013994-001</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040001-001</span><br>(贈)SP-2701可微波不鏽鋼保鮮盒四入組*1<br>登錄送$2000元節能回饋金<br><span class='text-red'>※登陸最晚時間:2027.03.31前</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "68.5公分" },
@@ -4469,7 +4527,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "國際", 
         spec: "日製六門", 
-        name: "<br>NR-F601XT日製變頻六門冰箱601L-瓷釉灰<span class='text-red'>(鋼板)</span><span class='text-blue'><br>40-013994-002</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040001-001</span><br>(贈)SP-2701可微波不鏽鋼保鮮盒四入組*1<br>登錄送$2000元節能回饋金<br><span class='text-red'>※登陸最晚時間:2027.03.31前</span>", 
+        name: "<br>Panasonic NR-F601XT日製變頻六門鋼板冰箱-601L<br><span class='text-red'>(日本製)、(瓷釉灰)、(鋼板)</span><br><span class='text-blue'>40-013994-002</span><br>感恩有禮賞活動<br><span class='text-red'>2026/10/10 ~ 2027/02/26</span><br>贈品:<br><span class='text-blue'>40-040001-001</span><br>(贈)SP-2701可微波不鏽鋼保鮮盒四入組*1<br>登錄送$2000元節能回饋金<br><span class='text-red'>※登陸最晚時間:2027.03.31前</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "68.5公分" },

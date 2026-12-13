@@ -6,7 +6,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "東芝", 
         spec: "雙門", 
-        name: "<br>TOSHIBA GR-A28TS(S)雙門變頻冰箱-231L<br><span class='text-red'>(典雅銀)</span><br><span class='text-blue'>40-002047-001</span>", 
+        name: "<br>TOSHIBA GR-A28TS(S)雙門變頻冰箱-231L<br><span class='text-red'>(典雅銀)、(鋼板)</span><br><span class='text-blue'>40-002047-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "54.5公分" },
@@ -21,6 +21,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        
         <div style="margin: 0; font-weight: bold;">● 有效容積231L</div>
         <div style="margin: 0; padding: 0;">
             ● 能源效率第一級<br>
@@ -49,7 +50,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "東芝", 
         spec: "雙門", 
-        name: "<br>東芝 GR-RT416WE-PMT(37)原味覺醒雙門冰箱-312L<br><span class='text-red'>(銀河灰)</span><br><span class='text-blue'>40-003023-001</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>贈品:<br><span class='text-blue'>40-130033-001</span><br>(贈)好裝多購物袋輪包*1<br><span class='text-red'>限量贈品，送完為止</span>", 
+        name: "<br>東芝 GR-RT416WE-PMT(37)原味覺醒雙門冰箱-312L<br><span class='text-red'>(泰國製)、(銀河灰)、(鋼板職人織紋)</span><br><span class='text-blue'>40-003023-001</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>贈品:<br><span class='text-blue'>40-130033-001</span><br>(贈)好裝多購物袋輪包*1<br><span class='text-red'>限量贈品，送完為止</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "59.5公分" },
@@ -64,6 +65,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        
         <div style="margin: 0; font-weight: bold;">● 有效容積312L</div>
         <div style="margin: 0; padding: 0;">
             ● 能源效率第一級<br>
@@ -93,7 +95,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "東芝", 
         spec: "雙門", 
-        name: "<br>東芝 GR-RT559WE-PMT(37)原味覺醒雙門冰箱-411L<br><span class='text-red'>(銀河灰)</span><br><span class='text-blue'>40-004110-001</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>贈品:<br><span class='text-blue'>40-040014-001</span><br>(贈)瑞士LUCUKU 29cm鈦電漿健康不沾鍋*1<br><span class='text-red'>限量贈品，送完為止</span>", 
+        name: "<br>東芝 GR-RT559WE-PMT(37)原味覺醒雙門冰箱-411L<br><span class='text-red'>(泰國製)、(銀河灰)、(鋼板職人織紋)</span><br><span class='text-blue'>40-004110-001</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>贈品:<br><span class='text-blue'>40-040014-001</span><br>(贈)瑞士LUCUKU 29cm鈦電漿健康不沾鍋*1<br><span class='text-red'>限量贈品，送完為止</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "70公分" },
@@ -108,6 +110,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與GR-RT559WE-PGT(B5)功能相同，只差門板（本款鋼板職人織紋/銀河灰，PGT為玻璃/玻璃白）</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積411L</div>
         <div style="margin: 0; padding: 0;">
             ● 能源效率第一級<br>
@@ -137,7 +140,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "東芝", 
         spec: "雙門", 
-        name: "<br>東芝 GR-RT559WE-PGT(B5)原味覺醒玻璃雙門冰箱-411L<br><span class='text-red'>(玻璃白)</span><br><span class='text-blue'>40-004130-001</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>贈品:<br><span class='text-blue'>40-040014-001</span><br>(贈)瑞士LUCUKU 29cm鈦電漿健康不沾鍋*1<br><span class='text-red'>限量贈品，送完為止</span>", 
+        name: "<br>東芝 GR-RT559WE-PGT(B5)原味覺醒玻璃雙門冰箱-411L<br><span class='text-red'>(泰國製)、(玻璃白)、(玻璃)</span><br><span class='text-blue'>40-004130-001</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>贈品:<br><span class='text-blue'>40-040014-001</span><br>(贈)瑞士LUCUKU 29cm鈦電漿健康不沾鍋*1<br><span class='text-red'>限量贈品，送完為止</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "70公分" },
@@ -152,6 +155,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與GR-RT559WE-PMT(37)功能相同，只差門板（本款玻璃/玻璃白，PMT為鋼板職人織紋/銀河灰）</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積411L</div>
         <div style="margin: 0; padding: 0;">
             ● 能源效率第一級<br>
@@ -182,7 +186,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "東芝", 
         spec: "雙門", 
-        name: "<br>東芝 GR-RT666WI-PGT精品雙門冰箱-519L<br><span class='text-blue'>40-005920-001</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>贈品:<br><span class='text-blue'>40-040014-001</span><br>(贈)瑞士LUCUKU 29cm鈦電漿健康不沾鍋*1<br><span class='text-red'>限量贈品，送完為止</span>", 
+        name: "<br>東芝 GR-RT666WI-PGT(GG)精品雙門冰箱-519L<br><span class='text-red'>(漸層藍)、(玻璃)</span><br><span class='text-blue'>40-005920-001</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>贈品:<br><span class='text-blue'>40-040014-001</span><br>(贈)瑞士LUCUKU 29cm鈦電漿健康不沾鍋*1<br><span class='text-red'>限量贈品，送完為止</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "75.1公分" },
@@ -197,6 +201,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        
         <div style="margin: 0; font-weight: bold;">● 有效容積519L</div>
         <div style="margin: 0; padding: 0;">
             ● 能源效率第一級<br>
@@ -225,7 +230,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "東芝", 
         spec: "雙門", 
-        name: "<br>東芝 GR-RT666WI-PGT精品雙門冰箱-519L<br><span class='text-blue'>40-005920-002</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>贈品:<br><span class='text-blue'>40-040014-001</span><br>(贈)瑞士LUCUKU 29cm鈦電漿健康不沾鍋*1<br><span class='text-red'>限量贈品，送完為止</span>", 
+        name: "<br>東芝 GR-RT666WI-PGT(B5)精品雙門冰箱-519L<br><span class='text-red'>(白色)、(玻璃)</span><br><span class='text-blue'>40-005920-002</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>贈品:<br><span class='text-blue'>40-040014-001</span><br>(贈)瑞士LUCUKU 29cm鈦電漿健康不沾鍋*1<br><span class='text-red'>限量贈品，送完為止</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "75.1公分" },
@@ -240,6 +245,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        
         <div style="margin: 0; font-weight: bold;">● 有效容積519L</div>
         <div style="margin: 0; padding: 0;">
             ● 能源效率第一級<br>
@@ -268,7 +274,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "東芝", 
         spec: "三門", 
-        name: "<br>東芝 GR-RB469WE-PGT(21)中置蔬果室三門冰箱-366L<br><span class='text-red'>(鏡面白)</span><br><span class='text-blue'>40-010047-001</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>贈品:<br><span class='text-blue'>40-040014-001</span><br>(贈)瑞士LUCUKU 29cm鈦電漿健康不沾鍋*1<br><span class='text-red'>限量贈品，送完為止</span>", 
+        name: "<br>東芝 GR-RB469WE-PGT(21)中置蔬果室三門冰箱-366L<br><span class='text-red'>(鏡面白)、(玻璃)</span><br><span class='text-blue'>40-010047-001</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>贈品:<br><span class='text-blue'>40-040014-001</span><br>(贈)瑞士LUCUKU 29cm鈦電漿健康不沾鍋*1<br><span class='text-red'>限量贈品，送完為止</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "60公分" },
@@ -284,6 +290,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        
         <div style="margin: 0; font-weight: bold;">● 有效容積366L</div>
         <div style="margin: 0; padding: 0;">
             ● 能源效率第一級<br>
@@ -312,7 +319,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "東芝", 
         spec: "六門", 
-        name: "<br>東芝 GR-ZP600TFW六門變頻冰箱-601L<br><span class='text-blue'>40-013973-001</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>上網登錄送:<br>TOSHIBA 25L微電腦轉盤式微波爐(MW3-EM25PT(BK))*1<br><span class='text-red'>需於2027/02/15前上網登錄<br>限量贈品，送完為止</span>", 
+        name: "<br>東芝 GR-ZP600TFW(X)六門變頻冰箱-601L<br><span class='text-red'>(極光鏡面)、(玻璃)</span><br><span class='text-blue'>40-013973-001</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>上網登錄送:<br>TOSHIBA 25L微電腦轉盤式微波爐(MW3-EM25PT(BK))*1<br><span class='text-red'>需於2027/02/15前上網登錄<br>限量贈品，送完為止</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "68.5公分" },
@@ -329,6 +336,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        
         <div style="margin: 0; font-weight: bold;">● 有效容積601L</div>
         <div style="margin: 0; padding: 0;">
             ● 能源效率第一級<br>
@@ -357,7 +365,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "東芝", 
         spec: "六門", 
-        name: "<br>東芝 GR-ZP550TFW(UW)六門變頻冰箱-551L<br><span class='text-red'>(玻璃白)</span><br><span class='text-blue'>40-013975-001</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>上網登錄送:<br>TOSHIBA 25L微電腦轉盤式微波爐(MW3-EM25PT(BK))*1<br><span class='text-red'>需於2027/02/15前上網登錄<br>限量贈品，送完為止</span>", 
+        name: "<br>東芝 GR-ZP550TFW(UW)六門變頻冰箱-551L<br><span class='text-red'>(玻璃白)、(玻璃)</span><br><span class='text-blue'>40-013975-001</span><br>東芝芝心好友感謝祭<br><span class='text-red'>2026/11/01 ~ 2027/02/15</span><br>上網登錄送:<br>TOSHIBA 25L微電腦轉盤式微波爐(MW3-EM25PT(BK))*1<br><span class='text-red'>需於2027/02/15前上網登錄<br>限量贈品，送完為止</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "68.5公分" },
@@ -374,6 +382,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        
         <div style="margin: 0; font-weight: bold;">● 有效容積551L</div>
         <div style="margin: 0; padding: 0;">
             ● 能源效率第一級<br>
@@ -418,6 +427,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        
         <div style="margin: 0; font-weight: bold;">● 洗衣10.5kg</div>
         <div style="margin: 0; padding: 0;">
             ● 金級省水標章<br>
@@ -462,6 +472,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        
         <div style="margin: 0; font-weight: bold;">● 洗衣13kg</div>
         <div style="margin: 0; padding: 0;">
             ● 金級省水標章<br>
@@ -505,6 +516,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        
         <div style="margin: 0; font-weight: bold;">● 洗衣15kg</div>
         <div style="margin: 0; padding: 0;">
             ● 金級省水標章<br>
@@ -549,6 +561,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        
         <div style="margin: 0; font-weight: bold;">● 洗衣17kg</div>
         <div style="margin: 0; padding: 0;">
             ● 金級省水標章<br>
@@ -589,6 +602,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        
         <div style="margin: 0; font-weight: bold;">● 洗衣19kg</div>
         <div style="margin: 0; padding: 0;">
             ● 金級省水標章<br>
@@ -634,6 +648,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        
         <div style="margin: 0; font-weight: bold;">● 洗衣12kg / 烘衣8kg</div>
         <div style="margin: 0; padding: 0;">
             ● 金級省水標章<br>
@@ -678,6 +693,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        
         <div style="margin: 0; font-weight: bold;">● 洗衣12kg / 烘衣7kg</div>
         <div style="margin: 0; padding: 0;">
             ● 金級省水標章<br>
@@ -718,6 +734,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        
         <div style="margin: 0; font-weight: bold;">● 洗衣15kg / 烘衣9kg</div>
         <div style="margin: 0; padding: 0;">
             ● 金級省水標章<br>
@@ -763,6 +780,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        
         <div style="margin: 0; font-weight: bold;">● 洗衣12.5kg / 烘衣8kg</div>
         <div style="margin: 0; padding: 0;">
             ● 金級省水標章<br>

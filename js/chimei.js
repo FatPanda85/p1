@@ -6,7 +6,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "奇美", 
         spec: "變頻雙門", 
-        name: "<br>奇美UR-A198VB雙門變頻冰箱195L<br><span class='text-red'>(星曜銀)、(越南製)</span><br><span class='text-blue'>40-002087-001</span>", 
+        name: "<br>奇美UR-A198VB雙門變頻冰箱-195L<br><span class='text-red'>(越南製)、(星曜銀)</span><br><span class='text-blue'>40-002087-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "54.5公分" },
@@ -52,7 +52,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "奇美", 
         spec: "變頻雙門", 
-        name: "<br>奇美UR-A218VB雙門變頻冰箱218L<br><span class='text-red'>(冰鑽白)、(越南製)</span><br><span class='text-blue'>40-002084-001</span>", 
+        name: "<br>奇美UR-A218VB雙門變頻冰箱-218L<br><span class='text-red'>(越南製)、(冰鑽白)</span><br><span class='text-blue'>40-002084-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "54.8公分" },
@@ -99,7 +99,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "奇美", 
         spec: "變頻雙門", 
-        name: "<br>奇美UR-A298VB雙門變頻冰箱292L<br><span class='text-red'>(冰鑽白)、(越南製)</span><br><span class='text-blue'>40-002085-001</span>", 
+        name: "<br>奇美UR-A298VB雙門變頻冰箱-292L<br><span class='text-red'>(越南製)、(冰鑽白)</span><br><span class='text-blue'>40-002085-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "54.8公分" },
@@ -146,7 +146,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "奇美", 
         spec: "變頻雙門", 
-        name: "<br>奇美UR-B330VB雙門變頻冰箱328L<br><span class='text-red'>(白色系)、(越南製)</span><br><span class='text-blue'>40-003062-001</span>", 
+        name: "<br>奇美UR-B330VB雙門變頻冰箱-328L<br><span class='text-red'>(越南製)、(白色系)</span><br><span class='text-blue'>40-003062-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "59.8公分" },
@@ -191,7 +191,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "奇美", 
         spec: "變頻雙門", 
-        name: "<br>奇美UR-A340VB雙門變頻冰箱339L<br><span class='text-red'>(冰鑽白)、(越南製)</span><br><span class='text-blue'>40-003063-001</span>", 
+        name: "<br>奇美UR-A340VB雙門變頻冰箱-339L<br><span class='text-red'>(越南製)、(冰鑽白)</span><br><span class='text-blue'>40-003063-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "59.5公分" },
@@ -237,7 +237,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "奇美", 
         spec: "變頻雙門", 
-        name: "<br>奇美奇美UR-A340VB雙門變頻冰箱339L<br><span class='text-red'>(石墨黑)、(越南製)</span><br><span class='text-blue'>40-003063-002</span>", 
+        name: "<br>奇美UR-A340VB雙門變頻冰箱-339L<br><span class='text-red'>(越南製)、(石墨黑)</span><br><span class='text-blue'>40-003063-002</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "59.5公分" },

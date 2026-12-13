@@ -218,7 +218,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "LG", 
         spec: "雙門", 
-        name: "<br>LG GN-BF330BE變頻雙門冰箱-332L<br><span class='text-red'>(印尼製)、(雪霧白)（玻璃質感門板）</span><br><span class='text-blue'>40-003059-001</span>", 
+        name: "<br>LG GN-BF330BE變頻雙門冰箱-332L<br><span class='text-red'>(印尼製)、(雪霧白)、(玻璃質感門板)</span><br><span class='text-blue'>40-003059-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "60公分" },
@@ -344,7 +344,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "LG", 
         spec: "雙門", 
-        name: "<br>LG GN-HL567GBN變頻雙門冰箱-525L<br><span class='text-red'>(印尼製)、(鏡面曜石黑)</span><br><span class='text-blue'>40-005916-001</span>", 
+        name: "<br>LG GN-HL567GBN變頻雙門冰箱-525L<br><span class='text-red'>(印尼製)、(鏡面曜石黑)、(鏡面玻璃)</span><br><span class='text-blue'>40-005916-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "78公分" },
@@ -428,7 +428,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "LG", 
         spec: "對開四門", 
-        name: "<br>LG GV-NB61BG智慧變頻四門冰箱-619L<br><span class='text-red'>(越南製)、(曜石黑鏡面)</span><br><span class='text-blue'>40-013996-001</span>", 
+        name: "<br>LG GV-NB61BG智慧變頻四門冰箱-619L<br><span class='text-red'>(越南製)、(曜石黑鏡面)、(鏡面玻璃)</span><br><span class='text-blue'>40-013996-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "83.5公分" },

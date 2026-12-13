@@ -6,7 +6,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "夏普", 
         spec: "雙門", 
-        name: "<br>SHARP SJ-HY25-SL變頻雙門冰箱-253L<br><span class='text-red'>(泰國製)、(炫耀銀)</span><br><span class='text-blue'>40-002062-001</span>", 
+        name: "<br>SHARP SJ-HY25-SL變頻雙門冰箱-253L<br><span class='text-red'>(泰國製)、(炫耀銀)、(鋼板)</span><br><span class='text-blue'>40-002062-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "54.5公分" },
@@ -51,7 +51,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "夏普", 
         spec: "雙門", 
-        name: "<br>SHARP SJ-HY32-SL變頻雙門冰箱-315L<br><span class='text-red'>(泰國製)、(炫耀銀)</span><br><span class='text-blue'>40-003034-001</span>", 
+        name: "<br>SHARP SJ-HY32-SL變頻雙門冰箱-315L<br><span class='text-red'>(泰國製)、(炫耀銀)、(鋼板)</span><br><span class='text-blue'>40-003034-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "61公分" },
@@ -278,7 +278,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "夏普", 
         spec: "雙門", 
-        name: "<br>SHARP SJ-NP61B-SL雙門變頻冰箱-610L<br><span class='text-red'>(台灣製)、(鈦晶灰)</span><br><span class='text-blue'>40-005924-001</span>", 
+        name: "<br>SHARP SJ-NP61B-SL雙門變頻冰箱-610L<br><span class='text-red'>(台灣製)、(鈦晶灰)、(鋼板)</span><br><span class='text-blue'>40-005924-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "75.4公分" },
@@ -325,7 +325,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "夏普", 
         spec: "三門", 
-        name: "<br>SHARP SJ-NP48C-SL三門冰箱-475L<br><span class='text-red'>(台灣製)、(鈦晶灰)</span><br><span class='text-blue'>40-010052-001</span>", 
+        name: "<br>SHARP SJ-NP48C-SL三門冰箱-475L<br><span class='text-red'>(台灣製)、(鈦晶灰)、(鋼板)</span><br><span class='text-blue'>40-010052-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "67.4公分" },
@@ -373,7 +373,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "夏普", 
         spec: "三門", 
-        name: "<br>SHARP SJ-NP61C-SL三門變頻冰箱-605L<br><span class='text-red'>(台灣製)、(鈦晶灰)</span><br><span class='text-blue'>40-011055-001</span>", 
+        name: "<br>SHARP SJ-NP61C-SL三門變頻冰箱-605L<br><span class='text-red'>(台灣製)、(鈦晶灰)、(鋼板)</span><br><span class='text-blue'>40-011055-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "75.4公分" },
@@ -535,7 +535,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "夏普", 
         spec: "對開", 
-        name: "<br>SHARP SJ-DF58F-SL四門十字對開除菌冰箱-575L<br><span class='text-red'>(泰國製)、(曜岩灰)<br>(鋼板)</span><br><span class='text-blue'>40-021036-001</span>", 
+        name: "<br>SHARP SJ-DF58F-SL四門十字對開除菌冰箱-575L<br><span class='text-red'>(泰國製)、(曜岩灰)、(鋼板)</span><br><span class='text-blue'>40-021036-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "89.2公分" },
@@ -554,6 +554,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與SJ-DF58G功能相同，只差門板（本款鋼板，DF58G為玻璃鏡面）</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積575L</div>
         <div style="color: red; margin: 0;">※對開四門大容量</div>
         <div style="margin: 0; padding: 0;">
@@ -585,7 +586,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "夏普", 
         spec: "對開", 
-        name: "<br>SHARP SJ-DF58G四門十字對開除菌冰箱-575L<br><span class='text-red'>(泰國製)、(水漾白)<br>(玻璃鏡面)</span><br><span class='text-blue'>40-021042-002</span>", 
+        name: "<br>SHARP SJ-DF58G-WH四門十字對開除菌冰箱-575L<br><span class='text-red'>(泰國製)、(水漾白)、(玻璃鏡面)</span><br><span class='text-blue'>40-021042-002</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "89.2公分" },
@@ -604,6 +605,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與SJ-DF58F功能相同，只差門板（本款玻璃鏡面，DF58F為鋼板）</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積575L</div>
         <div style="color: red; margin: 0;">※對開四門大容量</div>
         <div style="margin: 0; padding: 0;">
@@ -635,7 +637,7 @@ smartRawData.push(
         cat: "冰箱", 
         brand: "夏普", 
         spec: "對開", 
-        name: "<br>SHARP SJ-DF58G四門十字對開除菌冰箱-575L<br><span class='text-red'>(泰國製)、(晶曜黑)<br>(玻璃鏡面)</span><br><span class='text-blue'>40-021042-001</span>", 
+        name: "<br>SHARP SJ-DF58G-BK四門十字對開除菌冰箱-575L<br><span class='text-red'>(泰國製)、(晶曜黑)、(玻璃鏡面)</span><br><span class='text-blue'>40-021042-001</span>", 
        specs: [
         { label: "機器尺寸", value: "" },
         { label: "寬", value: "89.2公分" },
@@ -654,6 +656,7 @@ smartRawData.push(
         ],
        desc: `
         <div style="color: #666; font-size: 0.9rem; line-height: 1.2; padding: 5px; margin: 0;">
+        <div style="color: #d00; font-weight: bold; margin: 0 0 4px 0; padding: 4px 6px; background: #fff3f3; border-left: 3px solid #d00;">★ 與SJ-DF58F功能相同，只差門板（本款玻璃鏡面，DF58F為鋼板）</div>
         <div style="margin: 0; font-weight: bold;">● 有效容積575L</div>
         <div style="color: red; margin: 0;">※對開四門大容量</div>
         <div style="margin: 0; padding: 0;">
