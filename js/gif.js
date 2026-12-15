@@ -924,7 +924,7 @@ rawData.push(
  {
     cat: "DM尾牙活動(~2/28)", 
     brand: "HERAM電視", 
-    name: "<br><span class='text-red'>HERAM電視</span><br>DM尾牙活動 <span class='text-red'>~2027/02/28</span><br>購買4K液晶顯示器或電視即贈<br><span class='text-blue'>43-303001-001</span> Blacklabel BL-ANC88 PLUS降噪耳罩式耳機*1<br><span class='text-red'>(不可選色，價值$1980)</span><br>購買39型(含)以上電視即贈萬用壁掛架<br><span class='text-blue'>44-425056-001</span> Blacklabel BL-3270壁掛架*1<br><span class='text-red'>(壁掛架要刷該品牌負數扣)</span><br>【APP限定】會員單品購買55型(含)以上4K顯示器或電視<br>每滿$5000送$300電子現金折價券<br>(單筆最高送$12000)<br><span class='text-red'>※結帳前需先於APP啟用電子優惠券<br>※折價券使用期間3/1~3/31</span>", 
+    name: "<br><span class='text-red'>HERAM電視</span><br>DM尾牙活動 <span class='text-red'>~2027/02/28</span><br>購買4K液晶顯示器或電視即贈<br><span class='text-blue'>43-303001-001</span> Blacklabel BL-ANC88 PLUS降噪耳罩式耳機*1<br><span class='text-red'>(不可選色，價值$1980)</span><br>購買39型(含)以上電視即贈萬用壁掛架<br><span class='text-blue'>44-425056-001</span> Blacklabel BL-3270壁掛架*1<br><span class='text-red'>(壁掛架要刷該品牌負數扣)</span><br>【APP限定】會員單品購買55型(含)以上4K顯示器或電視<br>每滿$5000送$300電子現金折價券<br><span class='text-red'>(單筆最高送$12000)<br>※結帳前需先於APP啟用電子優惠券<br>※折價券使用期間3/1~3/31</span>", 
     desc: "電視32吋以下$300<br>電視33-49吋$450<br>電視50-54吋$550<br>電視55-59吋$600<br>電視60-74吋$700<br>電視75吋以上$1300", 
     barcode: ["4710631940694", "4719579893819", "2444042817017", "2449440007022", "2449440003024"], 
     customLabels: ["🎁 降噪耳機", "🎁 壁掛", "💣 壁掛負扣", "🚚 免運$10", "💰 收費$10"], 
@@ -939,7 +939,7 @@ rawData.push(
 {
     cat: "DM尾牙活動(~2/28)", 
     brand: "LG電視", 
-    name: "<br><span class='text-red'>LG電視</span><br>DM尾牙活動 <span class='text-red'>~2027/02/28</span><br>購買4K液晶顯示器或電視即贈<br><span class='text-blue'>43-303001-001</span> Blacklabel BL-ANC88 PLUS降噪耳罩式耳機*1<br><span class='text-red'>(不可選色，價值$1980)</span><br>購買39型(含)以上電視即贈萬用壁掛架<br><span class='text-blue'>44-425056-001</span> Blacklabel BL-3270壁掛架*1<br><span class='text-red'>(壁掛架要刷該品牌負數扣)</span><br>【APP限定】會員單品購買55型(含)以上4K顯示器或電視<br>每滿$5000送$300電子現金折價券<br>(單筆最高送$12000)<br><span class='text-red'>※結帳前需先於APP啟用電子優惠券<br>※折價券使用期間3/1~3/31</span>", 
+    name: "<br><span class='text-red'>LG電視</span><br>DM尾牙活動 <span class='text-red'>~2027/02/28</span><br>購買4K液晶顯示器或電視即贈<br><span class='text-blue'>43-303001-001</span> Blacklabel BL-ANC88 PLUS降噪耳罩式耳機*1<br><span class='text-red'>(不可選色，價值$1980)</span><br>購買39型(含)以上電視即贈萬用壁掛架<br><span class='text-blue'>44-425056-001</span> Blacklabel BL-3270壁掛架*1<br><span class='text-red'>(壁掛架要刷該品牌負數扣)</span><br>【APP限定】會員單品購買55型(含)以上4K顯示器或電視<br>每滿$5000送$300電子現金折價券<br><span class='text-red'>(單筆最高送$12000)<br>※結帳前需先於APP啟用電子優惠券<br>※折價券使用期間3/1~3/31</span>", 
     desc: "電視32吋以下$300<br>電視33-49吋$450<br>電視50-54吋$550<br>電視55-59吋$600<br>電視60-74吋$700<br>電視75吋以上$1300", 
     barcode: ["4710631940694", "4719579893819", "2444042811015", "2449440007022", "2449440003024"], 
     customLabels: ["🎁 降噪耳機", "🎁 壁掛", "💣 壁掛負扣", "🚚 免運$10", "💰 收費$10"], 
@@ -954,7 +954,7 @@ rawData.push(
 {
     cat: "DM尾牙活動(~2/28)", 
     brand: "SONY電視", 
-    name: "<br><span class='text-red'>SONY電視</span><br>DM尾牙活動 <span class='text-red'>~2027/02/28</span><br>購買4K液晶顯示器或電視即贈<br><span class='text-blue'>43-303001-001</span> Blacklabel BL-ANC88 PLUS降噪耳罩式耳機*1<br><span class='text-red'>(不可選色，價值$1980)</span><br>購買39型(含)以上電視即贈萬用壁掛架<br><span class='text-blue'>44-425056-001</span> Blacklabel BL-3270壁掛架*1<br><span class='text-red'>(壁掛架要刷該品牌負數扣)</span><br><span class='text-red'>※SONY不參加APP折價券活動</span>", 
+    name: "<br><span class='text-red'>SONY電視</span><br>DM尾牙活動 <span class='text-red'>~2027/02/28</span><br>購買4K液晶顯示器或電視即贈<br><span class='text-blue'>43-303001-001</span> Blacklabel BL-ANC88 PLUS降噪耳罩式耳機*1<br><span class='text-red'>(不可選色，價值$1980)</span><br>購買39型(含)以上電視即贈萬用壁掛架<br><span class='text-blue'>44-425056-001</span> Blacklabel BL-3270壁掛架*1<br><span class='text-red'>(壁掛架要刷該品牌負數扣)</span><br>【APP限定】會員單品購買55型(含)以上4K顯示器或電視<br>每滿$5000送$300電子現金折價券<br><span class='text-red'>(單筆最高送$12000)<br>※結帳前需先於APP啟用電子優惠券<br>※折價券使用期間3/1~3/31</span>", 
     desc: "電視32吋以下$300<br>電視33-49吋$450<br>電視50-54吋$550<br>電視55-59吋$600<br>電視60-74吋$700<br>電視75吋以上$1300", 
     barcode: ["4710631940694", "4719579893819", "2444042813019", "2449440007022", "2449440003024"], 
     customLabels: ["🎁 降噪耳機", "🎁 壁掛", "💣 壁掛負扣", "🚚 免運$10", "💰 收費$10"], 
@@ -969,7 +969,7 @@ rawData.push(
 {
     cat: "DM尾牙活動(~2/28)", 
     brand: "PHILIPS電視", 
-    name: "<br><span class='text-red'>PHILIPS電視</span><br>DM尾牙活動 <span class='text-red'>~2027/02/28</span><br>購買4K液晶顯示器或電視即贈<br><span class='text-blue'>43-303001-001</span> Blacklabel BL-ANC88 PLUS降噪耳罩式耳機*1<br><span class='text-red'>(不可選色，價值$1980)</span><br>購買39型(含)以上電視即贈萬用壁掛架<br><span class='text-blue'>44-425056-001</span> Blacklabel BL-3270壁掛架*1<br><span class='text-red'>(壁掛架要刷該品牌負數扣)</span><br>【APP限定】會員單品購買55型(含)以上4K顯示器或電視<br>每滿$5000送$300電子現金折價券<br>(單筆最高送$12000)<br><span class='text-red'>※結帳前需先於APP啟用電子優惠券<br>※折價券使用期間3/1~3/31</span>", 
+    name: "<br><span class='text-red'>PHILIPS電視</span><br>DM尾牙活動 <span class='text-red'>~2027/02/28</span><br>購買4K液晶顯示器或電視即贈<br><span class='text-blue'>43-303001-001</span> Blacklabel BL-ANC88 PLUS降噪耳罩式耳機*1<br><span class='text-red'>(不可選色，價值$1980)</span><br>購買39型(含)以上電視即贈萬用壁掛架<br><span class='text-blue'>44-425056-001</span> Blacklabel BL-3270壁掛架*1<br><span class='text-red'>(壁掛架要刷該品牌負數扣)</span><br>【APP限定】會員單品購買55型(含)以上4K顯示器或電視<br>每滿$5000送$300電子現金折價券<br><span class='text-red'>(單筆最高送$12000)<br>※結帳前需先於APP啟用電子優惠券<br>※折價券使用期間3/1~3/31</span>", 
     desc: "電視32吋以下$300<br>電視33-49吋$450<br>電視50-54吋$550<br>電視55-59吋$600<br>電視60-74吋$700<br>電視75吋以上$1300", 
     barcode: ["4710631940694", "4719579893819", "2444042815013", "2449440007022", "2449440003024"], 
     customLabels: ["🎁 降噪耳機", "🎁 壁掛", "💣 壁掛負扣", "🚚 免運$10", "💰 收費$10"], 
@@ -984,7 +984,7 @@ rawData.push(
 {
     cat: "DM尾牙活動(~2/28)", 
     brand: "TOSHIBA電視", 
-    name: "<br><span class='text-red'>TOSHIBA電視</span><br>DM尾牙活動 <span class='text-red'>~2027/02/28</span><br>購買4K液晶顯示器或電視即贈<br><span class='text-blue'>43-303001-001</span> Blacklabel BL-ANC88 PLUS降噪耳罩式耳機*1<br><span class='text-red'>(不可選色，價值$1980)</span><br>購買39型(含)以上電視即贈萬用壁掛架<br><span class='text-blue'>44-425056-001</span> Blacklabel BL-3270壁掛架*1<br><span class='text-red'>(壁掛架要刷該品牌負數扣)</span><br>【APP限定】會員單品購買55型(含)以上4K顯示器或電視<br>每滿$5000送$300電子現金折價券<br>(單筆最高送$12000)<br><span class='text-red'>※結帳前需先於APP啟用電子優惠券<br>※折價券使用期間3/1~3/31</span>", 
+    name: "<br><span class='text-red'>TOSHIBA電視</span><br>DM尾牙活動 <span class='text-red'>~2027/02/28</span><br>購買4K液晶顯示器或電視即贈<br><span class='text-blue'>43-303001-001</span> Blacklabel BL-ANC88 PLUS降噪耳罩式耳機*1<br><span class='text-red'>(不可選色，價值$1980)</span><br>購買39型(含)以上電視即贈萬用壁掛架<br><span class='text-blue'>44-425056-001</span> Blacklabel BL-3270壁掛架*1<br><span class='text-red'>(壁掛架要刷該品牌負數扣)</span><br>【APP限定】會員單品購買55型(含)以上4K顯示器或電視<br>每滿$5000送$300電子現金折價券<br><span class='text-red'>(單筆最高送$12000)<br>※結帳前需先於APP啟用電子優惠券<br>※折價券使用期間3/1~3/31</span>", 
     desc: "電視32吋以下$300<br>電視33-49吋$450<br>電視50-54吋$550<br>電視55-59吋$600<br>電視60-74吋$700<br>電視75吋以上$1300", 
     barcode: ["4710631940694", "4719579893819", "2444042998013", "2449440007022", "2449440003024"], 
     customLabels: ["🎁 降噪耳機", "🎁 壁掛", "💣 壁掛負扣", "🚚 免運$10", "💰 收費$10"], 
@@ -999,7 +999,7 @@ rawData.push(
 {
     cat: "DM尾牙活動(~2/28)", 
     brand: "奇美電視", 
-    name: "<br><span class='text-red'>奇美電視</span><br>DM尾牙活動 <span class='text-red'>~2027/02/28</span><br>購買4K液晶顯示器或電視即贈<br><span class='text-blue'>43-303001-001</span> Blacklabel BL-ANC88 PLUS降噪耳罩式耳機*1<br><span class='text-red'>(不可選色，價值$1980)</span><br>購買39型(含)以上電視即贈萬用壁掛架<br><span class='text-blue'>44-425056-001</span> Blacklabel BL-3270壁掛架*1<br><span class='text-red'>(壁掛架要刷該品牌負數扣)</span><br>【APP限定】會員單品購買55型(含)以上4K顯示器或電視<br>每滿$5000送$300電子現金折價券<br>(單筆最高送$12000)<br><span class='text-red'>※結帳前需先於APP啟用電子優惠券<br>※折價券使用期間3/1~3/31</span>", 
+    name: "<br><span class='text-red'>奇美電視</span><br>DM尾牙活動 <span class='text-red'>~2027/02/28</span><br>購買4K液晶顯示器或電視即贈<br><span class='text-blue'>43-303001-001</span> Blacklabel BL-ANC88 PLUS降噪耳罩式耳機*1<br><span class='text-red'>(不可選色，價值$1980)</span><br>購買39型(含)以上電視即贈萬用壁掛架<br><span class='text-blue'>44-425056-001</span> Blacklabel BL-3270壁掛架*1<br><span class='text-red'>(壁掛架要刷該品牌負數扣)</span><br>【APP限定】會員單品購買55型(含)以上4K顯示器或電視<br>每滿$5000送$300電子現金折價券<br><span class='text-red'>(單筆最高送$12000)<br>※結帳前需先於APP啟用電子優惠券<br>※折價券使用期間3/1~3/31</span>", 
     desc: "電視32吋以下$300<br>電視33-49吋$450<br>電視50-54吋$550<br>電視55-59吋$600<br>電視60-74吋$700<br>電視75吋以上$1300", 
     barcode: ["4710631940694", "4719579893819", "2444042942016", "2449440007022", "2449440003024"], 
     customLabels: ["🎁 降噪耳機", "🎁 壁掛", "💣 壁掛負扣", "🚚 免運$10", "💰 收費$10"], 
@@ -1014,7 +1014,7 @@ rawData.push(
 {
     cat: "DM尾牙活動(~2/28)", 
     brand: "聲寶電視", 
-    name: "<br><span class='text-red'>聲寶電視</span><br>DM尾牙活動 <span class='text-red'>~2027/02/28</span><br>購買4K液晶顯示器或電視即贈<br><span class='text-blue'>43-303001-001</span> Blacklabel BL-ANC88 PLUS降噪耳罩式耳機*1<br><span class='text-red'>(不可選色，價值$1980)</span><br>購買39型(含)以上電視即贈萬用壁掛架<br><span class='text-blue'>44-425056-001</span> Blacklabel BL-3270壁掛架*1<br><span class='text-red'>(壁掛架要刷該品牌負數扣)</span><br>【APP限定】會員單品購買55型(含)以上4K顯示器或電視<br>每滿$5000送$300電子現金折價券<br>(單筆最高送$12000)<br><span class='text-red'>※結帳前需先於APP啟用電子優惠券<br>※折價券使用期間3/1~3/31</span>", 
+    name: "<br><span class='text-red'>聲寶電視</span><br>DM尾牙活動 <span class='text-red'>~2027/02/28</span><br>購買4K液晶顯示器或電視即贈<br><span class='text-blue'>43-303001-001</span> Blacklabel BL-ANC88 PLUS降噪耳罩式耳機*1<br><span class='text-red'>(不可選色，價值$1980)</span><br>購買39型(含)以上電視即贈萬用壁掛架<br><span class='text-blue'>44-425056-001</span> Blacklabel BL-3270壁掛架*1<br><span class='text-red'>(壁掛架要刷該品牌負數扣)</span><br>【APP限定】會員單品購買55型(含)以上4K顯示器或電視<br>每滿$5000送$300電子現金折價券<br><span class='text-red'>(單筆最高送$12000)<br>※結帳前需先於APP啟用電子優惠券<br>※折價券使用期間3/1~3/31</span>", 
     desc: "電視32吋以下$300<br>電視33-49吋$450<br>電視50-54吋$550<br>電視55-59吋$600<br>電視60-74吋$700<br>電視75吋以上$1300", 
     barcode: ["4710631940694", "4719579893819", "2444042993018", "2449440007022", "2449440003024"], 
     customLabels: ["🎁 降噪耳機", "🎁 壁掛", "💣 壁掛負扣", "🚚 免運$10", "💰 收費$10"], 
@@ -1029,7 +1029,7 @@ rawData.push(
 {
     cat: "DM尾牙活動(~2/28)", 
     brand: "SHARP電視", 
-    name: "<br><span class='text-red'>SHARP電視</span><br>DM尾牙活動 <span class='text-red'>~2027/02/28</span><br>購買4K液晶顯示器或電視即贈<br><span class='text-blue'>43-303001-001</span> Blacklabel BL-ANC88 PLUS降噪耳罩式耳機*1<br><span class='text-red'>(不可選色，價值$1980)</span><br>購買39型(含)以上電視即贈萬用壁掛架<br><span class='text-blue'>44-425056-001</span> Blacklabel BL-3270壁掛架*1<br><span class='text-red'>(壁掛架要刷該品牌負數扣)</span><br>【APP限定】會員單品購買55型(含)以上4K顯示器或電視<br>每滿$5000送$300電子現金折價券<br>(單筆最高送$12000)<br><span class='text-red'>※結帳前需先於APP啟用電子優惠券<br>※折價券使用期間3/1~3/31</span>", 
+    name: "<br><span class='text-red'>SHARP電視</span><br>DM尾牙活動 <span class='text-red'>~2027/02/28</span><br>購買4K液晶顯示器或電視即贈<br><span class='text-blue'>43-303001-001</span> Blacklabel BL-ANC88 PLUS降噪耳罩式耳機*1<br><span class='text-red'>(不可選色，價值$1980)</span><br>購買39型(含)以上電視即贈萬用壁掛架<br><span class='text-blue'>44-425056-001</span> Blacklabel BL-3270壁掛架*1<br><span class='text-red'>(壁掛架要刷該品牌負數扣)</span><br>【APP限定】會員單品購買55型(含)以上4K顯示器或電視<br>每滿$5000送$300電子現金折價券<br><span class='text-red'>(單筆最高送$12000)<br>※結帳前需先於APP啟用電子優惠券<br>※折價券使用期間3/1~3/31</span>", 
     desc: "電視32吋以下$300<br>電視33-49吋$450<br>電視50-54吋$550<br>電視55-59吋$600<br>電視60-74吋$700<br>電視75吋以上$1300", 
     barcode: ["4710631940694", "4719579893819", "2444042949015", "2449440007022", "2449440003024"], 
     customLabels: ["🎁 降噪耳機", "🎁 壁掛", "💣 壁掛負扣", "🚚 免運$10", "💰 收費$10"], 
@@ -1044,7 +1044,7 @@ rawData.push(
 {
     cat: "DM尾牙活動(~2/28)", 
     brand: "TCL電視", 
-    name: "<br><span class='text-red'>TCL電視</span><br>DM尾牙活動 <span class='text-red'>~2027/02/28</span><br>購買4K液晶顯示器或電視即贈<br><span class='text-blue'>43-303001-001</span> Blacklabel BL-ANC88 PLUS降噪耳罩式耳機*1<br><span class='text-red'>(不可選色，價值$1980)</span><br>購買39型(含)以上電視即贈萬用壁掛架<br><span class='text-blue'>44-425056-001</span> Blacklabel BL-3270壁掛架*1<br><span class='text-red'>(壁掛架要刷該品牌負數扣)</span><br>【APP限定】會員單品購買55型(含)以上4K顯示器或電視<br>每滿$5000送$300電子現金折價券<br>(單筆最高送$12000)<br><span class='text-red'>※結帳前需先於APP啟用電子優惠券<br>※折價券使用期間3/1~3/31</span>", 
+    name: "<br><span class='text-red'>TCL電視</span><br>DM尾牙活動 <span class='text-red'>~2027/02/28</span><br>購買4K液晶顯示器或電視即贈<br><span class='text-blue'>43-303001-001</span> Blacklabel BL-ANC88 PLUS降噪耳罩式耳機*1<br><span class='text-red'>(不可選色，價值$1980)</span><br>購買39型(含)以上電視即贈萬用壁掛架<br><span class='text-blue'>44-425056-001</span> Blacklabel BL-3270壁掛架*1<br><span class='text-red'>(壁掛架要刷該品牌負數扣)</span><br>【APP限定】會員單品購買55型(含)以上4K顯示器或電視<br>每滿$5000送$300電子現金折價券<br><span class='text-red'>(單筆最高送$12000)<br>※結帳前需先於APP啟用電子優惠券<br>※折價券使用期間3/1~3/31</span>", 
     desc: "電視32吋以下$300<br>電視33-49吋$450<br>電視50-54吋$550<br>電視55-59吋$600<br>電視60-74吋$700<br>電視75吋以上$1300", 
     barcode: ["4710631940694", "4719579893819", "2444042997016", "2449440007022", "2449440003024"], 
     customLabels: ["🎁 降噪耳機", "🎁 壁掛", "💣 壁掛負扣", "🚚 免運$10", "💰 收費$10"], 
@@ -1059,7 +1059,7 @@ rawData.push(
 {
     cat: "DM尾牙活動(~2/28)", 
     brand: "電冰箱", 
-    name: "<br><span class='text-red'>電冰箱</span><br>DM尾牙活動 <span class='text-red'>~2027/02/28</span><br>會員單品購買任一台電冰箱滿$20000即贈<br><span class='text-blue'>40-040029-001</span> (贈)KC-005強力磁吸分離式冰箱架(兩入一組)*1<br><span class='text-red'>(日立、國際除外，直接碰贈品條碼，全國限量4,000組)</span><br>【APP限定】會員單品購買電冰箱每滿$30000<br>送$1000電子現金折價券(回饋無上限)<br><span class='text-red'>(日立、國際、冷凍櫃除外)<br>※結帳前需先於APP啟用電子優惠券</span><br>購買1、2級能效電冰箱可申請減徵貨物稅，每台最高$2000", 
+    name: "<br><span class='text-red'>電冰箱</span><br>DM尾牙活動 <span class='text-red'>~2027/02/28</span><br>會員單品購買任一台電冰箱滿$20000即贈<br><span class='text-blue'>40-040029-001</span> (贈)KC-005強力磁吸分離式冰箱架(兩入一組)*1<br><span class='text-red'>(日立除外，直接碰贈品條碼，全國限量4,000組)</span><br>【APP限定】會員單品購買電冰箱每滿$30000<br>送$1000電子現金折價券(回饋無上限)<br><span class='text-red'>(日立、冷凍櫃除外)<br>※結帳前需先於APP啟用電子優惠券</span><br>購買1、2級能效電冰箱可申請減徵貨物稅，每台最高$2000<br><span class='text-red'>※舊機補助只到2026/12/31</span>", 
     desc: "冰箱運費依公升數收費標準", 
     barcode: ["4711502870058", "2449400006027", "2449400002029"], 
     customLabels: ["🎁 磁吸冰箱架", "🚚 免運$10", "💰 收費$10"], 
@@ -1068,16 +1068,16 @@ rawData.push(
     giftImg2: "", 
     giftImg3: "", 
     qrUrl: "", 
-    taxUrl: "", 
-    oldUrl: "" 
+    taxUrl: "https://www.etax.nat.gov.tw/etwmain/etw210w/cases/services/OLFCDT01/0", 
+    oldUrl: "https://save3000.moeaea.gov.tw/subsidy02/index/index.aspx" 
 },
 {
     cat: "DM尾牙活動(~2/28)", 
     brand: "洗衣機", 
-    name: "<br><span class='text-red'>洗衣機</span><br>DM尾牙活動 <span class='text-red'>~2027/02/28</span><br>會員單品購買任一台洗衣機滿$18000即贈<br><span class='text-blue'>40-130019-001</span> (贈)KC-006強力磁吸分離式掛衣架(兩入一組，不含衣架)*1<br><span class='text-red'>(日立、國際除外，全國限量4,000組)</span><br><span class='text-red'>滾筒只到2027/01/19</span><br>單品購買任一台滾筒洗衣機滿$30000即贈<br><span class='text-blue'>41-421010-001</span> 飛利浦HX3333/24攜帶式沖牙器*1<br><span class='text-red'>(日立、國際除外，請至小家電區拿，全國限量1,000組)</span><br>【APP限定】會員單品購買洗衣機每滿$20000<br>送$600電子現金折價券(回饋無上限)<br><span class='text-red'>(日立、國際除外)<br>※結帳前需先於APP啟用電子優惠券</span>", 
+    name: "<br><span class='text-red'>洗衣機</span><br>DM尾牙活動 <span class='text-red'>~2027/02/28</span><br>會員單品購買任一台洗衣機滿$18000即贈<br><span class='text-blue'>40-130019-001</span> (贈)KC-006強力磁吸分離式掛衣架(兩入一組，不含衣架)*1<br>直接碰贈品條碼<br><span class='text-red'>(日立除外，全國限量4,000組)</span><br><span class='text-red'>滾筒只到2027/01/19</span><br>單品購買任一台滾筒洗衣機滿$30000即贈<br><span class='text-blue'>41-421010-001</span> 飛利浦HX3333/24攜帶式沖牙器*1<br><span class='text-red'>(日立除外，請至小家電區拿，全國限量1,000組)</span><br>【APP限定】會員單品購買洗衣機每滿$20000<br>送$600電子現金折價券(回饋無上限)<br><span class='text-red'>(日立除外)<br>※結帳前需先於APP啟用電子優惠券</span>", 
     desc: "洗衣機運費依收費標準", 
-    barcode: ["8720689061568", "2449401006026", "2449401002028"], 
-    customLabels: ["🎁 沖牙器(滾筒)", "🚚 免運$10", "💰 收費$10"], 
+    barcode: ["4711502870065", "8720689061568", "2449401006026", "2449401002028"], 
+    customLabels: ["🎁 磁吸掛衣架","🎁 沖牙器(滾筒)", "🚚 免運$10", "💰 收費$10"], 
     img: "DM活動贈品/尾牙DM洗衣機.jpg", 
     giftImg: "DM活動贈品/KC-006掛衣架.jpg", 
     giftImg2: "DM活動贈品/HX3333沖牙器.jpg", 
