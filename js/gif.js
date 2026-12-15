@@ -969,6 +969,21 @@ rawData.push(
 {
     cat: "DM尾牙活動(~2/28)", 
     brand: "電視", 
+    name: "<br><span class='text-red'>三星電視</span> 尾牙DM<br><span class='text-red'>活動到2027/02/28</span><br><br>🎁 買4K電視即贈<br><span class='text-blue'>43-303001-001</span><br>Blacklabel BL-ANC88 PLUS<br>降噪耳罩式耳機*1<br><span class='text-red'>(不可選色)</span><br><br>🎁 買39型(含)以上電視即贈<br><span class='text-blue'>44-425056-001</span><br>Blacklabel BL-3270<br>萬用壁掛架*1<br><span class='text-red'>※壁掛架要刷三星負數扣</span>", 
+    desc: "📱 APP限定(會員)<br>單品購買55型(含)以上4K電視或顯示器<br>每滿$5000送$300電子現金折價券<br><span class='text-red'>單筆最高送$12000<br>折價券使用期間3/1~3/31<br>結帳前需先於APP啟用電子優惠券</span><br><br>🚚 電視運費<br>32吋以下$300｜33-49吋$450<br>50-54吋$550｜55-59吋$600<br>60-74吋$700｜75吋以上$1300", 
+    barcode: ["4710631940694", "4719579893819", "2444042814016", "2449440007022", "2449440003024"], 
+    customLabels: ["🎁 降噪耳機", "🎁 壁掛", "💣 三星壁掛負扣", "🚚 免運$10", "💰 收費$10"], 
+    img: "DM活動贈品/尾牙DM電視.jpg", 
+    giftImg: "DM活動贈品/ANC88PLUS.jpg", 
+    giftImg2: "DM活動贈品/BL-3270壁掛架.jpg", 
+    giftImg3: "DM活動贈品/ANC88PLUS規格.jpg", 
+    qrUrl: "", 
+    taxUrl: "", 
+    oldUrl: "" 
+},
+{
+    cat: "DM尾牙活動(~2/28)", 
+    brand: "電視", 
     name: "<br><span class='text-red'>PHILIPS電視</span> 尾牙DM<br><span class='text-red'>活動到2027/02/28</span><br><br>🎁 買4K電視即贈<br><span class='text-blue'>43-303001-001</span><br>Blacklabel BL-ANC88 PLUS<br>降噪耳罩式耳機*1<br><span class='text-red'>(不可選色)</span><br><br>🎁 買39型(含)以上電視即贈<br><span class='text-blue'>44-425056-001</span><br>Blacklabel BL-3270<br>萬用壁掛架*1<br><span class='text-red'>※壁掛架要刷PHILIPS負數扣</span>", 
     desc: "📱 APP限定(會員)<br>單品購買55型(含)以上4K電視或顯示器<br>每滿$5000送$300電子現金折價券<br><span class='text-red'>單筆最高送$12000<br>折價券使用期間3/1~3/31<br>結帳前需先於APP啟用電子優惠券</span><br><br>🚚 電視運費<br>32吋以下$300｜33-49吋$450<br>50-54吋$550｜55-59吋$600<br>60-74吋$700｜75吋以上$1300", 
     barcode: ["4710631940694", "4719579893819", "2444042815013", "2449440007022", "2449440003024"], 
