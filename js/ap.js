@@ -53,9 +53,16 @@ function closeModal(id) {
 }
 
 // 點圖片放大
-function zoomImg(url) {
+function zoomImg(url, el) {
     if (!url) return;
-    if (typeof openLightbox === "function") { openLightbox([{ src: url, title: "" }], 0); return; }   // 新版：可縮放燈箱（見第 7 節）
+    if (typeof openLightbox === "function") {   // 新版：可縮放燈箱（見第 7 節）
+        // 從卡片點開：同一張卡的所有圖片排成一組，可用 ◀ ▶ 或左右滑動換下一張
+        const box = el && el.closest(".product-images");
+        const srcs = box ? [...box.querySelectorAll("img[data-zoom]")].map(i => i.dataset.zoom) : [url];
+        const list = srcs.map((src, i) => ({ src, title: srcs.length > 1 ? `第 ${i + 1} / ${srcs.length} 張` : "" }));
+        openLightbox(list, Math.max(0, srcs.indexOf(url)));
+        return;
+    }
     document.getElementById("zoomedImg").src = url;
     document.getElementById("imgOverlay").style.display = "flex";
 }
@@ -455,10 +462,10 @@ function renderGiftCards(matches, container) {
         <div class="gift-card">
             <div class="card-checks">${buildBuyBox(g)}${buildCompareBox(g)}</div>
             <div class="product-images" style="display:flex; flex-direction:column; gap:10px; align-items:center;">
-                ${g.img ? `<img src="${g.img}" class="gift-img" onclick="zoomImg('${g.img}')" onerror="this.src='https://via.placeholder.com/90?text=無圖片'">` : ""}
-                ${g.giftImg ? `<img src="${g.giftImg}" class="gift-img" style="${imgStyle}" onclick="zoomImg('${g.giftImg}')">` : ""}
-                ${g.giftImg2 ? `<img src="${g.giftImg2}" class="gift-img" style="${imgStyle}" onclick="zoomImg('${g.giftImg2}')">` : ""}
-                ${g.giftImg3 ? `<img src="${g.giftImg3}" class="gift-img" style="${imgStyle}" onclick="zoomImg('${g.giftImg3}')">` : ""}
+                ${g.img ? `<img src="${g.img}" class="gift-img" data-zoom="${g.img}" onclick="zoomImg('${g.img}', this)" onerror="this.src='https://via.placeholder.com/90?text=無圖片'">` : ""}
+                ${g.giftImg ? `<img src="${g.giftImg}" class="gift-img" style="${imgStyle}" data-zoom="${g.giftImg}" onclick="zoomImg('${g.giftImg}', this)">` : ""}
+                ${g.giftImg2 ? `<img src="${g.giftImg2}" class="gift-img" style="${imgStyle}" data-zoom="${g.giftImg2}" onclick="zoomImg('${g.giftImg2}', this)">` : ""}
+                ${g.giftImg3 ? `<img src="${g.giftImg3}" class="gift-img" style="${imgStyle}" data-zoom="${g.giftImg3}" onclick="zoomImg('${g.giftImg3}', this)">` : ""}
             </div>
             <div class="gift-info">
                 <h4><span style="color:var(--model-blue);">[${g.brand}-${g.cat}]</span>${name}</h4>
@@ -769,6 +776,8 @@ function initCompareUI() {
         #lbImg.grabbing { cursor:grabbing; }
         #lbTop { position:absolute; top:0; left:0; right:0; display:flex; align-items:center; justify-content:space-between; gap:8px; padding:10px 12px; color:#fff; z-index:2; pointer-events:none; }
         #lbTop > * { pointer-events:auto; }
+        .lb-side { position:absolute; top:50%; transform:translateY(-50%); z-index:3; width:46px; height:70px; display:none; align-items:center; justify-content:center; font-size:1.4rem; padding:0 !important; }
+        #lbSideL { left:6px; } #lbSideR { right:6px; }
         #lbTitle { font-weight:bold; font-size:.95rem; text-align:center; flex:1; padding:6px 10px; border-radius:10px; background:rgba(20,20,24,.72); }
         .lb-btn { background:rgba(20,20,24,.72); color:#fff; border:1px solid rgba(255,255,255,.35); border-radius:10px; min-width:42px; height:42px; font-size:1.1rem; font-weight:bold; cursor:pointer; padding:0 12px; }
         .lb-btn:active { background:rgba(255,255,255,.35); }
@@ -804,6 +813,8 @@ function initCompareUI() {
         </div>
         <div id="lbBox">
             <div id="lbStage"><img id="lbImg" alt="" draggable="false"><div id="lbFail">圖片載入失敗</div></div>
+            <button class="lb-btn lb-side" id="lbSideL" onclick="lbStep(-1)">◀</button>
+            <button class="lb-btn lb-side" id="lbSideR" onclick="lbStep(1)">▶</button>
             <div id="lbTop">
                 <button class="lb-btn" id="lbPrev" onclick="lbStep(-1)">◀</button>
                 <div id="lbTitle"></div>
@@ -816,7 +827,7 @@ function initCompareUI() {
                     <button class="lb-btn" onclick="lbReset()">還原</button>
                     <button class="lb-btn" onclick="lbZoomBy(1.4)">＋</button>
                 </div>
-                <div id="lbHint">雙指或滾輪縮放・拖曳移動・雙擊放大・點空白處關閉</div>
+                <div id="lbHint">左右滑動換張・雙指縮放・雙擊放大・點空白處關閉</div>
             </div>
         </div>`);
     initLightbox();
@@ -872,6 +883,8 @@ function lbShow() {
     const multi = lbList.length > 1;
     document.getElementById("lbPrev").style.visibility = multi ? "visible" : "hidden";
     document.getElementById("lbNext").style.visibility = multi ? "visible" : "hidden";
+    document.getElementById("lbSideL").style.display = multi ? "flex" : "none";
+    document.getElementById("lbSideR").style.display = multi ? "flex" : "none";
     lbReset();
 }
 function lbStep(d) {
@@ -939,6 +952,11 @@ function initLightbox() {
         }
     });
     const end = e => {
+        // 1 倍時單指左右滑動＝換上一張 / 下一張
+        if (lbDrag && lbPtrs.size === 1 && lbScale <= 1.05 && !lbPinch && e.type === "pointerup") {
+            const dx = e.clientX - lbDrag.x, dy = e.clientY - lbDrag.y;
+            if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) lbStep(dx < 0 ? 1 : -1);
+        }
         lbPtrs.delete(e.pointerId);
         img.classList.remove("grabbing");
         if (lbPtrs.size < 2) lbPinch = null;
