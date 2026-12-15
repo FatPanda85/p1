@@ -464,6 +464,7 @@ function renderGiftCards(matches, container) {
                 <h4><span style="color:var(--model-blue);">[${g.brand}-${g.cat}]</span>${name}</h4>
                 <p>${desc}</p>
                 ${buildSpecsHtml(g.specs)}
+                ${buildWarrantyBox(g)}
                 <div class="action-btns">
                     ${buildBarcodeButtons(g)}
                     ${buildLinkButtons(g)}
@@ -476,6 +477,7 @@ function renderGiftCards(matches, container) {
     target.innerHTML = html;   // 一次寫入，比逐筆 += 更快
     syncCompareBoxes();        // 讓已勾選的商品在重新搜尋後仍保持勾選
     syncBuyBoxes();
+    syncWarrantyBoxes();
 }
 
 
@@ -1053,13 +1055,15 @@ function renderCart() {
                     <div class="action-btns">${buildLinkButtons(g)}</div>
                 </div>
             </details>
-            <div class="cart-codes">${buyFee(g) ? `<span class="cart-fee">🚚 運費 ${escHtml(buyFee(g))}</span>` : ""}${chips}</div>
+            <div class="cart-codes">${buyFee(g) ? `<span class="cart-fee">🚚 運費 ${escHtml(buyFee(g))}</span>` : ""}${chips}${cartWarrantyChip(key, g)}</div>
+            ${buildWarrantyBox(g, true)}
         </div>`;
     });
     const total = buildSeqList().length;
     document.getElementById("cartBody").innerHTML = html;
     document.getElementById("cartSeqBtn").innerText = `▶ 依序掃描（${total} 張條碼）`;
     document.getElementById("cartSeqBtn").disabled = total === 0;
+    syncWarrantyBoxes();
 }
 function buildSeqList() {
     const list = [];
@@ -1068,6 +1072,8 @@ function buildSeqList() {
         g.barcode.forEach((code, i) => {
             if (code && !buyOff[key + "|" + i]) list.push({ code, label: getBarcodeLabel(g, i), title: buyTitle(g), fee: buyFee(g) });
         });
+        const w = pickedWarranty(g);
+        if (w && !buyOff[key + "|w"]) list.push({ code: w.code, label: `🛡️ 延長保固${w.type} $${w.fee}`, title: buyTitle(g), fee: buyFee(g) });
     });
     return list;
 }
@@ -1172,3 +1178,82 @@ function initCartUI() {
             </div>
         </div>`);
 }
+
+
+// ==========================================================================
+// 🛡️ 延長保固：冰箱 / 洗衣機商品卡下拉選售價級距 → 出現保固條碼按鈕與費用
+//    級距與條碼直接讀第一頁「常用條碼」裡的保固資料（改那邊這裡就跟著變）
+// ==========================================================================
+const WARRANTY_BRAND = { "冰箱": "冰箱保固(1+2)非", "冷凍櫃": "冰箱保固(1+2)非", "洗衣機": "洗/烘衣機保固(1+2)非" };
+const wtyPick = {};   // buyKey → 選到的級距序號
+let wtyCache = {};
+function warrantyPlans(g) {
+    const brand = g && WARRANTY_BRAND[g.cat];
+    if (!brand || typeof rawData === "undefined") return [];
+    if (wtyCache[brand]) return wtyCache[brand];
+    const list = [];
+    rawData.filter(d => d.cat === "常用條碼" && d.brand === brand && /費用\$\d+/.test(d.desc || "")).forEach(d => {
+        const fee = (d.desc.match(/費用\$(\d+)/) || [])[1];
+        const lines = plainText(d.name).split("\n").map(x => x.trim());
+        const tierLine = lines.find(x => /\d/.test(x) && (x.includes("-") || x.includes("以上"))) || "";
+        const tier = tierLine.replace(/,/g, "").replace(/\$?(\d+)\s*-\s*\$?(\d+)/, "$$$1~$$$2").replace(/^\$?(\d+)以上/, "$$$1以上");
+        const type = (brand.match(/\(.*$/) || [""])[0];
+        if (fee && d.barcode && d.barcode[0]) list.push({ tier, fee, code: d.barcode[0], type });
+    });
+    return (wtyCache[brand] = list);
+}
+function pickedWarranty(g) {
+    const i = wtyPick[buyKey(g)];
+    return i === undefined || i === "" ? null : warrantyPlans(g)[i] || null;
+}
+function buildWarrantyBox(g, inCart) {
+    const plans = warrantyPlans(g);
+    if (!plans.length) return "";
+    const key = buyKey(g);
+    buyRegistry[key] = g;
+    const opts = plans.map((p, i) => `<option value="${i}">售價${p.tier}｜保固$${p.fee}</option>`).join("");
+    return `<div class="wty-box${inCart ? " in-cart" : ""}">
+        <select data-wtykey="${key}" onchange="pickWarranty('${key}', this.value)">
+            <option value="">🛡️ 延長保固${plans[0].type}：依售價選級距</option>${opts}
+        </select>
+        <span class="wty-out" data-wtyout="${key}"></span>
+    </div>`;
+}
+function pickWarranty(key, v) {
+    if (v === "") delete wtyPick[key]; else wtyPick[key] = Number(v);
+    delete buyOff[key + "|w"];
+    syncWarrantyBoxes();
+    if (document.getElementById("cartModal") && document.getElementById("cartModal").style.display === "flex") renderCart();
+}
+function syncWarrantyBoxes() {
+    document.querySelectorAll("select[data-wtykey]").forEach(el => {
+        const k = el.dataset.wtykey;
+        el.value = wtyPick[k] === undefined ? "" : String(wtyPick[k]);
+    });
+    document.querySelectorAll("[data-wtyout]").forEach(el => {
+        const g = buyRegistry[el.dataset.wtyout], w = g && pickedWarranty(g);
+        el.innerHTML = w ? `<span class="wty-fee">保固費用 $${w.fee}</span>
+            <button class="action-btn wty-btn" onclick="zoomBarcode('${w.code}')">🛡️ 保固$${w.fee}</button>` : "";
+    });
+}
+function cartWarrantyChip(key, g) {
+    const w = pickedWarranty(g);
+    if (!w) return "";
+    const id = key + "|w", on = !buyOff[id];
+    return `<span class="cart-code ${on ? "on" : ""}">
+        <label><input type="checkbox" ${on ? "checked" : ""} onchange="toggleBuyCode('${id}')"> 🛡️ 保固$${w.fee}</label>
+        <button onclick="zoomBarcode('${w.code}')">條碼</button></span>`;
+}
+(function () {
+    const css = document.createElement("style");
+    css.textContent = `
+        .wty-box { margin:10px 0 4px; padding:8px 10px; border:1px dashed #7aa7e8; border-radius:10px; background:#f3f8ff; }
+        .wty-box select { width:100%; padding:8px; border:1px solid #b3d7ff; border-radius:8px; font-size:.95rem; font-weight:bold; background:#fff; }
+        .wty-out { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-top:0; }
+        .wty-out:not(:empty) { margin-top:8px; }
+        .wty-fee { color:#d70015; font-weight:bold; }
+        .wty-btn { background:#0f766e !important; color:#fff !important; font-weight:bold; border:none; border-radius:8px; padding:8px 12px; cursor:pointer; }
+        .wty-box.in-cart { margin:0 10px 10px; }
+    `;
+    document.head.appendChild(css);
+})();
