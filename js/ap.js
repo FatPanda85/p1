@@ -458,6 +458,7 @@ function renderGiftCards(matches, container) {
                 ${g.img ? `<img src="${g.img}" class="gift-img" onclick="zoomImg('${g.img}')" onerror="this.src='https://via.placeholder.com/90?text=無圖片'">` : ""}
                 ${g.giftImg ? `<img src="${g.giftImg}" class="gift-img" style="${imgStyle}" onclick="zoomImg('${g.giftImg}')">` : ""}
                 ${g.giftImg2 ? `<img src="${g.giftImg2}" class="gift-img" style="${imgStyle}" onclick="zoomImg('${g.giftImg2}')">` : ""}
+                ${g.giftImg3 ? `<img src="${g.giftImg3}" class="gift-img" style="${imgStyle}" onclick="zoomImg('${g.giftImg3}')">` : ""}
             </div>
             <div class="gift-info">
                 <h4><span style="color:var(--model-blue);">[${g.brand}-${g.cat}]</span>${name}</h4>
