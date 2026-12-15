@@ -1072,8 +1072,9 @@ function buildSeqList() {
         g.barcode.forEach((code, i) => {
             if (code && !buyOff[key + "|" + i]) list.push({ code, label: getBarcodeLabel(g, i), title: buyTitle(g), fee: buyFee(g) });
         });
-        const w = pickedWarranty(g);
-        if (w && !buyOff[key + "|w"]) list.push({ code: w.code, label: `🛡️ 延長保固${w.type} $${w.fee}`, title: buyTitle(g), fee: buyFee(g) });
+        pickedWarranties(g).forEach(({ slot, w }) => {
+            if (!buyOff[slot + "|w"]) list.push({ code: w.code, label: `🛡️ 延長保固${w.type} $${w.fee}`, title: buyTitle(g), fee: buyFee(g) });
+        });
     });
     return list;
 }
@@ -1181,47 +1182,70 @@ function initCartUI() {
 
 
 // ==========================================================================
-// 🛡️ 延長保固：冰箱 / 洗衣機商品卡下拉選售價級距 → 出現保固條碼按鈕與費用
+// 🛡️ 延長保固：冰箱 / 洗衣機商品卡、尾牙 DM 活動卡下拉選售價級距 → 出現保固條碼按鈕與費用
 //    級距與條碼直接讀第一頁「常用條碼」裡的保固資料（改那邊這裡就跟著變）
 // ==========================================================================
 const WARRANTY_BRAND = { "冰箱": "冰箱保固(1+2)非", "冷凍櫃": "冰箱保固(1+2)非", "洗衣機": "洗/烘衣機保固(1+2)非" };
-const wtyPick = {};   // buyKey → 選到的級距序號
+// 尾牙等 DM 活動卡：依活動分類（brand 欄）決定保固；電視有 2+2、3+2 兩種，各一個下拉
+const WARRANTY_DM = { "電視": ["電視保固(2+2)", "電視保固(3+2)"], "電冰箱": ["冰箱保固(1+2)非"], "冰箱": ["冰箱保固(1+2)非"], "洗衣機": ["洗/烘衣機保固(1+2)非"] };
+const wtyPick = {};   // 「buyKey~第幾種保固」→ 選到的級距序號
 let wtyCache = {};
-function warrantyPlans(g) {
-    const brand = g && WARRANTY_BRAND[g.cat];
+function warrantyBrands(g) {
+    if (!g) return [];
+    if (WARRANTY_BRAND[g.cat]) return [WARRANTY_BRAND[g.cat]];
+    if (/^DM/.test(g.cat || "") && WARRANTY_DM[g.brand]) return WARRANTY_DM[g.brand];
+    return [];
+}
+function warrantyPlans(brand) {
     if (!brand || typeof rawData === "undefined") return [];
     if (wtyCache[brand]) return wtyCache[brand];
     const list = [];
+    const type = (brand.match(/\(.*$/) || [""])[0];
     rawData.filter(d => d.cat === "常用條碼" && d.brand === brand && /費用\$\d+/.test(d.desc || "")).forEach(d => {
         const fee = (d.desc.match(/費用\$(\d+)/) || [])[1];
         const lines = plainText(d.name).split("\n").map(x => x.trim());
         const tierLine = lines.find(x => /\d/.test(x) && (x.includes("-") || x.includes("以上"))) || "";
         const tier = tierLine.replace(/,/g, "").replace(/\$?(\d+)\s*-\s*\$?(\d+)/, "$$$1~$$$2").replace(/^\$?(\d+)以上/, "$$$1以上");
-        const type = (brand.match(/\(.*$/) || [""])[0];
         if (fee && d.barcode && d.barcode[0]) list.push({ tier, fee, code: d.barcode[0], type });
     });
     return (wtyCache[brand] = list);
 }
-function pickedWarranty(g) {
-    const i = wtyPick[buyKey(g)];
-    return i === undefined || i === "" ? null : warrantyPlans(g)[i] || null;
+// 這筆資料已選的保固（可能不只一種）：[{slot, w}]
+function pickedWarranties(g) {
+    const key = buyKey(g), out = [];
+    warrantyBrands(g).forEach((brand, bi) => {
+        const slot = key + "~" + bi, i = wtyPick[slot];
+        const w = i === undefined ? null : warrantyPlans(brand)[i];
+        if (w) out.push({ slot, w });
+    });
+    return out;
 }
 function buildWarrantyBox(g, inCart) {
-    const plans = warrantyPlans(g);
-    if (!plans.length) return "";
     const key = buyKey(g);
-    buyRegistry[key] = g;
-    const opts = plans.map((p, i) => `<option value="${i}">售價${p.tier}｜保固$${p.fee}</option>`).join("");
-    return `<div class="wty-box${inCart ? " in-cart" : ""}">
-        <select data-wtykey="${key}" onchange="pickWarranty('${key}', this.value)">
-            <option value="">🛡️ 延長保固${plans[0].type}：依售價選級距</option>${opts}
-        </select>
-        <span class="wty-out" data-wtyout="${key}"></span>
-    </div>`;
+    let html = "";
+    warrantyBrands(g).forEach((brand, bi) => {
+        const plans = warrantyPlans(brand);
+        if (!plans.length) return;
+        buyRegistry[key] = g;
+        const slot = key + "~" + bi;
+        const opts = plans.map((p, i) => `<option value="${i}">售價${p.tier}｜保固$${p.fee}</option>`).join("");
+        html += `<div class="wty-box${inCart ? " in-cart" : ""}">
+            <select data-wtykey="${slot}" onchange="pickWarranty('${slot}', this.value)">
+                <option value="">🛡️ 延長保固${plans[0].type}：依售價選級距</option>${opts}
+            </select>
+            <span class="wty-out" data-wtyout="${slot}"></span>
+        </div>`;
+    });
+    return html;
 }
-function pickWarranty(key, v) {
-    if (v === "") delete wtyPick[key]; else wtyPick[key] = Number(v);
-    delete buyOff[key + "|w"];
+function slotPlan(slot) {
+    const [key, bi] = slot.split("~"), g = buyRegistry[key];
+    const brand = g && warrantyBrands(g)[bi], i = wtyPick[slot];
+    return brand && i !== undefined ? warrantyPlans(brand)[i] || null : null;
+}
+function pickWarranty(slot, v) {
+    if (v === "") delete wtyPick[slot]; else wtyPick[slot] = Number(v);
+    delete buyOff[slot + "|w"];
     syncWarrantyBoxes();
     if (document.getElementById("cartModal") && document.getElementById("cartModal").style.display === "flex") renderCart();
 }
@@ -1231,21 +1255,13 @@ function syncWarrantyBoxes() {
         el.value = wtyPick[k] === undefined ? "" : String(wtyPick[k]);
     });
     document.querySelectorAll("[data-wtyout]").forEach(el => {
-        const g = buyRegistry[el.dataset.wtyout], w = g && pickedWarranty(g);
-        const inCart = el.closest(".wty-box.in-cart"), k = el.dataset.wtyout, on = !buyOff[k + "|w"];
+        const k = el.dataset.wtyout, w = slotPlan(k);
+        const inCart = el.closest(".wty-box.in-cart"), on = !buyOff[k + "|w"];
         const chk = inCart && w ? `<label class="wty-chk"><input type="checkbox" ${on ? "checked" : ""} onchange="toggleBuyCode('${k}|w')"> ${on ? "要加保固" : "不加保固（不會掃）"}</label>` : "";
-        el.innerHTML = w ? `${chk}<span class="wty-fee" style="${on || !inCart ? "" : "text-decoration:line-through; color:#999;"}">保固費用 $${w.fee}</span>
+        el.innerHTML = w ? `${chk}<span class="wty-fee" style="${on || !inCart ? "" : "text-decoration:line-through; color:#999;"}">保固${w.type}費用 $${w.fee}</span>
             <button class="action-btn wty-btn" onclick="zoomBarcode('${w.code}')">🛡️ 保固$${w.fee}</button>` : "";
         if (inCart) el.closest(".wty-box").classList.toggle("off", !!w && !on);
     });
-}
-function cartWarrantyChip(key, g) {
-    const w = pickedWarranty(g);
-    if (!w) return "";
-    const id = key + "|w", on = !buyOff[id];
-    return `<span class="cart-code ${on ? "on" : ""}">
-        <label><input type="checkbox" ${on ? "checked" : ""} onchange="toggleBuyCode('${id}')"> 🛡️ 保固$${w.fee}</label>
-        <button onclick="zoomBarcode('${w.code}')">條碼</button></span>`;
 }
 (function () {
     const css = document.createElement("style");
