@@ -1055,7 +1055,7 @@ function renderCart() {
                     <div class="action-btns">${buildLinkButtons(g)}</div>
                 </div>
             </details>
-            <div class="cart-codes">${buyFee(g) ? `<span class="cart-fee">🚚 運費 ${escHtml(buyFee(g))}</span>` : ""}${chips}${cartWarrantyChip(key, g)}</div>
+            <div class="cart-codes">${buyFee(g) ? `<span class="cart-fee">🚚 運費 ${escHtml(buyFee(g))}</span>` : ""}${chips}</div>
             ${buildWarrantyBox(g, true)}
         </div>`;
     });
@@ -1232,8 +1232,11 @@ function syncWarrantyBoxes() {
     });
     document.querySelectorAll("[data-wtyout]").forEach(el => {
         const g = buyRegistry[el.dataset.wtyout], w = g && pickedWarranty(g);
-        el.innerHTML = w ? `<span class="wty-fee">保固費用 $${w.fee}</span>
+        const inCart = el.closest(".wty-box.in-cart"), k = el.dataset.wtyout, on = !buyOff[k + "|w"];
+        const chk = inCart && w ? `<label class="wty-chk"><input type="checkbox" ${on ? "checked" : ""} onchange="toggleBuyCode('${k}|w')"> ${on ? "要加保固" : "不加保固（不會掃）"}</label>` : "";
+        el.innerHTML = w ? `${chk}<span class="wty-fee" style="${on || !inCart ? "" : "text-decoration:line-through; color:#999;"}">保固費用 $${w.fee}</span>
             <button class="action-btn wty-btn" onclick="zoomBarcode('${w.code}')">🛡️ 保固$${w.fee}</button>` : "";
+        if (inCart) el.closest(".wty-box").classList.toggle("off", !!w && !on);
     });
 }
 function cartWarrantyChip(key, g) {
@@ -1254,6 +1257,10 @@ function cartWarrantyChip(key, g) {
         .wty-fee { color:#d70015; font-weight:bold; }
         .wty-btn { background:#0f766e !important; color:#fff !important; font-weight:bold; border:none; border-radius:8px; padding:8px 12px; cursor:pointer; }
         .wty-box.in-cart { margin:0 10px 10px; }
+        .wty-box.off { background:#f5f5f5; border-color:#ccc; }
+        .wty-chk { display:flex; align-items:center; gap:6px; width:100%; font-weight:bold; color:#0f766e; font-size:1rem; }
+        .wty-box.off .wty-chk { color:#999; }
+        .wty-chk input { width:20px; height:20px; margin:0; }
     `;
     document.head.appendChild(css);
 })();
