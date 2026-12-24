@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>家電查詢管理頁</title>
+<style>
+body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,"Noto Sans TC",sans-serif;background:#f5f5f7;color:#1d1d1f;line-height:1.6}
+main{max-width:460px;margin:0 auto;padding:22px 16px 60px}
+h1{font-size:1.3rem;margin:0 0 16px} h2{font-size:1.08rem;margin:0 0 10px}
+section{background:#fff;border-radius:16px;padding:18px;margin-bottom:16px}
+[hidden]{display:none!important}
+input[type=text],input[type=password]{width:100%;box-sizing:border-box;padding:13px;font-size:1.05rem;border:2px solid #d5d5da;border-radius:12px;margin:6px 0 12px}
+button{width:100%;padding:13px;font-size:1.05rem;font-weight:bold;border:0;border-radius:12px;background:#0066d6;color:#fff}
+button:disabled{opacity:.45} button.sub{background:#e8e8ed;color:#1d1d1f}
+#pw{font:bold 1.35rem ui-monospace,Menlo,monospace;text-align:center;padding:14px 4px;background:#f2f6fd;border-radius:12px;margin:10px 0;user-select:all;-webkit-user-select:all}
+#code{width:100%;box-sizing:border-box;height:110px;font:.75rem ui-monospace,Menlo,monospace;border:1px solid #d5d5da;border-radius:10px;padding:10px;margin-bottom:10px}
+.ok{display:flex;gap:10px;align-items:center;margin:14px 0} .ok input{width:22px;height:22px;flex:none}
+.warn{color:#a3210f} .msg{min-height:1.4em;color:#a3210f;margin:8px 0 0} ul{margin:0;padding-left:1.2em}
+</style>
+</head>
+<body>
+<main>
+<h1>家電查詢管理頁</h1>
+<section id="login" hidden>
+  <h2>管理者登入</h2>
+  <form id="f"><label for="apw">管理密碼</label><input id="apw" type="password" autocomplete="current-password"><button id="go">登入</button></form>
+  <p class="msg" id="lmsg" role="alert"></p>
+</section>
+<section id="make" hidden>
+  <h2 id="mt">新增同事</h2>
+  <div id="nameRow"><label for="nm">同事名字</label><input id="nm" type="text" placeholder="例如：小明" maxlength="20"></div>
+  <p id="first" hidden>第一次使用，請先產生你自己的管理密碼。這組密碼可以開管理頁，也可以登入查詢網站。</p>
+  <button id="gen">產生密碼</button>
+  <p class="msg" id="gmsg" role="alert"></p>
+</section>
+<section id="res" hidden>
+  <h2 id="rt"></h2>
+  <div id="pw"></div>
+  <button class="sub" id="cpw">複製密碼</button>
+  <p class="warn"><b>密碼只會出現這一次。</b><span id="who"></span></p>
+  <div class="ok"><input type="checkbox" id="kept"><label for="kept">密碼已經存好了</label></div>
+  <div id="codeBox" hidden>
+    <h2>把這段代碼貼給 Claude</h2>
+    <textarea id="code" readonly></textarea>
+    <button id="ccode">複製代碼</button>
+    <p>代碼裡沒有密碼。等 Claude 說加好了，密碼才會生效。</p>
+  </div>
+</section>
+<section id="list" hidden><h2>目前名單</h2><ul id="ul"></ul><p>忘記密碼：在上面輸入同樣的名字，重新產生一組。<br>離職刪除：直接跟 Claude 說名字就好。</p></section>
+</main>
+<script src="lock/lock.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+let setup = false, slots = [], names = [];
+async function copy(text, btn) {
+  const old = btn.textContent;
+  try { await navigator.clipboard.writeText(text); btn.textContent = "已複製"; } catch (e) { btn.textContent = "複製失敗，請長按選取"; }
+  setTimeout(() => btn.textContent = old, 1800);
+}
+$("f").onsubmit = async e => {
+  e.preventDefault(); $("go").disabled = true; $("lmsg").textContent = "";
+  const me = await Lock.unlock($("apw").value, slots), info = me && await Lock.openSlot(me, slots);
+  $("go").disabled = false;
+  if (!info || info.role !== "admin") { $("lmsg").textContent = "密碼不對，或這組不是管理密碼。"; return; }
+  names = info.names; $("login").hidden = true; $("make").hidden = $("list").hidden = false;
+  for (const n of names) { const li = document.createElement("li"); li.textContent = n.name + (n.role === "admin" ? "（管理者）" : ""); $("ul").appendChild(li); }
+};
+$("gen").onclick = async () => {
+  const name = setup ? "管理者" : $("nm").value.trim();
+  $("gmsg").textContent = !name ? "請先輸入名字。" : "";
+  if ($("gmsg").textContent) return;
+  const old = names.find(n => n.name === name);
+  if (old && old.role === "admin") { $("gmsg").textContent = "這是管理者的名字，請換個稱呼。"; return; }
+  if (old && !confirm("名單裡已經有「" + name + "」。\n要幫他重設密碼嗎？如果是另一個人，請按取消，換個稱呼。")) return;
+  $("gen").disabled = true;
+  let r; do r = await Lock.createUser(name, setup ? "admin" : "user"); while (slots.some(s => s.id === Lock.readCode(r.code).id));
+  $("gen").disabled = false;
+  $("rt").textContent = setup ? "你的管理密碼" : name + (old ? "的新密碼" : "的密碼");
+  $("who").textContent = setup ? "請存在手機的密碼 App 或抄下來，不要貼到對話裡。" : "請私下告訴" + name + "，不要貼到對話裡。";
+  $("pw").textContent = r.password; $("code").value = r.code; $("kept").checked = false; $("codeBox").hidden = true;
+  $("res").hidden = false; if (setup) $("make").hidden = true; else { if (!old) names.push({ name, role: "user" }); $("nm").value = ""; }
+  $("res").scrollIntoView({ behavior: "smooth" });
+};
+$("kept").onchange = e => $("codeBox").hidden = !e.target.checked;
+$("cpw").onclick = e => copy($("pw").textContent, e.target);
+$("ccode").onclick = e => copy($("code").value, e.target);
+(async () => {
+  try {
+    const k = await (await fetch("lock/keys.json?t=" + Date.now(), { cache: "no-store" })).json();
+    slots = k.slots; setup = !slots.length;
+    if (setup) { $("make").hidden = false; $("mt").textContent = "設定管理密碼"; $("nameRow").hidden = true; $("first").hidden = false; $("gen").textContent = "產生我的管理密碼"; }
+    else $("login").hidden = false;
+  } catch (e) { $("login").hidden = false; $("lmsg").textContent = "載入失敗，請重新整理。"; }
+})();
+</script>
+</body>
+</html>

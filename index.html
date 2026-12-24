@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="robots" content="noindex,nofollow">
+<title>家電輔助與查詢綜合系統</title>
+<style id="lockCss">
+body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,"Noto Sans TC",sans-serif;background:#f5f5f7;color:#1d1d1f}
+#lockBox{max-width:360px;margin:14vh auto 0;padding:26px 22px;background:#fff;border-radius:18px;box-shadow:0 4px 18px rgba(0,0,0,.08)}
+#lockBox h1{font-size:1.2rem;margin:0 0 18px}
+#lockBox label{display:block;font-size:.95rem;margin-bottom:8px}
+#lockPw{width:100%;box-sizing:border-box;padding:14px;font-size:1.1rem;border:2px solid #d5d5da;border-radius:12px}
+#lockBox .chk{display:flex;gap:8px;align-items:center;margin:14px 0}
+#lockBox .chk input{width:20px;height:20px}
+#lockBtn{width:100%;padding:14px;font-size:1.1rem;font-weight:bold;border:0;border-radius:12px;background:#0066d6;color:#fff}
+#lockBtn:disabled{opacity:.6}
+#lockMsg{min-height:1.4em;margin:12px 0 0;color:#c4261d;font-size:.95rem}
+</style>
+</head>
+<body>
+<main id="lockBox" hidden>
+  <h1>家電查詢系統</h1>
+  <form id="lockForm">
+    <label for="lockPw">輸入你的密碼</label>
+    <input id="lockPw" type="password" autocomplete="current-password" autocapitalize="characters" spellcheck="false">
+    <div class="chk"><input id="lockShow" type="checkbox"><label for="lockShow" style="margin:0">顯示密碼</label></div>
+    <div class="chk"><input id="lockKeep" type="checkbox" checked><label for="lockKeep" style="margin:0">記住這台裝置（共用電腦請取消）</label></div>
+    <button id="lockBtn">登入</button>
+  </form>
+  <p id="lockMsg" role="alert"></p>
+</main>
+<script src="lock/lock.js"></script>
+<script src="lock/fflate.js"></script>
+<script>
+(function () {
+  const $ = id => document.getElementById(id);
+  // 記住登入：把金鑰內容（不是密碼）存在這台裝置，localStorage 與 IndexedDB 各一份。
+  // 不直接存 CryptoKey 物件：iPhone 上有記不住的狀況。
+  const LS = "p1-lock-me";
+  function db(mode, fn) {
+    return new Promise((ok, no) => {
+      const r = indexedDB.open("p1-lock", 1);
+      r.onupgradeneeded = () => r.result.createObjectStore("me");
+      r.onerror = () => no(r.error);
+      r.onsuccess = () => { try { const t = r.result.transaction("me", mode), q = fn(t.objectStore("me")); t.oncomplete = () => { r.result.close(); ok(q.result); }; t.onerror = t.onabort = () => no(t.error); } catch (e) { r.result.close(); no(e); } };
+      setTimeout(() => no(new Error("timeout")), 3000);
+    });
+  }
+  const fromLS = async () => localStorage.getItem(LS);
+  const fromDB = () => db("readonly", s => s.get("me"));
+  async function load() {
+    for (const get of [fromLS, fromDB]) try {
+      const o = JSON.parse(await get());
+      if (o && o.raw) return { id: o.id, priv: await Lock.importPriv(Lock.unb64(o.raw)) };
+    } catch (e) {}
+    return null;
+  }
+  async function save(me) {
+    const text = JSON.stringify({ id: me.id, raw: Lock.b64(me.raw) });
+    try { localStorage.setItem(LS, text); } catch (e) {}
+    try { await db("readwrite", s => s.put(text, "me")); } catch (e) {}
+    try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); } catch (e) {}
+    return !!await load();
+  }
+  async function wipe() {
+    try { localStorage.removeItem(LS); } catch (e) {}
+    try { await db("readwrite", s => s.delete("me")); } catch (e) {}
+  }
+  const getKeys = async () => { const r = await fetch("lock/keys.json?t=" + Date.now(), { cache: "no-store" }); if (!r.ok) throw 0; return r.json(); };
+
+  function showLogin(msg) { $("lockBox").hidden = false; $("lockMsg").textContent = msg || ""; }
+
+  async function start(me) {
+    for (let i = 0; ; i++) {
+      const keys = await getKeys(), info = await Lock.openSlot(me, keys.slots);
+      if (!info) return false;
+      const r = await fetch("lock/" + keys.data);
+      if (r.ok) try {
+        const app = JSON.parse(new TextDecoder().decode(fflate.gunzipSync(await Lock.openFile(info.k, await r.arrayBuffer()))));
+        run(app, me); return true;
+      } catch (e) { if (i) throw e; }
+      if (i) throw 0;
+      await new Promise(f => setTimeout(f, 1500));     // 剛好遇到網站更新，稍等再試一次
+    }
+  }
+  function run(app, me) {
+    $("lockCss").remove();
+    const st = document.createElement("style"); st.textContent = app.css; document.head.appendChild(st);
+    document.body.innerHTML = app.html;
+    for (const code of app.js) { const s = document.createElement("script"); s.textContent = code; document.body.appendChild(s); }
+    document.dispatchEvent(new Event("DOMContentLoaded"));
+    const out = document.createElement("button");
+    out.textContent = "登出這台裝置"; out.id = "lockOut";
+    out.style.cssText = "display:block;margin:40px auto 90px;padding:10px 18px;border:1px solid #c8c8ce;border-radius:10px;background:none;color:#555;font-size:.9rem";
+    out.onclick = async () => { if (confirm("要登出嗎？下次要重新輸入密碼。")) { await wipe(); location.reload(); } };
+    document.body.appendChild(out);
+    // 畫面一直開著的人：切回來時檢查是否還在名單上
+    let last = Date.now();
+    document.addEventListener("visibilitychange", async () => {
+      if (document.hidden || Date.now() - last < 300000) return;
+      last = Date.now();
+      try { if (!(await getKeys()).slots.some(s => s.id === me.id)) { await wipe(); location.reload(); } } catch (e) {}
+    });
+  }
+  $("lockShow").onchange = e => { $("lockPw").type = e.target.checked ? "text" : "password"; };
+  $("lockForm").onsubmit = async e => {
+    e.preventDefault();
+    const btn = $("lockBtn"); btn.disabled = true; btn.textContent = "登入中…"; $("lockMsg").textContent = "";
+    try {
+      const slots = (await getKeys()).slots, me = await Lock.unlock($("lockPw").value, slots);
+      if (!me) showLogin("密碼不對，請再檢查一次。");
+      else { if (!$("lockKeep").checked) await wipe(); else if (!await save(me)) alert("這個瀏覽器沒辦法記住登入。\n請關掉無痕模式，並改用 Safari 或 Chrome 直接打開（不要在 LINE 裡面開）。"); if (!await start(me)) showLogin("這組密碼已停用，請找管理者。"); }
+    } catch (err) { console.error(err); showLogin("資料沒有載入成功，請檢查網路後再試一次。"); }
+    btn.disabled = false; btn.textContent = "登入";
+  };
+  (async () => {
+    if (!globalThis.crypto || !crypto.subtle) return showLogin("這個瀏覽器太舊，請改用 Safari 或 Chrome 最新版。");
+    const me = await load();
+    if (!me) return showLogin();
+    try { if (!await start(me)) { await wipe(); showLogin("你的登入已失效，請重新輸入密碼。"); } }
+    catch (e) { console.error(e); showLogin("資料沒有載入成功，請檢查網路後重新整理。"); }
+  })();
+})();
+</script>
+</body>
+</html>
